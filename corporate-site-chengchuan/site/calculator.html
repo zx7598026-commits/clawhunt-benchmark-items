@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>收益测算 | 澄川储能 · 工商业储能系统官网</title>
+<meta name="description" content="澄川储能收益测算：选择 C100 / C250 / C500 型号，调整峰谷价差、每日循环次数与年运行天数，即时得到年收益、静态回收期、减碳量与 10 年累计净收益曲线。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%277%27%20fill%3D%27%2307756e%27%2F%3E%3Cpath%20d%3D%27M18%205%209%2018h5.5L16%2027l8.5-13H19z%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E">
+<script>(function(){try{var t=localStorage.getItem("cc-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="calculator">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="澄川储能 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="2" y="2" width="28" height="28" rx="8" fill="var(--c-accent)"/><path d="M18 5 9 18h5.5L16 27l8.5-13H19z" fill="var(--c-accent-ink)"/></svg>
+        <span class="brand-text">澄川储能<small>CHENGCHUAN ENERGY</small></span>
+      </a>
+      <button class="icon-btn" id="btn-theme" type="button" aria-label="切换深色或浅色主题" title="切换主题"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">主题</span></button>
+      <button class="icon-btn nav-toggle" id="btn-nav" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="products.html" data-nav="products">产品与选型</a>
+        <a href="calculator.html" data-nav="calculator" aria-current="page">收益测算</a>
+        <a href="cases.html" data-nav="cases">项目案例</a>
+        <a href="contact.html" data-nav="contact">获取报价</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">收益测算</span></nav>
+        <p class="kicker">收益测算</p>
+        <h1 id="page-title">选型号、拖价差，3 步算出回收期与减碳量</h1>
+        <p class="lead">年放电量 = 容量 × 效率 × 循环 × 天数；年收益 = 年放电量 × 峰谷价差。所有读数随参数即时更新，默认参数即出结果。</p>
+      </div>
+    </section>
+
+    <section class="section" id="calc" aria-labelledby="calc-title">
+      <div class="wrap">
+        <h2 id="calc-title" class="sr-only">测算参数与结果</h2>
+        <div class="calc-layout">
+          <form class="panel calc-form" id="calc-form" aria-label="测算参数" novalidate>
+            <h2>测算参数</h2>
+            <div class="field">
+              <label for="cf-model">储能型号</label>
+              <select id="cf-model" name="model">
+                <option value="c100" selected>澄川 C100 液冷一体柜（100 kW / 215 kWh）</option>
+                <option value="c250">澄川 C250 集装箱式（250 kW / 522 kWh）</option>
+                <option value="c500">澄川 C500 储能舱（500 kW / 1044 kWh）</option>
+              </select>
+              <p class="field-hint" id="cf-model-hint">单价 0.95 元/Wh、系统效率 0.88，来自该型号参数。</p>
+            </div>
+            <div class="field">
+              <label for="cf-spread">峰谷价差（元/kWh）</label>
+              <div class="range-row">
+                <input type="range" id="cf-spread" name="spread" min="0.30" max="1.20" step="0.05" value="0.70" aria-describedby="cf-spread-out">
+                <output class="range-value" id="cf-spread-out" for="cf-spread">0.70 元/kWh</output>
+              </div>
+              <div class="range-scale" aria-hidden="true"><span>0.30</span><span>0.75</span><span>1.20</span></div>
+            </div>
+            <fieldset class="field fieldset">
+              <legend class="field-label">每日循环次数</legend>
+              <div class="seg">
+                <label for="cf-cycles-1"><input type="radio" id="cf-cycles-1" name="cycles" value="1" checked><span>1 次（一充一放）</span></label>
+                <label for="cf-cycles-2"><input type="radio" id="cf-cycles-2" name="cycles" value="2"><span>2 次（两充两放）</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="cf-days">年运行天数（天）</label>
+              <div class="range-row">
+                <input type="range" id="cf-days" name="days" min="300" max="365" step="5" value="330" aria-describedby="cf-days-out">
+                <output class="range-value" id="cf-days-out" for="cf-days">330 天</output>
+              </div>
+              <div class="range-scale" aria-hidden="true"><span>300</span><span>330</span><span>365</span></div>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" type="submit" id="cf-apply">按当前参数测算</button>
+              <button class="btn btn-ghost" type="button" id="cf-reset">恢复默认</button>
+            </div>
+            <p class="field-hint">读数随参数变化即时更新；结果只在本页计算，不会上传到任何地方。</p>
+          </form>
+
+          <div class="calc-result">
+            <div class="readout-grid calc-out-grid" id="calc-out" aria-live="polite">
+              <div class="readout readout-good"><span class="readout-label">年收益</span><strong class="readout-value" id="out-revenue">4.37 万元</strong><span class="readout-sub">年放电量 <span id="out-discharge">62,436 kWh</span></span></div>
+              <div class="readout"><span class="readout-label">初始投资</span><strong class="readout-value" id="out-invest">20.43 万元</strong><span class="readout-sub">按 <span id="out-unit">0.95 元/Wh</span> 计</span></div>
+              <div class="readout"><span class="readout-label">年运维成本</span><strong class="readout-value" id="out-om">0.31 万元</strong><span class="readout-sub">初始投资 × 1.5%</span></div>
+              <div class="readout"><span class="readout-label">年净收益</span><strong class="readout-value" id="out-net">4.06 万元</strong><span class="readout-sub">年收益 − 年运维</span></div>
+              <div class="readout readout-accent"><span class="readout-label">静态回收期</span><strong class="readout-value" id="out-payback">5.03 年</strong><span class="readout-sub">初始投资 ÷ 年净收益</span></div>
+              <div class="readout"><span class="readout-label">年减碳量</span><strong class="readout-value" id="out-co2">35.6 t/年</strong><span class="readout-sub">年放电量 × 0.5703 kg/kWh</span></div>
+              <div class="readout readout-wide"><span class="readout-label">10 年累计净收益（已扣除初始投资）</span><strong class="readout-value" id="out-lifetime">20.22 万元</strong><span class="readout-sub" id="out-lifetime-sub">年净收益 × 10 年 − 初始投资 20.43 万元</span></div>
+            </div>
+
+            <div class="chart-card">
+              <h3>10 年累计净收益曲线</h3>
+              <p class="muted">横轴为投运年数（0–10 年），纵轴为累计净收益（万元）；曲线穿过零线的位置就是静态回收期。</p>
+              <canvas id="cf-chart" class="chart" role="img" aria-label="10 年累计净收益曲线：第 0 年为负的初始投资，之后每年增加年净收益，约第 5 年转正，第 10 年为正"></canvas>
+              <ul class="legend" aria-hidden="true">
+                <li><i class="lg-line"></i>累计净收益</li>
+                <li><i class="lg-zero"></i>零线</li>
+                <li><i class="lg-dash"></i>回收期</li>
+              </ul>
+              <noscript><p class="muted">启用 JavaScript 后可查看曲线与交互测算。</p></noscript>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="calc-notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">口径与假设</p>
+            <h2 id="notes-title">每个数字是怎么算出来的</h2>
+          </div>
+        </div>
+        <div class="panel">
+          <ul class="calc-notes">
+            <li>年放电量 = 额定容量 × 系统效率 × 每日循环次数 × 年运行天数。默认 C100：215 × 0.88 × 1 × 330 = 62,436 kWh。</li>
+            <li>年收益 = 年放电量 × 峰谷价差；初始投资 = 额定容量 × 参考单价（元/kWh）；年运维 = 初始投资 × 1.5%。</li>
+            <li>年净收益 = 年收益 − 年运维；静态回收期 = 初始投资 ÷ 年净收益（不考虑折现与电价上涨）。</li>
+            <li>年减碳量 = 年放电量 × 0.5703 kg/kWh ÷ 1000；10 年累计净收益 = 年净收益 × 10 − 初始投资。</li>
+          </ul>
+          <p class="calc-disclaimer">测算结果仅用于教学演示与初步选型，不构成合同报价；实际收益受当地分时电价政策、负荷曲线、需量管理策略与设备衰减影响。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">澄川储能 <span>CHENGCHUAN ENERGY</span></p>
+        <p class="footer-slogan">让每一度峰谷价差，都变成企业的利润</p>
+        <p class="footer-note">本网站是 Visual Coding 训练与评测用的虚构品牌官网：企业、型号、案例、地址与联系方式均为虚构，不含任何真实客户数据。</p>
+      </div>
+      <nav class="footer-col" aria-label="页脚导航">
+        <h2>快速导航</h2>
+          <a href="index.html">首页</a>
+          <a href="products.html">产品与选型</a>
+          <a href="calculator.html">收益测算</a>
+          <a href="cases.html">项目案例</a>
+          <a href="contact.html">获取报价</a>
+      </nav>
+      <div class="footer-col">
+        <h2>联系我们</h2>
+        <p>服务热线：400-820-0716</p>
+        <p>邮箱：hello@chengchuan.example</p>
+        <p>地址：浙江省杭州市滨江区澄川路 88 号（虚构地址）</p>
+        <p>营业时间：周一至周六 8:30–18:00</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 澄川储能（虚构品牌）· 本站不联网、不收集真实个人信息，询价记录只保存在你的浏览器本地。</p>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

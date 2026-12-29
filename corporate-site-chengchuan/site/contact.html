@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>获取报价 | 澄川储能 · 工商业储能系统官网</title>
+<meta name="description" content="澄川储能询价表单：填写联系人、公司、手机号、地区与意向型号，逐字段校验后生成 CC 开头的报价编号，记录仅保存在浏览器本地。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%277%27%20fill%3D%27%2307756e%27%2F%3E%3Cpath%20d%3D%27M18%205%209%2018h5.5L16%2027l8.5-13H19z%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E">
+<script>(function(){try{var t=localStorage.getItem("cc-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="澄川储能 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="2" y="2" width="28" height="28" rx="8" fill="var(--c-accent)"/><path d="M18 5 9 18h5.5L16 27l8.5-13H19z" fill="var(--c-accent-ink)"/></svg>
+        <span class="brand-text">澄川储能<small>CHENGCHUAN ENERGY</small></span>
+      </a>
+      <button class="icon-btn" id="btn-theme" type="button" aria-label="切换深色或浅色主题" title="切换主题"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">主题</span></button>
+      <button class="icon-btn nav-toggle" id="btn-nav" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="products.html" data-nav="products">产品与选型</a>
+        <a href="calculator.html" data-nav="calculator">收益测算</a>
+        <a href="cases.html" data-nav="cases">项目案例</a>
+        <a href="contact.html" data-nav="contact" aria-current="page">获取报价</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">获取报价</span></nav>
+        <p class="kicker">获取报价</p>
+        <h1 id="page-title">留下用电信息，获取选型方案与报价编号</h1>
+        <p class="lead">填写联系人与用电信息，提交后在浏览器本地生成报价编号；记录只保存在这台设备的 localStorage 里，不会发送到任何服务器。</p>
+      </div>
+    </section>
+
+    <section class="section" id="quote" aria-labelledby="quote-title">
+      <div class="wrap contact-grid">
+        <form class="panel quote-form" id="quote-form" novalidate aria-labelledby="quote-title">
+          <h2 id="quote-title">询价单</h2>
+          <p class="form-hint">带 <span class="req">*</span> 的为必填项。手机号只做格式校验，不会拨打电话或发送短信。</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="q-name">联系人姓名 <span class="req" aria-hidden="true">*</span></label>
+              <input id="q-name" name="name" type="text" autocomplete="name" maxlength="40" placeholder="如：王工" aria-describedby="err-name">
+              <p class="err" id="err-name"></p>
+            </div>
+            <div class="field">
+              <label for="q-company">公司名称 <span class="req" aria-hidden="true">*</span></label>
+              <input id="q-company" name="company" type="text" autocomplete="organization" maxlength="60" placeholder="如：杭州某某制造有限公司" aria-describedby="err-company">
+              <p class="err" id="err-company"></p>
+            </div>
+            <div class="field">
+              <label for="q-phone">手机号 <span class="req" aria-hidden="true">*</span></label>
+              <input id="q-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="1 开头的 11 位数字" aria-describedby="err-phone">
+              <p class="err" id="err-phone"></p>
+            </div>
+            <div class="field">
+              <label for="q-region">所在地区 <span class="req" aria-hidden="true">*</span></label>
+              <select id="q-region" name="region" aria-describedby="err-region">
+                <option value="">请选择所在地区</option>
+              </select>
+              <p class="err" id="err-region"></p>
+            </div>
+            <div class="field">
+              <label for="q-model">意向型号 <span class="req" aria-hidden="true">*</span></label>
+              <select id="q-model" name="model" aria-describedby="err-model">
+                <option value="">请选择意向型号</option>
+              </select>
+              <p class="err" id="err-model"></p>
+            </div>
+            <div class="field field-full">
+              <label for="q-message">备注（选填，最多 200 字）</label>
+              <textarea id="q-message" name="message" rows="4" maxlength="240" placeholder="如：配变 800 kVA，两班制生产，想了解回收期。" aria-describedby="err-message q-msg-count"></textarea>
+              <div class="field-foot">
+                <p class="err" id="err-message"></p>
+                <span class="counter" id="q-msg-count">0 / 200</span>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="check" for="q-consent">
+              <input type="checkbox" id="q-consent" name="consent" aria-describedby="err-consent">
+              <span>我已阅读隐私说明：所填信息仅用于本次询价演示，只保存在本浏览器，不会上传或提供给第三方。<span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <p class="err" id="err-consent"></p>
+          </div>
+          <button class="btn btn-primary btn-block" id="q-submit" type="submit">提交询价，获取报价编号</button>
+          <p class="form-status" id="q-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-side">
+          <div class="panel success-panel" id="quote-success" hidden tabindex="-1" role="region" aria-labelledby="quote-success-title">
+            <p class="success-badge">✓ 提交成功</p>
+            <h2 id="quote-success-title">询价已记录，报价编号如下</h2>
+            <p>报价编号：<strong class="quote-id" id="quote-id">CC-00000000-0000</strong></p>
+            <dl class="quote-summary" id="quote-summary"></dl>
+            <p class="muted">商务顾问会在 1 个工作日内联系你（演示环境不会真的拨打电话或发送短信）。</p>
+            <button class="btn btn-ghost" id="quote-again" type="button">再填一份</button>
+          </div>
+
+          <div class="panel">
+            <h2>直接联系</h2>
+            <p>服务热线：<strong>400-820-0716</strong></p>
+            <p>邮箱：<strong>hello@chengchuan.example</strong></p>
+            <p>地址：浙江省杭州市滨江区澄川路 88 号（虚构地址）</p>
+            <p class="muted">营业时间：周一至周六 8:30–18:00</p>
+          </div>
+
+          <div class="panel">
+            <h2>最近提交（仅本机）</h2>
+            <p class="muted">保存在 localStorage 键 <code>cc-leads-v1</code>，最多保留 20 条，刷新页面后仍在。</p>
+            <ul class="lead-list" id="lead-list"></ul>
+            <p class="muted" id="lead-empty">还没有提交记录。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">澄川储能 <span>CHENGCHUAN ENERGY</span></p>
+        <p class="footer-slogan">让每一度峰谷价差，都变成企业的利润</p>
+        <p class="footer-note">本网站是 Visual Coding 训练与评测用的虚构品牌官网：企业、型号、案例、地址与联系方式均为虚构，不含任何真实客户数据。</p>
+      </div>
+      <nav class="footer-col" aria-label="页脚导航">
+        <h2>快速导航</h2>
+          <a href="index.html">首页</a>
+          <a href="products.html">产品与选型</a>
+          <a href="calculator.html">收益测算</a>
+          <a href="cases.html">项目案例</a>
+          <a href="contact.html">获取报价</a>
+      </nav>
+      <div class="footer-col">
+        <h2>联系我们</h2>
+        <p>服务热线：400-820-0716</p>
+        <p>邮箱：hello@chengchuan.example</p>
+        <p>地址：浙江省杭州市滨江区澄川路 88 号（虚构地址）</p>
+        <p>营业时间：周一至周六 8:30–18:00</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 澄川储能（虚构品牌）· 本站不联网、不收集真实个人信息，询价记录只保存在你的浏览器本地。</p>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

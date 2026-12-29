@@ -1,0 +1,92 @@
+{
+  "name": "澄川储能 · 设计变量",
+  "version": "1.0.0",
+  "description": "浅色 / 深色两套语义配色、图表系列色、圆角、版心、断点、字体、间距刻度与触控目标。site/css/style.css 的 :root 变量与本文件逐项对应。",
+  "light": {
+    "bg": "#f2f5f7",
+    "surface": "#ffffff",
+    "surface2": "#e7edf2",
+    "ink": "#0d1b28",
+    "muted": "#4a5b6a",
+    "line": "#c7d2db",
+    "accent": "#07756e",
+    "accentInk": "#ffffff",
+    "accent2": "#e8a100",
+    "accent2Ink": "#1a1300",
+    "ok": "#1c7c4a",
+    "warn": "#b23a1e",
+    "grid": "#d3dde4"
+  },
+  "dark": {
+    "bg": "#0b131b",
+    "surface": "#121d28",
+    "surface2": "#1b2a38",
+    "ink": "#e8eef4",
+    "muted": "#9db0c0",
+    "line": "#2a3d4e",
+    "accent": "#3fd0c2",
+    "accentInk": "#06201d",
+    "accent2": "#f6bf4a",
+    "accent2Ink": "#221800",
+    "ok": "#63d29b",
+    "warn": "#ff8f6b",
+    "grid": "#223442"
+  },
+  "series": [
+    "#07756e",
+    "#e8a100",
+    "#7c5cd6"
+  ],
+  "radius": 12,
+  "wrap": 1180,
+  "breakpoints": [
+    1024,
+    880,
+    640,
+    420
+  ],
+  "font": {
+    "sans": "\"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace"
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "target": 44,
+  "headerHeight": 64,
+  "heroMinHeight": 460,
+  "radii": {
+    "sm": 8,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow": {
+    "card": "0 1px 2px rgba(13, 27, 40, 0.06), 0 8px 24px rgba(13, 27, 40, 0.08)"
+  },
+  "keyMap": {
+    "light": "--c-<name>（light 的每个键按驼峰转短横线映射，如 accent2Ink → --c-accent-2-ink）",
+    "dark": "--c-<name>（同上，定义在 :root[data-theme=\"dark\"] 与 prefers-color-scheme 媒体查询中）",
+    "series": [
+      "--chart-1",
+      "--chart-2",
+      "--chart-3"
+    ],
+    "radius": "--radius",
+    "wrap": "--wrap",
+    "target": "--tap",
+    "headerHeight": "--header-h",
+    "heroMinHeight": "--hero-min",
+    "radii": "--r-sm / --r-md / --r-lg / --r-pill",
+    "font": "--font-sans / --font-mono",
+    "space": "--space-1 … --space-8",
+    "breakpoints": "仅用于 @media (max-width: Npx)"
+  }
+}

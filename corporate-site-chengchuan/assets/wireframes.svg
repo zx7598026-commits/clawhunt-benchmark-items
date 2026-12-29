@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1020" width="1440" height="1020" role="img" aria-labelledby="wf-title wf-desc" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <title id="wf-title">澄川储能官网线框图（四格）</title>
+  <desc id="wf-desc">A 首页桌面：顶栏 + 首屏两栏（左侧标题/按钮与四项数据，右侧储能柜插画）+ 三张痛点卡 + 三张产品卡 + 速算入口 + 四步流程 + 三个案例。B 产品与选型：规格对比表 + 选型向导（配变容量滑块与三项读数）。C 收益测算：参数面板 + 七项读数 + 十年累计净收益曲线。D 手机竖屏：390 像素宽下的首页、选型结果与询价成功三种状态。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7f9}
+      .panel{fill:#ffffff;stroke:#0d1b28;stroke-width:2}
+      .box{fill:#e7edf2;stroke:#8aa0b2;stroke-width:1.5}
+      .box2{fill:#f2f5f7;stroke:#8aa0b2;stroke-width:1.5;stroke-dasharray:6 4}
+      .accent{fill:#c9ebe7;stroke:#087f77;stroke-width:1.5}
+      .amber{fill:#fbe9bf;stroke:#b47a00;stroke-width:1.5}
+      .ln{stroke:#0d1b28;stroke-width:2;fill:none}
+      .thin{stroke:#8aa0b2;stroke-width:1.5;fill:none}
+      .t{fill:#0d1b28;font-size:14px}
+      .tb{fill:#0d1b28;font-size:16px;font-weight:700}
+      .tm{fill:#4a5b6a;font-size:12px}
+      .tt{fill:#087f77;font-size:15px;font-weight:700}
+      .tw{fill:#ffffff;font-size:12px;font-weight:700}
+      .dot{fill:#087f77}
+      .num{fill:#087f77;font-size:20px;font-weight:700}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1440" height="1020"/>
+  <text class="tb" x="24" y="40" font-size="22">澄川储能官网 · 线框图 v1.0（桌面 1440 / 手机 390）</text>
+  <text class="tm" x="24" y="60">说明：实线框 = 内容区；虚线框 = 可交互控件；青色 = 主操作；琥珀色 = 数值读数。所有页面共用顶栏、页脚、主题切换与移动菜单。</text>
+
+  <!-- A. 首页桌面 -->
+  <rect class="panel" x="20" y="76" width="690" height="424" rx="10"/>
+  <text class="tt" x="36" y="102">A · 首页 index.html（桌面 ≥ 1024px）</text>
+  <rect class="box" x="36" y="114" width="658" height="40" rx="6"/>
+  <text class="t" x="48" y="139">顶栏：品牌标记 + 首页 / 产品与选型 / 收益测算 / 项目案例 / 获取报价 + 主题切换</text>
+  <rect class="box2" x="36" y="164" width="380" height="128" rx="8"/>
+  <text class="tb" x="50" y="190">让每一度峰谷价差，</text>
+  <text class="tb" x="50" y="212">都变成企业的利润</text>
+  <text class="tm" x="50" y="234">副标题：面向工厂、园区与商业综合体的</text>
+  <text class="tm" x="50" y="250">工商业储能系统，从勘察到运维一站式交付。</text>
+  <rect class="accent" x="50" y="260" width="112" height="24" rx="12"/>
+  <text class="tw" x="64" y="277">获取报价 →</text>
+  <rect class="box2" x="172" y="260" width="112" height="24" rx="12"/>
+  <text class="tm" x="186" y="277">先算收益</text>
+  <rect class="amber" x="426" y="164" width="268" height="128" rx="8"/>
+  <text class="t" x="440" y="190">首屏内联 SVG 插画（无位图）</text>
+  <text class="tm" x="440" y="210">液冷一体柜 · 光伏板 · 能量流向</text>
+  <text class="tm" x="440" y="228">标注：谷充 / 峰放 / 需量管理</text>
+  <rect class="box" x="440" y="240" width="56" height="38" rx="4"/><rect class="box" x="506" y="228" width="56" height="50" rx="4"/><rect class="box" x="572" y="246" width="56" height="32" rx="4"/><rect class="box" x="638" y="236" width="44" height="42" rx="4"/>
+  <text class="tm" x="446" y="284">峰</text><text class="tm" x="512" y="284">平</text><text class="tm" x="578" y="284">谷</text><text class="tm" x="644" y="284">放</text>
+  <text class="tb" x="36" y="320">四项数据（heroStats）</text>
+  <rect class="box" x="36" y="330" width="155" height="52" rx="6"/><text class="num" x="48" y="356">3 款</text><text class="tm" x="48" y="374">标准化储能产品</text>
+  <rect class="box" x="203" y="330" width="155" height="52" rx="6"/><text class="num" x="215" y="356">10 个</text><text class="tm" x="215" y="374">行业样板案例</text>
+  <rect class="box" x="370" y="330" width="155" height="52" rx="6"/><text class="num" x="382" y="356">8000 次</text><text class="tm" x="382" y="374">电芯循环寿命</text>
+  <rect class="box" x="537" y="330" width="157" height="52" rx="6"/><text class="num" x="549" y="356">90 分钟</text><text class="tm" x="549" y="374">并网调试时长（内）</text>
+  <text class="tb" x="36" y="410">痛点 3 卡 → 产品系列 3 卡 → 速算入口 → 服务流程 4 步 → 精选案例 3 个 → 页脚</text>
+  <rect class="box2" x="36" y="420" width="150" height="64" rx="6"/><text class="t" x="46" y="442">痛点卡 1</text><text class="tm" x="46" y="460">峰段电价高</text><text class="tm" x="46" y="474">D1 · 图标 SVG</text>
+  <rect class="box2" x="196" y="420" width="150" height="64" rx="6"/><text class="t" x="206" y="442">痛点卡 2</text><text class="tm" x="206" y="460">需量电费超</text><text class="tm" x="206" y="474">D2 · 图标 SVG</text>
+  <rect class="box2" x="356" y="420" width="150" height="64" rx="6"/><text class="t" x="366" y="442">痛点卡 3</text><text class="tm" x="366" y="460">碳排考核紧</text><text class="tm" x="366" y="474">D3 · 图标 SVG</text>
+  <rect class="amber" x="516" y="420" width="178" height="64" rx="6"/><text class="tb" x="526" y="442">速算入口面板</text><text class="tm" x="526" y="460">跳转 calculator.html</text><text class="tm" x="526" y="476">「3 步算出回收期」</text>
+
+  <!-- B. 产品与选型 -->
+  <rect class="panel" x="730" y="76" width="690" height="424" rx="10"/>
+  <text class="tt" x="746" y="102">B · 产品与选型 products.html</text>
+  <text class="tb" x="746" y="128">规格对比表 #compare-table（三型号）</text>
+  <rect class="box" x="746" y="136" width="658" height="26" rx="4"/>
+  <text class="t" x="756" y="154">参数</text><text class="t" x="900" y="154">澄川 C100 液冷一体柜</text><text class="t" x="1080" y="154">澄川 C250 集装箱式</text><text class="t" x="1250" y="154">澄川 C500 储能舱</text>
+  <rect class="box2" x="746" y="166" width="658" height="20" rx="3"/><text class="tm" x="756" y="180">额定功率 kW</text><text class="tm" x="900" y="180">100</text><text class="tm" x="1080" y="180">250</text><text class="tm" x="1250" y="180">500</text>
+  <rect class="box2" x="746" y="190" width="658" height="20" rx="3"/><text class="tm" x="756" y="204">额定容量 kWh</text><text class="tm" x="900" y="204">215</text><text class="tm" x="1080" y="204">522</text><text class="tm" x="1250" y="204">1044</text>
+  <rect class="box2" x="746" y="214" width="658" height="20" rx="3"/><text class="tm" x="756" y="228">系统效率 / 单价 元·Wh⁻¹</text><text class="tm" x="900" y="228">0.88 / 0.95</text><text class="tm" x="1080" y="228">0.89 / 0.88</text><text class="tm" x="1250" y="228">0.90 / 0.82</text>
+  <text class="tm" x="746" y="252">其余行：循环寿命 8000 次、质保 5 年、适用配变、并机扩容、核心特点（来自 site-data.json）</text>
+  <rect class="box2" x="746" y="266" width="658" height="220" rx="8"/>
+  <text class="tb" x="762" y="292">选型向导 #sizer</text>
+  <text class="t" x="762" y="316">你的变压器容量（kVA）</text>
+  <rect class="box" x="762" y="328" width="300" height="22" rx="11"/><circle class="dot" cx="1004" cy="339" r="11"/>
+  <text class="num" x="1080" y="347">630</text><text class="tm" x="1142" y="347">kVA（315–2500，步长 5）</text>
+  <text class="tm" x="762" y="368">315</text><text class="tm" x="1030" y="368">2500</text>
+  <rect class="amber" x="762" y="382" width="188" height="44" rx="6"/><text class="tm" x="772" y="400">建议功率 #sz-power</text><text class="num" x="772" y="420">94.5 kW</text>
+  <rect class="amber" x="962" y="382" width="188" height="44" rx="6"/><text class="tm" x="972" y="400">建议容量 #sz-capacity</text><text class="num" x="972" y="420">189 kWh</text>
+  <rect class="accent" x="1162" y="382" width="228" height="44" rx="6"/><text class="tm" x="1172" y="400">推荐型号 #sz-model</text><text class="tb" x="1172" y="420">澄川 C100 液冷一体柜</text>
+  <rect class="box" x="762" y="436" width="628" height="34" rx="6"/>
+  <text class="tm" x="772" y="458">#sz-note：按配变容量的 15% 取建议功率、按 2 小时取建议容量；C100 额定 100 kW / 215 kWh，满足 94.5 kW / 189 kWh 需求。</text>
+
+  <!-- C. 收益测算 -->
+  <rect class="panel" x="20" y="520" width="690" height="470" rx="10"/>
+  <text class="tt" x="36" y="546">C · 收益测算 calculator.html</text>
+  <rect class="box2" x="36" y="558" width="250" height="250" rx="8"/>
+  <text class="tb" x="48" y="582">参数面板 #calc-form</text>
+  <text class="t" x="48" y="604">型号 #cf-model</text><rect class="box" x="48" y="612" width="224" height="24" rx="5"/><text class="tm" x="58" y="629">澄川 C100 · 215 kWh ▾</text>
+  <text class="t" x="48" y="654">峰谷价差 #cf-spread（0.30–1.20，步长 0.05）</text><rect class="box" x="48" y="662" width="170" height="18" rx="9"/><text class="tm" x="226" y="677">0.70 元/kWh</text>
+  <text class="t" x="48" y="702">每日循环 #cf-cycles</text><rect class="accent" x="48" y="710" width="70" height="24" rx="12"/><text class="tw" x="70" y="727">1 次</text><rect class="box" x="126" y="710" width="70" height="24" rx="12"/><text class="tm" x="148" y="727">2 次</text>
+  <text class="t" x="48" y="756">年运行天数 #cf-days（300–365，步长 5）</text><rect class="box" x="48" y="764" width="170" height="18" rx="9"/><text class="tm" x="226" y="779">330 天</text>
+  <rect class="box2" x="48" y="798" width="224" height="24" rx="12"/><text class="tm" x="116" y="814">#cf-reset 恢复默认</text>
+  <text class="tb" x="304" y="582">读数面板 #calc-out（aria-live）</text>
+  <rect class="accent" x="304" y="592" width="126" height="52" rx="6"/><text class="tw" x="312" y="610">年收益 #out-revenue</text><text class="tw" x="312" y="632" font-size="16">4.37 万元</text>
+  <rect class="box" x="438" y="592" width="126" height="52" rx="6"/><text class="tm" x="446" y="610">投资 #out-invest</text><text class="tb" x="446" y="632" font-size="16">20.43 万元</text>
+  <rect class="box" x="572" y="592" width="126" height="52" rx="6"/><text class="tm" x="580" y="610">年运维 #out-om</text><text class="tb" x="580" y="632" font-size="16">0.31 万元</text>
+  <rect class="box" x="304" y="652" width="126" height="52" rx="6"/><text class="tm" x="312" y="670">年净收益 #out-net</text><text class="tb" x="312" y="692" font-size="16">4.06 万元</text>
+  <rect class="amber" x="438" y="652" width="126" height="52" rx="6"/><text class="tm" x="446" y="670">回收期 #out-payback</text><text class="tb" x="446" y="692" font-size="16">5.03 年</text>
+  <rect class="box" x="572" y="652" width="126" height="52" rx="6"/><text class="tm" x="580" y="670">减排 #out-co2</text><text class="tb" x="580" y="692" font-size="16">35.6 t/年</text>
+  <rect class="box" x="304" y="712" width="394" height="36" rx="6"/><text class="tm" x="314" y="735">10 年累计净收益 #out-lifetime：20.22 万元（扣除初始投资）</text>
+  <rect class="box2" x="304" y="758" width="394" height="114" rx="8"/>
+  <text class="tm" x="316" y="778">canvas #cf-chart：累计净收益曲线（年 0 = −20.43 万元，约第 5.0 年过零，第 10 年 = 20.22 万元）</text>
+  <line class="thin" x1="326" y1="860" x2="684" y2="860"/><line class="thin" x1="326" y1="792" x2="326" y2="860"/>
+  <polyline class="ln" points="326,852 362,826 398,802 434,790 470,812 506,800 542,790 578,794 614,820 650,802 682,842"/>
+  <text class="tm" x="36" y="842">换算口径：年放电量 = 容量 × 效率 × 循环 × 天数；年收益 = 年放电量 × 价差；</text>
+  <text class="tm" x="36" y="860">投资 = 容量 × 单价；年运维 = 投资 × 1.5%；回收期 = 投资 ÷ 年净收益；</text>
+  <text class="tm" x="36" y="878">CO₂ = 年放电量 × 0.5703 kg/kWh；10 年累计 = 年净收益 × 10 − 投资。</text>
+  <rect class="box2" x="36" y="890" width="250" height="84" rx="8"/>
+  <text class="t" x="48" y="914">数据来源：site-data.json → calc</text>
+  <text class="tm" x="48" y="934">支持 ?model=c250 查询参数预选</text>
+  <text class="tm" x="48" y="952">URL 不同步参数；首屏即出结果</text>
+  <rect class="box2" x="304" y="884" width="394" height="90" rx="8"/>
+  <text class="t" x="316" y="908">口径提示与 FAQ 4 条（问答折叠 details）</text>
+  <text class="tm" x="316" y="928">结果随输入即时更新；数字用等宽字体，避免跳动</text>
+  <text class="tm" x="316" y="946">「测算结果不构成合同报价」声明常驻页脚上方</text>
+
+  <!-- D. 手机竖屏 -->
+  <rect class="panel" x="730" y="520" width="690" height="470" rx="10"/>
+  <text class="tt" x="746" y="546">D · 手机竖屏 390 × 844（三态）</text>
+  <rect class="box" x="746" y="562" width="200" height="408" rx="22"/>
+  <rect class="box" x="956" y="562" width="200" height="408" rx="22"/>
+  <rect class="box" x="1166" y="562" width="200" height="408" rx="22"/>
+  <text class="tm" x="760" y="590">D1 首页（折叠菜单）</text>
+  <rect class="box2" x="760" y="598" width="172" height="24" rx="5"/><text class="tm" x="768" y="614">澄川储能 · 菜单 · 主题</text>
+  <rect class="box2" x="760" y="628" width="172" height="86" rx="6"/><text class="t" x="768" y="650">让每一度峰谷价差，</text><text class="t" x="768" y="668">都变成企业的利润</text><text class="tm" x="768" y="686">按钮全宽、高度 44px</text>
+  <rect class="accent" x="760" y="700" width="172" height="20" rx="10"/><text class="tw" x="806" y="714">获取报价 →</text>
+  <rect class="box" x="760" y="730" width="80" height="44" rx="5"/><text class="num" x="766" y="758" font-size="14">3 款</text>
+  <rect class="box" x="852" y="730" width="80" height="44" rx="5"/><text class="num" x="858" y="758" font-size="14">10 个</text>
+  <rect class="box" x="760" y="782" width="80" height="44" rx="5"/><text class="num" x="766" y="810" font-size="14">8000 次</text>
+  <rect class="box" x="852" y="782" width="80" height="44" rx="5"/><text class="num" x="858" y="810" font-size="14">90 分钟</text>
+  <rect class="box2" x="760" y="836" width="172" height="52" rx="6"/><text class="t" x="768" y="858">痛点 3 卡纵向堆叠</text><text class="tm" x="768" y="876">单列，间距 16px</text>
+  <rect class="box2" x="760" y="896" width="172" height="56" rx="6"/><text class="t" x="768" y="918">产品卡 / 速算入口</text><text class="tm" x="768" y="936">无横向滚动，溢出裁切</text>
+
+  <text class="tm" x="970" y="590">D2 选型向导（滑块拖动后）</text>
+  <rect class="box2" x="970" y="598" width="172" height="24" rx="5"/><text class="tm" x="978" y="614">← 产品与选型</text>
+  <text class="t" x="970" y="642">你的变压器容量：1670 kVA</text>
+  <rect class="box" x="970" y="654" width="172" height="22" rx="11"/><circle class="dot" cx="1110" cy="665" r="11"/>
+  <rect class="amber" x="970" y="686" width="82" height="42" rx="5"/><text class="tm" x="976" y="703">建议功率</text><text class="t" x="976" y="720">250.5 kW</text>
+  <rect class="amber" x="1060" y="686" width="82" height="42" rx="5"/><text class="tm" x="1066" y="703">建议容量</text><text class="t" x="1066" y="720">501 kWh</text>
+  <rect class="accent" x="970" y="736" width="172" height="44" rx="5"/><text class="tm" x="978" y="753">推荐型号</text><text class="tb" x="978" y="771">澄川 C500 储能舱</text>
+  <rect class="box" x="970" y="788" width="172" height="44" rx="5"/><text class="tm" x="978" y="806">说明：#sz-note</text><text class="tm" x="978" y="822">1670 kVA 超过 C250 的 250 kW</text>
+  <rect class="box2" x="970" y="840" width="172" height="110" rx="6"/><text class="t" x="978" y="862">规格对比表 #compare-table</text><text class="tm" x="978" y="880">横向滚动容器，首列吸附</text><text class="tm" x="978" y="898">带「拖动查看全部型号」提示</text><text class="tm" x="978" y="916">选型结果下方出现「去测算」链接</text>
+
+  <text class="tm" x="1180" y="590">D3 询价成功 contact.html</text>
+  <rect class="box2" x="1180" y="598" width="172" height="24" rx="5"/><text class="tm" x="1188" y="614">← 获取报价</text>
+  <rect class="accent" x="1180" y="632" width="172" height="122" rx="8"/>
+  <text class="tw" x="1190" y="656" font-size="14">✓ 提交成功</text>
+  <text class="tw" x="1190" y="678">报价编号 #quote-id</text>
+  <text class="tw" x="1190" y="698">CC-20261229-0001</text>
+  <text class="tw" x="1190" y="720">#quote-summary：姓名 / 公司 /</text>
+  <text class="tw" x="1190" y="736">地区 / 型号 / 手机</text>
+  <rect class="box" x="1180" y="764" width="172" height="22" rx="11"/><text class="tm" x="1218" y="780">再填一份 #quote-again</text>
+  <text class="t" x="1180" y="810">最近提交 #lead-list（最多 20 条）</text>
+  <rect class="box2" x="1180" y="820" width="172" height="34" rx="5"/><text class="tm" x="1188" y="841">CC-20261229-0001 · 王工 · 630 kVA</text>
+  <rect class="box2" x="1180" y="860" width="172" height="34" rx="5"/><text class="tm" x="1188" y="881">CC-20261229-0002 · 李经理 · 800 kVA</text>
+  <text class="tm" x="1180" y="914">localStorage 键 cc-leads-v1</text>
+  <text class="tm" x="1180" y="932">表单错误逐字段提示，role=status 播报</text>
+  <text class="tm" x="1180" y="950">成功后焦点移到成功面板标题</text>
+
+  <text class="tm" x="24" y="1008">通用规则：触控目标 ≥ 44px；focus-visible 3px 外框；prefers-reduced-motion 下关闭动效；不加载任何外部字体、图片或脚本。</text>
+</svg>

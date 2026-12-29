@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品与选型 | 澄川储能 · 工商业储能系统官网</title>
+<meta name="description" content="澄川储能三款标准化储能产品 C100 / C250 / C500 规格对比，以及按变压器容量 315–2500 kVA 的选型向导。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%277%27%20fill%3D%27%2307756e%27%2F%3E%3Cpath%20d%3D%27M18%205%209%2018h5.5L16%2027l8.5-13H19z%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E">
+<script>(function(){try{var t=localStorage.getItem("cc-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="澄川储能 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="2" y="2" width="28" height="28" rx="8" fill="var(--c-accent)"/><path d="M18 5 9 18h5.5L16 27l8.5-13H19z" fill="var(--c-accent-ink)"/></svg>
+        <span class="brand-text">澄川储能<small>CHENGCHUAN ENERGY</small></span>
+      </a>
+      <button class="icon-btn" id="btn-theme" type="button" aria-label="切换深色或浅色主题" title="切换主题"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">主题</span></button>
+      <button class="icon-btn nav-toggle" id="btn-nav" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="products.html" data-nav="products" aria-current="page">产品与选型</a>
+        <a href="calculator.html" data-nav="calculator">收益测算</a>
+        <a href="cases.html" data-nav="cases">项目案例</a>
+        <a href="contact.html" data-nav="contact">获取报价</a>
+      </nav>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">产品与选型</span></nav>
+        <p class="kicker">产品与选型</p>
+        <h1 id="page-title">三款标准化储能产品，按配变容量一步选型</h1>
+        <p class="lead">先看规格对比表，再用选型向导输入变压器容量：按 15% 取建议功率、按 2 小时取建议容量，自动匹配最合适的型号。</p>
+      </div>
+    </section>
+
+    <section class="section" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">规格对比</p>
+            <h2 id="compare-title">C100 / C250 / C500 关键参数</h2>
+            <p>绿色数字为该行更优的一侧（功率、容量、效率、寿命越高越好，单价越低越好）；表格由 <code>js/data.js</code> 渲染。</p>
+          </div>
+        </div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="三款型号规格对比表，可横向滚动">
+          <table class="compare" id="compare-table">
+            <caption>澄川储能三款标准型号规格对比（数据来自 assets/site-data.json）</caption>
+          </table>
+        </div>
+        <p class="table-hint">小屏上可左右拖动表格查看全部三列，首列参数名保持固定。</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="sizer" aria-labelledby="sizer-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">选型向导</p>
+            <h2 id="sizer-title">告诉我变压器容量，给出建议功率、容量与型号</h2>
+            <p>拖动滑块或点快捷档位：建议功率 = 配变容量 × 15%，建议容量 = 建议功率 × 2 小时；选取同时满足功率与容量要求的最小型号。</p>
+          </div>
+        </div>
+        <div class="sizer-grid">
+          <form class="panel sizer-controls" id="sizer-form" aria-label="选型向导">
+            <div class="field">
+              <label for="sz-kva">变压器容量（kVA）</label>
+              <div class="range-row">
+                <input type="range" id="sz-kva" min="315" max="2500" step="5" value="630" aria-describedby="sz-note">
+                <output class="range-value" id="sz-kva-out" for="sz-kva">630 kVA</output>
+              </div>
+              <div class="range-scale" aria-hidden="true"><span>315</span><span>1000</span><span>1700</span><span>2500</span></div>
+            </div>
+            <div class="sizer-presets" role="group" aria-label="常用容量快捷档位">
+              <span>常用档位：</span>
+              <button class="chip" type="button" data-kva="630" aria-pressed="true">630 kVA</button>
+              <button class="chip" type="button" data-kva="800" aria-pressed="false">800 kVA</button>
+              <button class="chip" type="button" data-kva="1600" aria-pressed="false">1600 kVA</button>
+              <button class="chip" type="button" data-kva="1670" aria-pressed="false">1670 kVA</button>
+              <button class="chip" type="button" data-kva="2500" aria-pressed="false">2500 kVA</button>
+            </div>
+          </form>
+          <div class="sizer-result">
+            <div class="readout-grid" id="sizer-out" aria-live="polite">
+              <div class="readout readout-accent"><span class="readout-label">建议功率</span><strong class="readout-value" id="sz-power">94.5 kW</strong></div>
+              <div class="readout readout-accent"><span class="readout-label">建议容量</span><strong class="readout-value" id="sz-capacity">189 kWh</strong></div>
+              <div class="readout readout-good"><span class="readout-label">推荐型号</span><strong class="readout-value" id="sz-model">澄川 C100 液冷一体柜</strong></div>
+            </div>
+            <p class="sizer-note" id="sz-note" role="status" aria-live="polite">按配变容量的 15% 取建议功率、按 2 小时取建议容量；澄川 C100 额定 100 kW / 215 kWh，满足 94.5 kW / 189 kWh 需求。</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" id="sz-go" href="calculator.html?model=c100">用推荐型号去测算 →</a>
+              <a class="btn btn-ghost" href="contact.html">让顾问出方案</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq-product" aria-labelledby="faq-product-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">选型常见问题</p>
+            <h2 id="faq-product-title">关于选型口径的三个说明</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>为什么建议功率按配变容量的 15% 取？</summary><p>这是行业里常用的经验比例：储能功率约为配变容量的 15%，可以在不明显改变用户用电结构的前提下削峰填谷，也便于并网审批。实际项目以现场负荷曲线为准。</p></details>
+          <details class="faq-item"><summary>一台型号不够用怎么办？</summary><p>可以并机扩容：C100 支持 2 台并联至 200 kW / 430 kWh，C250 支持 4 台并联至 1 MW / 2.09 MWh；更大规模可选用 C500 组成 2.5 MW / 5.22 MWh 方阵。</p></details>
+          <details class="faq-item"><summary>5 年质保包含哪些内容？</summary><p>包含电芯、PCS、液冷与消防系统的非人为损坏维修，以及云端 EMS 平台服务；年运维费用按初始投资的 1.5% 计取，用于巡检与备件。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">澄川储能 <span>CHENGCHUAN ENERGY</span></p>
+        <p class="footer-slogan">让每一度峰谷价差，都变成企业的利润</p>
+        <p class="footer-note">本网站是 Visual Coding 训练与评测用的虚构品牌官网：企业、型号、案例、地址与联系方式均为虚构，不含任何真实客户数据。</p>
+      </div>
+      <nav class="footer-col" aria-label="页脚导航">
+        <h2>快速导航</h2>
+          <a href="index.html">首页</a>
+          <a href="products.html">产品与选型</a>
+          <a href="calculator.html">收益测算</a>
+          <a href="cases.html">项目案例</a>
+          <a href="contact.html">获取报价</a>
+      </nav>
+      <div class="footer-col">
+        <h2>联系我们</h2>
+        <p>服务热线：400-820-0716</p>
+        <p>邮箱：hello@chengchuan.example</p>
+        <p>地址：浙江省杭州市滨江区澄川路 88 号（虚构地址）</p>
+        <p>营业时间：周一至周六 8:30–18:00</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 澄川储能（虚构品牌）· 本站不联网、不收集真实个人信息，询价记录只保存在你的浏览器本地。</p>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
