@@ -2,7 +2,7 @@
 
 本文件记录《澄川储能 · 工商业储能系统官网》题包的实际运行结果，供验收时对照复现。所有数字都来自本机真实运行，不是估算。
 
-本次验证结论：**自检 570 / 570 项通过，e2e 206 / 206 项通过**（2026-12-29，北京时间）。
+本次验证结论：**自检 574 / 574 项通过，e2e 206 / 206 项通过**（2026-12-29，北京时间）。
 
 ## 1. 验证环境
 
@@ -24,7 +24,7 @@
 
 末行输出格式：
 
-    ==== 自检结果：570 / 570 项通过 ====
+    ==== 自检结果：574 / 574 项通过 ====
 
 逐节统计（本次实际输出）：
 
@@ -33,12 +33,12 @@
 | 1 | 交付文件齐全与静态约束（24 个路径 + screenshots/、无外链、无网络 API、无位图 / 字体、无凭证字样、无内联 style、脚本顺序、wireframes.svg 合法） | 65 / 65 |
 | 2 | HTML 结构与可访问性（标题 / 描述、唯一 h1、导航顺序与 aria-current、footer 虚构声明、skip link、label 关联、aria 属性、按钮 type、站内引用可解析、装饰 SVG 标 aria-hidden、#cf-chart 的 role 与 aria-label） | 256 / 256 |
 | 3 | 数据与同源一致性（data.js 与 site-data.json 深比较、3 款型号、10 条案例、6 行业、5 地区、测算默认值与范围、CO₂ 因子、选型测试用例、汇总数字） | 52 / 52 |
-| 4 | 设计变量与 CSS 变量（浅色 13 色 + 深色 13 色逐项相等、`prefers-color-scheme` 兜底、断点集合、圆角 / 版心 / 触控 / 页头 / 首屏最小高、间距、阴影、字体栈、18 组对比度、变量块外零颜色字面量） | 25 / 25 |
+| 4 | 设计变量与 CSS 变量（浅色 13 色 + 深色 13 色逐项相等、`prefers-color-scheme` 兜底、断点集合、圆角 / 版心 / 触控 / 页头 / 首屏最小高、间距、阴影、字体栈、18 组对比度、两处读数卡实色 ink 与 opacity 断言、测算页型号下拉右侧留白与省略号、变量块外零颜色字面量） | 28 / 28 |
 | 5 | calc.js 纯函数数值（`recommend` 边界与全量扫描、`arbitrage` / `arbitrageForModel`、boost / 低价差 / 零价差、C250 / C500 默认、四个格式化函数、10 年 `yearly` 的 11 个点、案例筛选 / 排序 / 汇总、`validateLead` / `makeQuoteId` / `pushLead`） | 85 / 85 |
-| 6 | 文档、许可与截图（brief 的 R1–R16 与映射表、rubric 的 Q1–Q14 与三类要素、LICENSE、SOURCES、VERIFICATION、DIFFERENTIATION、README、site/README、11 张截图与 e2e 生成清单、文档无未完成标记） | 87 / 87 |
+| 6 | 文档、许可与截图（brief 的 R1–R16 与映射表、rubric 的 Q1–Q14 与三类要素、LICENSE、SOURCES、VERIFICATION、DIFFERENTIATION、README、site/README、11 张截图与 e2e 生成清单、文档无未完成标记、rubric Q9 编号后缀示例） | 88 / 88 |
 | 7 | 汇总（各节 PASS 统计与总计） | 通过 |
 
-合计：65 + 256 + 52 + 25 + 85 + 87 = 570；自检通过 570 / 570，退出码 0。
+合计：65 + 256 + 52 + 28 + 85 + 88 = 574；自检通过 574 / 574，退出码 0。
 
 ## 3. 端到端验收（tests/e2e_playwright.py）
 
@@ -136,7 +136,7 @@
 | Firefox、Safari、iOS Safari 等非 Chromium 浏览器 | 未测 | e2e 仅在 Chrome（或 Edge / 内置 Chromium）上运行；成品只使用标准 ES5、Canvas 2D 与 localStorage，但未逐一实测 |
 | 真机触屏的点击手感 | 未测 | e2e 以 390×844 触屏上下文测量了按钮、.btn 链接、快捷档位与下拉的渲染高度（≥ 44px），未在真机上体验 |
 | 双击 HTML 文件以 file:// 直接打开 | 未在 e2e 中自动验证 | 设计上不依赖 fetch / 模块加载 / 绝对路径，e2e 通过脚本自起的本机静态服务访问；file:// 打开未自动覆盖 |
-| 对比度数值的运行时校验 | 未在 e2e 中动态测量 | 18 组对比度由自检第 4 节按 design-tokens.json 的色值静态计算；e2e 只在运行时读取 --c-bg 等变量与 canvas 像素验证主题生效 |
+| 对比度数值的运行时校验 | 未在 e2e 中动态测量 | 18 组对比度由自检第 4 节按 design-tokens.json 的色值静态计算；两张读数卡（.readout-good / .readout-accent）另由自检第 4 节静态核对 CSS 规则使用实色 ink 且 opacity 为 1，未在 e2e 中逐像素测量读数卡文字；e2e 只在运行时读取 --c-bg 等变量与 canvas 像素验证主题生效 |
 | 字体渲染差异（系统缺少默认字体栈中的字体时） | 未测 | 页面只使用系统字体栈（无 Web 字体），截图来自本机 Windows 的 Chrome；其它系统的字形宽度可能略有差异 |
 | 视觉审美、留白舒适度等主观感受 | 无法自动验证 | 提供 11 张截图（screenshots/）供人工判断 |
 | 低端设备上的动画流畅度 | 未测 | 只做了功能与视觉验证，未做性能采样 |
@@ -145,6 +145,6 @@
 ## 6. 与仓库 commit 的对应方式
 
 - 题包在仓库中位于 `corporate-site-chengchuan/` 目录（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）。
-- 本次验证（自检 570 / 570、e2e 206 / 206）运行时的题包内容，对应 **题包内容提交（pack commit）：`d48b1384c3b81d4ab6124a4cc259874caeb1f820`**，即把 `deliverables/8377/` 全部文件收入 `corporate-site-chengchuan/` 的那次提交。
+- 本次验证（自检 574 / 574、e2e 206 / 206）运行时的题包内容，对应 **题包内容提交（pack commit）：`d48b1384c3b81d4ab6124a4cc259874caeb1f820`**，即把 `deliverables/8377/` 全部文件收入 `corporate-site-chengchuan/` 的那次提交。
 - 该提交之后仅有一次只针对本文件的提交：把本文件中的两处标记替换为上述完整 40 位 commit 哈希，不涉及任何其它文件；之后的 HEAD 为补哈希提交，题包内容与 `d48b1384c3b81d4ab6124a4cc259874caeb1f820` 完全一致。
-- 复核方法：检出 `d48b1384c3b81d4ab6124a4cc259874caeb1f820`（或其后任一提交）后进入 `corporate-site-chengchuan/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 570 / 570 与 206 / 206；若后续提交改动了题包内文件，以新提交上重跑的结果为准。
+- 复核方法：检出 `d48b1384c3b81d4ab6124a4cc259874caeb1f820`（或其后任一提交）后进入 `corporate-site-chengchuan/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 574 / 574 与 206 / 206；若后续提交改动了题包内文件，以新提交上重跑的结果为准。

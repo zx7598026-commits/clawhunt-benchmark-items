@@ -7,7 +7,7 @@
 
 - 直接双击任一 HTML 文件即可打开（经典脚本 + 相对路径，不发起网络请求）。
 - 或在题包根目录启动任意静态服务器，例如 `python -m http.server 8000 --directory site`，再用浏览器访问本机 8000 端口的首页。
-- 回归检查：在题包根目录运行 `node tests/selfcheck.mjs`（静态约束与纯函数自检，共 570 项）和 `python -X utf8 tests/e2e_playwright.py`（无头浏览器端到端 206 项，并生成 screenshots/ 下的 11 张截图）。
+- 回归检查：在题包根目录运行 `node tests/selfcheck.mjs`（静态约束与纯函数自检，共 574 项）和 `python -X utf8 tests/e2e_playwright.py`（无头浏览器端到端 206 项，并生成 screenshots/ 下的 11 张截图）。
 
 ## 分层
 
@@ -59,4 +59,4 @@
 | R13 内容与文案 | 首页痛点 / 产品 / 流程 / 精选案例 / FAQ 与产品页、404 页的固定内容；全站标注虚构品牌 |
 | R14 单一数据来源 | `js/data.js` 由 `assets/site-data.json` 原样生成；`style.css` 的 13 个浅色与 13 个深色 `--c-*` 变量与 `assets/design-tokens.json` 逐项相等 |
 | R15 纯静态与隐私 | 无后端、无外链、无网络 API、无第三方文件；经典脚本；不收集真实个人信息；联系电话与邮箱为虚构占位说明 |
-| R16 工程与验收 | `tests/selfcheck.mjs` 570 项与 `tests/e2e_playwright.py` 206 项全过；screenshots/ 11 张截图；授权与来源文档见题包根目录 |
+| R16 工程与验收 | `tests/selfcheck.mjs` 574 项与 `tests/e2e_playwright.py` 206 项全过；screenshots/ 11 张截图；授权与来源文档见题包根目录 |

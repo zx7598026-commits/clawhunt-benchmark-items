@@ -24,7 +24,7 @@
 | `site/css/style.css` | 全部样式：浅 / 深两套变量块、`prefers-color-scheme` 兜底、4 个断点、reduced-motion、卡片与表单样式 | 原创 | MIT | 变量声明块之外无颜色字面量 |
 | `site/*.html`（index / products / calculator / cases / contact / 404） | 6 个语义化页面、内联 SVG 图标与系统示意插画、data URI 站点图标 | 原创 | MIT | 无内联 `style` 属性、无位图、无外链、无网络接口 |
 | `site/README.md` | 运行说明、分层说明、页面与标识清单、R1–R16 对照表 | 原创 | CC-BY-4.0 | 面向验收者 |
-| `tests/selfcheck.mjs` | 7 节 570 项：静态约束、HTML 结构与可访问性、数据同源、设计变量、纯函数数值、文档与截图 | 原创，仅用 Node 内置模块 | MIT | 零 npm 依赖 |
+| `tests/selfcheck.mjs` | 7 节 574 项：静态约束、HTML 结构与可访问性、数据同源、设计变量、纯函数数值、文档与截图 | 原创，仅用 Node 内置模块 | MIT | 零 npm 依赖 |
 | `tests/e2e_playwright.py` | 15 节 206 项无头浏览器端到端验收，并生成 11 张截图 | 原创；使用开源的 Playwright 作为测试运行器（不随包分发）与本机 Chrome / Edge | MIT（脚本）；Playwright 遵循其自身 Apache-2.0 许可 | 仅访问脚本自起的 127.0.0.1 静态服务 |
 | `screenshots/*.png`（11 张） | 桌面 9 张 + 手机 2 张界面截图 | 由 `tests/e2e_playwright.py` 实际运行生成 | CC-BY-4.0 | 画面全部来自本包 `site/` 的虚构内容 |
 | `README.md`、`brief.md`、`rubric.md`、`VERIFICATION.md`、`DIFFERENTIATION.md`、`LICENSE` | 导航、原始需求、验收标准、验证记录、去重说明、许可 | 原创 | CC-BY-4.0 | 文档中不出现真实企业或真实个人信息 |

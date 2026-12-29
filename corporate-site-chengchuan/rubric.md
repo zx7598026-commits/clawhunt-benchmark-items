@@ -30,7 +30,7 @@
 - **判定口径**
   - 判定为「是」：浅色与深色各 13 个语义色与 `assets/design-tokens.json` 逐项相等（浅色 `--c-bg: #f2f5f7`、`--c-accent: #07756e`；深色 `--c-bg: #0b131b`、`--c-accent: #3fd0c2`）；未手动选择时跟随系统且 `<html>` 不带静态 `data-theme`；点击 `#btn-theme` 后 `html[data-theme]` 在 light / dark 间切换并写入 `localStorage["cc-theme"]`，换页保持；切换后测算页 canvas 曲线按新主题重绘（像素签名变化）；tokens 中声明的 18 组文字 / 背景对比度全部 ≥ 4.5:1（深色正文对比约 12:1），正文与强调色上的文字均清晰可读。
   - 判定为「否」：任一语义色与 tokens 不一致；主题不持久化或换页回到默认；主题切换后曲线仍是旧配色；任一正文组合对比度低于 4.5:1。
-- **验证方法**：复跑 `tests/selfcheck.mjs` 第 4 节（三个变量块逐项比对、18 组对比度）；复跑 `tests/e2e_playwright.py` 第 3 节（切换、持久化、`--c-bg` 读数）与第 7 节（深色下 canvas 重绘）；对照截图 02-home-dark 与 07-calculator-c500-dark。
+- **验证方法**：复跑 `tests/selfcheck.mjs` 第 4 节（三个变量块逐项比对、18 组对比度、读数卡实色与 opacity 断言、测算页下拉右侧留白）；复跑 `tests/e2e_playwright.py` 第 3 节（切换、持久化、`--c-bg` 读数）与第 7 节（深色下 canvas 重绘）；对照截图 02-home-dark 与 07-calculator-c500-dark。
 - **证据索引**：自检第 4 节（浅色 / 深色 / prefers-color-scheme 兜底块与 tokens 逐项相等、对比度计算）；e2e 第 3 节（主题切换、aria-pressed、cc-theme、跨页持久化）与第 7 节（切到深色后 canvas 像素再次变化、--c-bg 读数）；截图 02、07。
 
 ### Q4 设计系统与素材同源
@@ -84,7 +84,7 @@
 
 - **分组**：功能
 - **判定口径**
-  - 判定为「是」：提交成功后 `localStorage["cc-leads-v1"]` 写入 1 条记录，字段含 `id`、`name`、`company`、`phone`、`region`、`regionLabel`、`model`、`modelLabel`、`message`、`createdAt`（ISO 字符串）、`createdAtText`（`YYYY-MM-DD HH:MM`）；列表 `#lead-list` 显示新记录并隐藏 `#lead-empty`；刷新页面后记录仍在、成功面板恢复隐藏；连续提交 21 份后存储与列表都只保留 20 条，首条编号后缀 `-0021`、末条 `-0022`（最早那份被截掉），列表最新在前；型号选「暂不确定，请顾问推荐」时记录 `model="undecided"`、`modelLabel="暂不确定，请顾问推荐"`；全站页面加载与交互全程无 console error / pageerror，所有请求（桌面端累计不少于 24 个）都指向本机静态服务，无外部 URL、无网络 API、无第三方文件。
+  - 判定为「是」：提交成功后 `localStorage["cc-leads-v1"]` 写入 1 条记录，字段含 `id`、`name`、`company`、`phone`、`region`、`regionLabel`、`model`、`modelLabel`、`message`、`createdAt`（ISO 字符串）、`createdAtText`（`YYYY-MM-DD HH:MM`）；列表 `#lead-list` 显示新记录并隐藏 `#lead-empty`；刷新页面后记录仍在、成功面板恢复隐藏；连续提交 21 份后存储与列表都只保留 20 条，列表最新在前，首条（最新）编号后缀 `-0021`、末条（最旧保留）`-0002`（最早的 `-0001` 被截掉）；型号选「暂不确定，请顾问推荐」时记录 `model="undecided"`、`modelLabel="暂不确定，请顾问推荐"`；全站页面加载与交互全程无 console error / pageerror，所有请求（桌面端累计不少于 24 个）都指向本机静态服务，无外部 URL、无网络 API、无第三方文件。
   - 判定为「否」：记录不持久化或刷新后丢失；未在 20 条处截断；记录字段缺失或型号标签为空；出现任何外部请求、网络接口调用或脚本报错。
 - **验证方法**：复跑 `tests/e2e_playwright.py` 第 12 节（记录字段、刷新保留、连续 21 次提交的 20 条上限与倒序）、第 1 节与桌面端末项（零外部请求、零 console error）；复跑 `tests/selfcheck.mjs` 第 1 节（无外链、无协议相对地址、无网络 API、无位图 / 字体、无凭证字样）与第 5 节（`pushLead` 不修改入参、上限为 1 与 20 的边界）。
 - **证据索引**：自检第 1 节（site/ 静态约束与凭证扫描）、第 5 节（pushLead 与 makeQuoteId 边界）；e2e 第 1 节（请求清单全部本机）、第 12 节（localStorage 字段、reload 保留、21 次提交后 -0022 到 -0003 的 20 条）、第 14 节（手机端 undecided 记录）。
@@ -116,7 +116,7 @@
   - 判定为「是」：18 组正文 / 背景组合对比度全部 ≥ 4.5:1（含浅色正文 #0d1b28 对 #f2f5f7、强调色上的文字 #ffffff 对 #07756e、辅助色上的文字 #1a1300 对 #e8a100，以及深色对应组合）；浅色与深色各 13 个语义色与 tokens 零偏差；6 页在 390×844 下 `scrollWidth` 均等于 390；手机端被测控件高度均 ≥ 44px；`screenshots/` 恰有 11 张指定名称的截图且每张大于 5 KB、无清单外 PNG；6 个 HTML 内联 `style` 数量为 0，脚本中六位十六进制颜色数量为 0。
   - 判定为「否」：任一对比度低于 4.5:1；语义色与 tokens 有偏差；任一页在 390 宽溢出；任一被测控件低于 44px；截图缺失、小于 5 KB 或出现清单外文件。
 - **验证方法**：复跑 `tests/selfcheck.mjs` 第 4 节（对比度计算、变量逐项比较）、第 1 节（内联 style、脚本颜色字面量）与第 6 节（截图数量与大小）；复跑 `tests/e2e_playwright.py` 第 13 节（溢出与触控目标测量）与第 15 节（截图产物）。
-- **证据索引**：自检第 4 节（18 组对比度、tokens 一致性）、第 1 节（静态约束）、第 6 节（截图清单）；e2e 第 13 节（390 宽测量、44px 扫描）与第 15 节（11 张截图 > 5 KB、无多余 PNG）。
+- **证据索引**：自检第 4 节（18 组对比度、读数卡实色断言、tokens 一致性）、第 1 节（静态约束）、第 6 节（截图清单）；e2e 第 13 节（390 宽测量、44px 扫描）与第 15 节（11 张截图 > 5 KB、无多余 PNG）。
 
 ### Q13 数据、文档与授权一致性
 
@@ -131,7 +131,7 @@
 
 - **分组**：定量
 - **判定口径**
-  - 判定为「是」：在干净环境按 `README.md` 操作可完成三次复跑——(1) `node tests/selfcheck.mjs` 末行输出「自检结果：570 / 570 项通过」，退出码 0，7 个小节全部 PASS；(2) `python -X utf8 tests/e2e_playwright.py` 末行输出「结果：206 / 206 项通过」，退出码 0，15 个小节全过并重新生成 11 张截图；(3) 用静态服务器或直接双击均可打开首页。两份脚本均为自包含：自检不依赖第三方包，e2e 只依赖 playwright 与本机 Chrome / Edge；`README.md` 与 `VERIFICATION.md` 写明的通过数与本次实测一致，且 `VERIFICATION.md` 记录了对应的提交哈希、关键数值与未测声明。
+  - 判定为「是」：在干净环境按 `README.md` 操作可完成三次复跑——(1) `node tests/selfcheck.mjs` 末行输出「自检结果：574 / 574 项通过」，退出码 0，7 个小节全部 PASS；(2) `python -X utf8 tests/e2e_playwright.py` 末行输出「结果：206 / 206 项通过」，退出码 0，15 个小节全过并重新生成 11 张截图；(3) 用静态服务器或直接双击均可打开首页。两份脚本均为自包含：自检不依赖第三方包，e2e 只依赖 playwright 与本机 Chrome / Edge；`README.md` 与 `VERIFICATION.md` 写明的通过数与本次实测一致，且 `VERIFICATION.md` 记录了对应的提交哈希、关键数值与未测声明。
   - 判定为「否」：任一脚本无法启动、有失败项或退出码非 0；末行不是全通过；文档记录的通过数与实测不一致；缺失任一脚本或截图。
 - **验证方法**：在题包根目录依次运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，记录末行与退出码；核对 `README.md`、`VERIFICATION.md` 中的数字与提交哈希；查看 `screenshots/` 文件数与修改时间。
-- **证据索引**：自检第 7 节（各小节 PASS 统计与「==== 自检结果：570 / 570 项通过 ====」）；e2e 第 15 节（截图产物）与末行「==== 结果：206 / 206 项通过 ====」；`VERIFICATION.md` 的复跑命令、输出格式与提交哈希说明。
+- **证据索引**：自检第 7 节（各小节 PASS 统计与「==== 自检结果：574 / 574 项通过 ====」）；e2e 第 15 节（截图产物）与末行「==== 结果：206 / 206 项通过 ====」；`VERIFICATION.md` 的复跑命令、输出格式与提交哈希说明。

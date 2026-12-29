@@ -401,6 +401,9 @@ section("4. 设计变量与 CSS 变量");
     ["dark", "accentInk", "accent", 4.5], ["dark", "accent2Ink", "accent2", 4.5]
   ];
   const fails = pairs.filter(([t, a, b, min]) => contrast(tokens[t][a], tokens[t][b]) < min);
+  check(/\.readout-accent \.readout-label, \.readout-accent \.readout-sub \{ color: var\(--c-accent-2-ink\); opacity: 1; \}/.test(css), "琥珀读数卡（readout-accent）的标签与副标题均用 accent-2-ink 实色、不降透明度（accent-2 底上不出现 muted 辅助文字）");
+  check(/\.readout-good \.readout-label, \.readout-good \.readout-sub \{ color: var\(--c-accent-ink\); opacity: 1; \}/.test(css), "绿色读数卡（readout-good）的标签与副标题均用 accent-ink 实色、不降透明度");
+  check(/\.calc-form select \{ padding-right: 2\.4rem; text-overflow: ellipsis; \}/.test(css), "测算页型号下拉预留右侧箭头空间（padding-right 2.4rem，文字不再被裁切）");
   check(fails.length === 0, "深浅两套配色的 18 组文字 / 背景对比度全部达标（正文与数字 ≥ 7:1 或 4.5:1）", fails.map(([t, a, b, min]) => t + "." + a + "/" + b + "=" + contrast(tokens[t][a], tokens[t][b]).toFixed(2) + "<" + min).join("; "));
   const sample = [contrast(tokens.light.accent, tokens.light.surface), contrast(tokens.light.muted, tokens.light.surface), contrast(tokens.dark.ink, tokens.dark.surface)];
   console.log("  （参考对比度：light accent/白 " + r4(sample[0]) + "，light muted/白 " + r4(sample[1]) + "，dark ink/surface " + r4(sample[2]) + "）");
@@ -571,6 +574,7 @@ section("6. 文档、许可与截图");
     check(visual === 4 && func === 6 && quant === 4, "rubric 分组：视觉 Q1–Q4 共 4 条、功能 Q5–Q10 共 6 条、定量 Q11–Q14 共 4 条");
     check((rubric.match(/判定口径/g) || []).length >= 14 && (rubric.match(/验证方法/g) || []).length >= 14 && (rubric.match(/证据索引/g) || []).length >= 14, "每条 rubric 均含判定口径、验证方法、证据索引");
     check((rubric.match(/判定为「是」|是：/g) || []).length >= 14 && (rubric.match(/判定为「否」|否：/g) || []).length >= 14, "每条 rubric 均给出「是」「否」两种判定口径");
+    check(rubric.includes("末条（最旧保留）`-0002`") && !/末条 `-0022`/.test(rubric) && rubric.includes("首条（最新）编号后缀 `-0021`"), "rubric Q9 的编号后缀示例与实现 / e2e 一致（首条 -0021、末条 -0002，不再出现 -0022 笔误）");
     check(/4\.37 万元/.test(rubric) && /5\.03 年/.test(rubric) && /35\.6 t\/年/.test(rubric) && /20\.22 万元/.test(rubric) && /4\.57 年/.test(rubric) && /4\.19 年/.test(rubric) && /1\.85 年/.test(rubric), "定量 rubric 写明默认与其它工况的关键数值（4.37 万元 / 5.03 年 / 35.6 t/年 / 20.22 万元 / 4.57 年 / 4.19 年 / 1.85 年）");
     check(/94\.5 kW/.test(rubric) && /189 kWh/.test(rubric) && /250\.5 kW/.test(rubric) && /501 kWh/.test(rubric) && /150\.2 万元/.test(rubric) && /70\.9 万元/.test(rubric), "定量 rubric 写明选型与案例汇总数值（94.5 kW / 189 kWh / 250.5 kW / 501 kWh / 150.2 万元 / 70.9 万元）");
     for (const id of qIds) {
