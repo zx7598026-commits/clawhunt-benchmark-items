@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <title>齿轮小邮差 · 界面线框 Wireframes</title>
+  <desc>六张低保真线框：标题画面、选关画面、游戏进行中 HUD、暂停遮罩、通关结算、手机竖屏触摸布局。CC-BY-4.0。</desc>
+  <rect width="1280" height="900" fill="#f7f5f0"/>
+  <text x="40" y="46" font-size="26" font-weight="800" fill="#1f2433">齿轮小邮差 · 界面线框 <tspan font-size="15" font-weight="600" fill="#5d6475">Wireframes · 960×544 画布（等比缩放，无横向滚动）</tspan></text>
+  <text x="1240" y="44" font-size="12.5" fill="#5d6475" text-anchor="end">低保真：只表达区域划分与信息层级；配色与组件见 styleboard.svg，实机画面见 screenshots/</text>
+
+  <!-- ============ 1. 标题画面 ============ -->
+  <g>
+    <clipPath id="c1"><rect x="40" y="92" width="384" height="218" rx="10"/></clipPath>
+    <g clip-path="url(#c1)">
+      <rect x="40" y="92" width="384" height="218" fill="#1b2340"/>
+      <circle cx="350" cy="140" r="50" fill="none" stroke="#ffd166" stroke-opacity="0.28" stroke-width="10"/>
+      <circle cx="350" cy="140" r="18" fill="none" stroke="#ffd166" stroke-opacity="0.4" stroke-width="5"/>
+      <circle cx="92" cy="236" r="34" fill="none" stroke="#c4cbe6" stroke-opacity="0.18" stroke-width="9"/>
+      <circle cx="330" cy="262" r="22" fill="none" stroke="#c4cbe6" stroke-opacity="0.2" stroke-width="6"/>
+      <rect x="40" y="278" width="384" height="32" fill="#c98a4b"/><rect x="40" y="278" width="384" height="4" fill="#f2c078"/>
+      <text x="232" y="150" font-size="26" font-weight="900" fill="#ffe6a3" text-anchor="middle">齿轮小邮差</text>
+      <text x="232" y="167" font-size="9" fill="#c4cbe6" text-anchor="middle">GEAR POSTMAN · 原创 2D 像素平台跳跃 · 三关</text>
+      <rect x="168" y="180" width="128" height="26" rx="8" fill="#ffd166"/>
+      <text x="232" y="197" font-size="12" font-weight="800" fill="#1b1f3a" text-anchor="middle">开始投递</text>
+      <rect x="168" y="212" width="128" height="22" rx="8" fill="none" stroke="#ffe6a3" stroke-width="1.2"/>
+      <text x="232" y="227" font-size="10.5" font-weight="700" fill="#ffe6a3" text-anchor="middle">选择关卡</text>
+      <text x="232" y="296" font-size="8.5" fill="#c4cbe6" text-anchor="middle">↑ ↓ 选择 · Enter 确认 · 也可直接点击菜单 · M 静音</text>
+      <text x="412" y="108" font-size="8" fill="#929dc4" text-anchor="end">v1.0</text>
+    </g>
+    <rect x="40" y="92" width="384" height="218" rx="10" fill="none" stroke="#c9c2b2"/>
+    <text x="40" y="332" font-size="13.5" font-weight="800" fill="#1f2433">① 标题画面（scene = title）</text>
+    <text x="40" y="350" font-size="11.5" fill="#5d6475">大标题 + 两枚主菜单按钮；键盘上下键 / 鼠标点击 / 触摸点按均可操作</text>
+
+    <!-- ============ 2. 选关 ============ -->
+    <clipPath id="c2"><rect x="448" y="92" width="384" height="218" rx="10"/></clipPath>
+    <g clip-path="url(#c2)">
+      <rect x="448" y="92" width="384" height="218" fill="#141a33"/>
+      <text x="640" y="122" font-size="15" font-weight="800" fill="#ffe6a3" text-anchor="middle">选择关卡</text>
+      <text x="640" y="138" font-size="8" fill="#c4cbe6" text-anchor="middle">每个关卡都有本地最佳记录；达标时间越短、齿轮越全、复活越少，评价越高</text>
+      <!-- card 1 -->
+      <rect x="468" y="152" width="106" height="128" rx="10" fill="#1f2747" stroke="#ffe6a3" stroke-width="1.8"/>
+      <text x="476" y="168" font-size="8" font-weight="700" fill="#ffd166">01</text>
+      <text x="521" y="184" font-size="10.5" font-weight="800" fill="#ffe6a3" text-anchor="middle">第一关 · 晨钟街</text>
+      <text x="521" y="198" font-size="7.5" fill="#c4cbe6" text-anchor="middle">奔跑、二段跳与冲刺</text>
+      <text x="521" y="208" font-size="7.5" fill="#c4cbe6" text-anchor="middle">把第一封信送到钟楼脚下</text>
+      <line x1="478" y1="218" x2="564" y2="218" stroke="#3a4470"/>
+      <text x="476" y="233" font-size="8" fill="#c4cbe6">齿轮</text><text x="566" y="233" font-size="8" font-weight="700" fill="#ffe6a3" text-anchor="end">16 枚</text>
+      <text x="476" y="247" font-size="8" fill="#c4cbe6">达标时间</text><text x="566" y="247" font-size="8" font-weight="700" fill="#c4cbe6" text-anchor="end">01:00</text>
+      <text x="521" y="268" font-size="8.5" font-weight="700" fill="#ffe6a3" text-anchor="middle">最佳 A · 00:52.10</text>
+      <!-- card 2 -->
+      <rect x="588" y="152" width="106" height="128" rx="10" fill="#1f2747" stroke="#3a4470"/>
+      <text x="596" y="168" font-size="8" font-weight="700" fill="#ffd166">02</text>
+      <text x="641" y="184" font-size="10.5" font-weight="800" fill="#ffe6a3" text-anchor="middle">第二关 · 发条工厂</text>
+      <text x="641" y="198" font-size="7.5" fill="#c4cbe6" text-anchor="middle">移动平台与巡逻发条兵</text>
+      <text x="641" y="208" font-size="7.5" fill="#c4cbe6" text-anchor="middle">稳住节奏，穿过成排尖刺</text>
+      <line x1="598" y1="218" x2="684" y2="218" stroke="#3a4470"/>
+      <text x="596" y="233" font-size="8" fill="#c4cbe6">齿轮</text><text x="686" y="233" font-size="8" font-weight="700" fill="#ffe6a3" text-anchor="end">22 枚</text>
+      <text x="596" y="247" font-size="8" fill="#c4cbe6">达标时间</text><text x="686" y="247" font-size="8" font-weight="700" fill="#c4cbe6" text-anchor="end">01:35</text>
+      <text x="641" y="268" font-size="8.5" font-weight="700" fill="#ffe6a3" text-anchor="middle">最佳 B · 01:41.80</text>
+      <!-- card 3 -->
+      <rect x="708" y="152" width="106" height="128" rx="10" fill="#1f2747" stroke="#3a4470"/>
+      <text x="716" y="168" font-size="8" font-weight="700" fill="#ffd166">03</text>
+      <text x="761" y="184" font-size="10.5" font-weight="800" fill="#ffe6a3" text-anchor="middle">第三关 · 钟楼之心</text>
+      <text x="761" y="198" font-size="7.5" fill="#c4cbe6" text-anchor="middle">Boss · 发条巨鸦</text>
+      <text x="761" y="208" font-size="7.5" fill="#ffb4b4" text-anchor="middle">双阶段 · 弹幕预警</text>
+      <line x1="718" y1="218" x2="804" y2="218" stroke="#3a4470"/>
+      <text x="716" y="233" font-size="8" fill="#c4cbe6">齿轮</text><text x="806" y="233" font-size="8" font-weight="700" fill="#ffe6a3" text-anchor="end">12 枚</text>
+      <text x="716" y="247" font-size="8" fill="#c4cbe6">达标时间</text><text x="806" y="247" font-size="8" font-weight="700" fill="#c4cbe6" text-anchor="end">01:30</text>
+      <text x="761" y="268" font-size="8.5" fill="#aab4dd" text-anchor="middle">尚未通关 · 点击开始投递</text>
+      <text x="640" y="298" font-size="8.5" fill="#929dc4" text-anchor="middle">← → 选择 · Enter / 点击卡片 开始 · Esc 返回标题 · 数字键 1–3 直达</text>
+    </g>
+    <rect x="448" y="92" width="384" height="218" rx="10" fill="none" stroke="#c9c2b2"/>
+    <text x="448" y="332" font-size="13.5" font-weight="800" fill="#1f2433">② 选关画面（scene = select）</text>
+    <text x="448" y="350" font-size="11.5" fill="#5d6475">三张卡片：编号、名称、副标题、齿轮数、达标时间、本地最佳评价；未通关卡片显示提示语</text>
+
+    <!-- ============ 3. 游戏进行中 ============ -->
+    <clipPath id="c3"><rect x="856" y="92" width="384" height="218" rx="10"/></clipPath>
+    <g clip-path="url(#c3)">
+      <rect x="856" y="92" width="384" height="150" fill="#2c3760"/>
+      <rect x="856" y="180" width="384" height="62" fill="#3c4a78"/>
+      <rect x="856" y="266" width="384" height="44" fill="#c98a4b"/>
+      <rect x="856" y="266" width="384" height="5" fill="#f2c078"/>
+      <rect x="1006" y="266" width="44" height="44" fill="#141a33"/>
+      <path d="M1010 310 L1028 274 L1046 310 Z" fill="#ff6b6b"/>
+      <rect x="896" y="232" width="64" height="16" fill="#c98a4b"/><rect x="896" y="232" width="64" height="5" fill="#f2c078"/>
+      <rect x="1108" y="222" width="56" height="7" rx="2" fill="#6f7f9a" stroke="#a9bdd8"/>
+      <rect x="928" y="215" width="12" height="17" fill="#9fe7ff" stroke="#1f2433"/><rect x="927" y="213" width="14" height="4" fill="#ffd166"/>
+      <circle cx="984" cy="220" r="6" fill="#ffd166" stroke="#8a5a33" stroke-width="1.5"/>
+      <rect x="1082" y="243" width="15" height="15" rx="3" fill="#b48cff" stroke="#1f2433"/><circle cx="1089" cy="250" r="3" fill="#ffd166"/>
+      <line x1="1172" y1="266" x2="1172" y2="222" stroke="#1f2433" stroke-width="2"/><path d="M1172 222 L1192 229 L1172 236 Z" fill="#ffd166"/>
+      <!-- HUD -->
+      <rect x="866" y="100" width="124" height="17" rx="5" fill="#0a0d1e" fill-opacity="0.72"/>
+      <circle cx="875" cy="108.5" r="4" fill="none" stroke="#ffd166" stroke-width="2"/>
+      <text x="883" y="112" font-size="8" font-weight="800" fill="#ffe6a3">3 / 16</text>
+      <text x="984" y="112" font-size="7" fill="#c4cbe6" text-anchor="end">第一关 · 晨钟街</text>
+      <rect x="1000" y="98" width="86" height="20" rx="6" fill="#0a0d1e" fill-opacity="0.78"/>
+      <text x="1043" y="112.5" font-size="11.5" font-weight="900" fill="#ffffff" text-anchor="middle">00:42.30</text>
+      <rect x="1094" y="100" width="136" height="17" rx="5" fill="#0a0d1e" fill-opacity="0.72"/>
+      <text x="1100" y="112" font-size="6.8" fill="#c4cbe6">冲刺</text>
+      <rect x="1116" y="106" width="26" height="4.5" rx="2" fill="#7fe7ff"/>
+      <text x="1148" y="112" font-size="6.8" fill="#c4cbe6">复活 1</text>
+      <text x="1224" y="112" font-size="6.8" font-weight="700" fill="#ffe6a3" text-anchor="end">最佳 00:52.10</text>
+      <!-- Boss 血条（仅 Boss 战显示） -->
+      <rect x="978" y="122" width="144" height="15" rx="5" fill="#0a0d1e" fill-opacity="0.78"/>
+      <text x="984" y="132" font-size="6" font-weight="700" fill="#ffd7dd">发条巨鸦 · 第 2 阶段</text>
+      <text x="1116" y="132" font-size="6" font-weight="700" fill="#ffd7dd" text-anchor="end">3 / 6</text>
+      <rect x="984" y="134" width="132" height="2.5" rx="1.2" fill="#ffffff" fill-opacity="0.14"/><rect x="984" y="134" width="66" height="2.5" rx="1.2" fill="#ff6b6b"/>
+      <!-- 关卡开场横幅（2.4s） -->
+      <rect x="856" y="158" width="384" height="46" fill="#080a18" fill-opacity="0.72"/>
+      <text x="1048" y="180" font-size="15" font-weight="900" fill="#ffe6a3" text-anchor="middle">第二关 · 发条工厂</text>
+      <text x="1048" y="196" font-size="7.5" fill="#e8ecff" text-anchor="middle">移动平台、巡逻发条兵与成排尖刺，稳住节奏。 · 达标时间 01:35 · 齿轮 22 枚</text>
+      <!-- 提示牌 -->
+      <rect x="962" y="280" width="172" height="18" rx="6" fill="#0a0d1e" fill-opacity="0.86" stroke="#ffd166" stroke-opacity="0.55"/>
+      <text x="1048" y="292" font-size="8" font-weight="700" fill="#ffe6a3" text-anchor="middle">← → 移动　空格 跳跃（可二段跳）</text>
+    </g>
+    <rect x="856" y="92" width="384" height="218" rx="10" fill="none" stroke="#c9c2b2"/>
+    <text x="856" y="332" font-size="13.5" font-weight="800" fill="#1f2433">③ 游戏进行中（scene = play）与 HUD</text>
+    <text x="856" y="350" font-size="11.5" fill="#5d6475">左上齿轮进度 / 中上计时 / 右上冲刺冷却·复活·最佳；Boss 激活时上方出现血条；底部为提示牌</text>
+
+    <!-- ============ 4. 暂停 ============ -->
+    <clipPath id="c4"><rect x="40" y="368" width="384" height="218" rx="10"/></clipPath>
+    <g clip-path="url(#c4)">
+      <rect x="40" y="368" width="384" height="218" fill="#2c3760"/>
+      <rect x="40" y="532" width="384" height="54" fill="#c98a4b"/><rect x="40" y="532" width="384" height="5" fill="#f2c078"/>
+      <rect x="132" y="512" width="72" height="16" fill="#c98a4b"/>
+      <rect x="40" y="368" width="384" height="218" fill="#060814" fill-opacity="0.62"/>
+      <rect x="122" y="386" width="220" height="178" rx="12" fill="#12162e" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="232" y="416" font-size="18" font-weight="900" fill="#ffe6a3" text-anchor="middle">暂 停</text>
+      <text x="232" y="432" font-size="8" fill="#c4cbe6" text-anchor="middle">第一关 · 晨钟街 · 已用时 00:42.30</text>
+      <rect x="146" y="444" width="172" height="26" rx="8" fill="#ffd166"/>
+      <text x="232" y="461" font-size="9.5" font-weight="800" fill="#1b1f3a" text-anchor="middle">继续游戏  (Esc)</text>
+      <rect x="146" y="478" width="172" height="24" rx="8" fill="none" stroke="#8f99bd"/>
+      <text x="232" y="494" font-size="9.5" font-weight="700" fill="#e8ecff" text-anchor="middle">重新开始本关  (R)</text>
+      <rect x="146" y="510" width="172" height="24" rx="8" fill="none" stroke="#8f99bd"/>
+      <text x="232" y="526" font-size="9.5" font-weight="700" fill="#e8ecff" text-anchor="middle">返回选关  (Q)</text>
+    </g>
+    <rect x="40" y="368" width="384" height="218" rx="10" fill="none" stroke="#c9c2b2"/>
+    <text x="40" y="608" font-size="13.5" font-weight="800" fill="#1f2433">④ 暂停遮罩（scene = pause）</text>
+    <text x="40" y="626" font-size="11.5" fill="#5d6475">Esc / P 切换暂停；半透明遮罩 + 居中面板；↑↓ 选择 + Enter 确认，或鼠标 / 触摸点击按钮</text>
+
+    <!-- ============ 5. 通关结算 ============ -->
+    <clipPath id="c5"><rect x="448" y="368" width="384" height="218" rx="10"/></clipPath>
+    <g clip-path="url(#c5)">
+      <rect x="448" y="368" width="384" height="218" fill="#2c3760"/>
+      <rect x="448" y="532" width="384" height="54" fill="#c98a4b"/><rect x="448" y="532" width="384" height="5" fill="#f2c078"/>
+      <rect x="448" y="368" width="384" height="218" fill="#060814" fill-opacity="0.62"/>
+      <rect x="492" y="374" width="256" height="196" rx="14" fill="#12162e" stroke="#ffd166" stroke-opacity="0.45"/>
+      <path d="M492 388 a14 14 0 0 1 14 -14 h228 a14 14 0 0 1 14 14 v22 h-256 z" fill="#ffb703"/>
+      <text x="620" y="398" font-size="13" font-weight="900" fill="#1b1f3a" text-anchor="middle">投递成功！</text>
+      <text x="620" y="416" font-size="8.5" font-weight="700" fill="#ffe6a3" text-anchor="middle">第一关 · 晨钟街</text>
+      <circle cx="532" cy="446" r="22" fill="#9fe7ff" stroke="#ffd166" stroke-width="3"/>
+      <text x="532" y="454" font-size="19" font-weight="900" fill="#141833" text-anchor="middle">A</text>
+      <text x="532" y="478" font-size="7" fill="#aab4dd" text-anchor="middle">评价</text>
+      <text x="566" y="434" font-size="7.5" fill="#929dc4">用时</text><text x="730" y="434" font-size="9" font-weight="800" fill="#ffffff" text-anchor="end">00:52.10</text>
+      <text x="566" y="448" font-size="7.5" fill="#929dc4">达标时间</text><text x="730" y="448" font-size="8.5" font-weight="700" fill="#c4cbe6" text-anchor="end">01:00</text>
+      <text x="566" y="462" font-size="7.5" fill="#929dc4">齿轮</text><text x="730" y="462" font-size="8.5" font-weight="700" fill="#ffe6a3" text-anchor="end">14 / 16</text>
+      <text x="566" y="476" font-size="7.5" fill="#929dc4">复活次数</text><text x="730" y="476" font-size="8.5" font-weight="700" fill="#c4cbe6" text-anchor="end">1</text>
+      <rect x="566" y="482" width="164" height="15" rx="6" fill="#ffd166" fill-opacity="0.16" stroke="#ffd166" stroke-opacity="0.6"/>
+      <text x="648" y="493" font-size="7.5" font-weight="800" fill="#ffe6a3" text-anchor="middle">★ 新的最佳用时！</text>
+      <rect x="562" y="502" width="176" height="17" rx="6" fill="#ffd166"/>
+      <text x="650" y="514" font-size="8" font-weight="800" fill="#1b1f3a" text-anchor="middle">下一关  (Enter)</text>
+      <rect x="562" y="523" width="176" height="16" rx="6" fill="none" stroke="#8f99bd"/>
+      <text x="650" y="534.5" font-size="8" font-weight="700" fill="#e8ecff" text-anchor="middle">再挑战一次  (R)</text>
+      <rect x="562" y="543" width="176" height="16" rx="6" fill="none" stroke="#8f99bd"/>
+      <text x="650" y="554.5" font-size="8" font-weight="700" fill="#e8ecff" text-anchor="middle">返回选关  (Esc)</text>
+    </g>
+    <rect x="448" y="368" width="384" height="218" rx="10" fill="none" stroke="#c9c2b2"/>
+    <text x="448" y="608" font-size="13.5" font-weight="800" fill="#1f2433">⑤ 通关结算（scene = clear）</text>
+    <text x="448" y="626" font-size="11.5" fill="#5d6475">评价圆章 + 用时 / 达标时间 / 齿轮 / 复活次数；破纪录显示“新的最佳用时”，否则显示历史最佳；三枚按钮</text>
+
+    <!-- ============ 6. 手机竖屏 ============ -->
+    <g>
+      <rect x="856" y="368" width="384" height="218" rx="10" fill="#ffffff" stroke="#c9c2b2"/>
+      <text x="870" y="390" font-size="12" font-weight="800" fill="#1f2433">手机竖屏 390×844</text>
+      <g font-size="10.5" fill="#5d6475">
+        <text x="870" y="412">· 无横向滚动（overflow = 0）</text>
+        <text x="870" y="432">· 触摸面板显示为 flex</text>
+        <text x="870" y="452">· pointer 按住 = 持续移动/跳</text>
+        <text x="870" y="472">· 画布按 960:544 等比缩放</text>
+        <text x="870" y="492">· 触摸点「开始投递」进第一关</text>
+        <text x="870" y="512">· 桌面端隐藏触摸面板</text>
+        <text x="870" y="532">· 仅显示键盘提示</text>
+      </g>
+      <rect x="1008" y="366" width="94" height="200" rx="12" fill="#c4cbe6"/>
+      <rect x="1015" y="374" width="80" height="184" rx="6" fill="#1b2340"/>
+      <rect x="1015" y="374" width="80" height="46" fill="#3c4a78"/>
+      <rect x="1015" y="414" width="80" height="6" fill="#c98a4b"/>
+      <rect x="1024" y="406" width="7" height="9" fill="#9fe7ff"/><rect x="1046" y="400" width="16" height="5" fill="#c98a4b"/><circle cx="1080" cy="402" r="3.5" fill="#ffd166"/>
+      <rect x="1034" y="380" width="42" height="9" rx="3" fill="#ffd166"/><text x="1055" y="387" font-size="5.5" font-weight="800" fill="#1b1f3a" text-anchor="middle">开始投递</text>
+      <rect x="1034" y="392" width="42" height="8" rx="3" fill="none" stroke="#ffe6a3" stroke-width="0.7"/><text x="1055" y="398.5" font-size="5" fill="#ffe6a3" text-anchor="middle">选择关卡</text>
+      <g fill="#5d6475"><rect x="1022" y="432" width="66" height="3" rx="1.5"/><rect x="1030" y="439" width="50" height="3" rx="1.5"/><rect x="1018" y="446" width="74" height="3" rx="1.5"/></g>
+      <rect x="1015" y="512" width="80" height="46" fill="#141a33"/>
+      <rect x="1019" y="522" width="15" height="20" rx="4" fill="#2a3566" stroke="#4a5aa0" stroke-width="0.8"/><text x="1026.5" y="536" font-size="8" fill="#e8ecff" text-anchor="middle">◀</text>
+      <rect x="1036" y="522" width="15" height="20" rx="4" fill="#2a3566" stroke="#4a5aa0" stroke-width="0.8"/><text x="1043.5" y="536" font-size="8" fill="#e8ecff" text-anchor="middle">▶</text>
+      <rect x="1055" y="522" width="17" height="20" rx="4" fill="#4a2c3a" stroke="#a35570" stroke-width="0.8"/><text x="1063.5" y="535" font-size="4.6" fill="#ffe6e6" text-anchor="middle">冲刺</text>
+      <rect x="1074" y="522" width="18" height="20" rx="4" fill="#3b2f6b" stroke="#6e5bc4" stroke-width="0.8"/><text x="1083" y="535" font-size="4.6" fill="#ffe6e6" text-anchor="middle">跳跃</text>
+      <text x="1015" y="574" font-size="7" fill="#929dc4">底部触摸按键面板（#touch）</text>
+    </g>
+    <text x="856" y="608" font-size="13.5" font-weight="800" fill="#1f2433">⑥ 手机竖屏与触摸操作（视口 390×844）</text>
+    <text x="856" y="626" font-size="11.5" fill="#5d6475">响应式：桌面显示键盘提示；粗指针或宽度 ≤760px 时显示四个大号触摸按钮，Pointer Events 按住持续生效</text>
+  </g>
+</svg>

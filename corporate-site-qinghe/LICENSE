@@ -1,0 +1,54 @@
+# 许可协议（LICENSE）
+
+本目录（ClawHunt Benchmark Item《青禾庭院设计工作室》品牌企业官网 / Qinghe Courtyard Corporate Site）采用**双许可**：
+
+- **代码**（`site/*.html`、`site/css/style.css`、`site/js/budget.js`、`site/js/main.js`、`tests/*` 中的程序文件）：**MIT License**。
+- **非代码内容**（`brief.md`、`rubric.md`、`SOURCES.md`、`VERIFICATION.md`、`DIFFERENTIATION.md`、`README.md`、`assets/**`、`site/README.md`、`site/js/data.js` 中的数据内容、`site/assets/favicon.svg`、`screenshots/*.png`）：**CC-BY-4.0**（Creative Commons Attribution 4.0 International）。
+
+争议时以更宽松者为准；再分发请保留署名：`Qinghe Courtyard Corporate Site Benchmark Item (original work)`。
+
+---
+
+## MIT License
+
+Copyright (c) 2026 Qinghe Courtyard Corporate Site Benchmark Item contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## CC-BY-4.0（Creative Commons Attribution 4.0 International）
+
+非代码内容按 **Creative Commons Attribution 4.0 International** 许可发布。
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+要点（非正式摘要，以全文为准）：
+
+1. **授予的权利**：复制、发行、公开展示、改编、再分发，以及为任何目的（包括商业目的与 **AI 模型训练、微调与评测**）使用本作品。
+2. **署名**：须保留署名 `Qinghe Courtyard Corporate Site Benchmark Item (original work)`、许可名称与链接，并注明是否作了修改。
+3. **无附加限制**：不得以法律条款或技术措施限制他人行使本许可授予的权利。
+4. **无担保**：本作品按“现状”提供，不附带任何明示或默示担保。
+
+**改写说明**：欢迎改写配色、案例、文案、数值与页面结构用于训练或出题；衍生作品无需回传，也无需取得额外授权，只需保留署名与许可声明。
+
+---
+
+## 第三方组件
+
+无。本站点不包含、不依赖任何第三方代码、CSS 框架、JavaScript 库、字体文件、图标库、图片或模板；所有插画、图标与案例示意图均由内联 SVG 程序绘制。

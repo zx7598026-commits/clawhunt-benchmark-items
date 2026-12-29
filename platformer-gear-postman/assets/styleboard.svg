@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <title>齿轮小邮差 · 视觉规范板 Styleboard</title>
+  <desc>原创 2D 平台跳跃网页游戏《齿轮小邮差》的配色、比例、手感数值与 UI 组件规范。CC-BY-4.0。</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e6e0d2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="900" fill="#f7f5f0"/>
+
+  <!-- 标题 -->
+  <g fill="#1f2433">
+    <text x="40" y="52" font-size="28" font-weight="800">齿轮小邮差 · 视觉规范板 <tspan font-size="16" font-weight="600" fill="#5d6475">Gear Postman · Styleboard v1.0</tspan></text>
+    <text x="1240" y="50" font-size="13" fill="#5d6475" text-anchor="end">原创作品 · CC-BY-4.0 · 画布 960×544 · 1 格 = 32px · 三关三套配色</text>
+  </g>
+
+  <!-- 1. 配色 -->
+  <g>
+    <!-- 第一关 -->
+    <rect x="40" y="80" width="368" height="240" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="54" y="106" font-size="17" font-weight="800" fill="#1f2433">主题一 · 晨钟街 <tspan font-size="12" font-weight="500" fill="#5d6475">暖铜色 · 黄昏街道</tspan></text>
+    <g font-size="10.5" fill="#5d6475">
+      <rect x="54" y="120" width="108" height="30" rx="6" fill="#1b2340"/><text x="54" y="164">天空顶 #1b2340</text>
+      <rect x="170" y="120" width="108" height="30" rx="6" fill="#3c4a78"/><text x="170" y="164">天空底 #3c4a78</text>
+      <rect x="286" y="120" width="108" height="30" rx="6" fill="#2c3760"/><text x="286" y="164">远景 #2c3760</text>
+      <rect x="54" y="180" width="108" height="30" rx="6" fill="#3a2f57"/><text x="54" y="224">中景 #3a2f57</text>
+      <rect x="170" y="180" width="108" height="30" rx="6" fill="#c98a4b"/><text x="170" y="224">地面 #c98a4b</text>
+      <rect x="286" y="180" width="108" height="30" rx="6" fill="#f2c078"/><text x="286" y="224">地面顶 #f2c078</text>
+      <rect x="54" y="240" width="108" height="30" rx="6" fill="#8a5a33"/><text x="54" y="284">地面侧 #8a5a33</text>
+      <rect x="170" y="240" width="108" height="30" rx="6" fill="#ffd166"/><text x="170" y="284">强调 #ffd166</text>
+      <rect x="286" y="240" width="108" height="30" rx="6" fill="#ff6b6b"/><text x="286" y="284">危险 #ff6b6b</text>
+    </g>
+
+    <!-- 第二关 -->
+    <rect x="456" y="80" width="368" height="240" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="470" y="106" font-size="17" font-weight="800" fill="#1f2433">主题二 · 发条工厂 <tspan font-size="12" font-weight="500" fill="#5d6475">冷钢蓝 · 机械车间</tspan></text>
+    <g font-size="10.5" fill="#5d6475">
+      <rect x="470" y="120" width="108" height="30" rx="6" fill="#151b2b"/><text x="470" y="164">天空顶 #151b2b</text>
+      <rect x="586" y="120" width="108" height="30" rx="6" fill="#2b3550"/><text x="586" y="164">天空底 #2b3550</text>
+      <rect x="702" y="120" width="108" height="30" rx="6" fill="#1e2a44"/><text x="702" y="164">远景 #1e2a44</text>
+      <rect x="470" y="180" width="108" height="30" rx="6" fill="#322945"/><text x="470" y="224">中景 #322945</text>
+      <rect x="586" y="180" width="108" height="30" rx="6" fill="#6f7f9a"/><text x="586" y="224">地面 #6f7f9a</text>
+      <rect x="702" y="180" width="108" height="30" rx="6" fill="#a9bdd8"/><text x="702" y="224">地面顶 #a9bdd8</text>
+      <rect x="470" y="240" width="108" height="30" rx="6" fill="#46536b"/><text x="470" y="284">地面侧 #46536b</text>
+      <rect x="586" y="240" width="108" height="30" rx="6" fill="#ffb703"/><text x="586" y="284">强调 #ffb703</text>
+      <rect x="702" y="240" width="108" height="30" rx="6" fill="#ff5d5d"/><text x="702" y="284">危险 #ff5d5d</text>
+    </g>
+
+    <!-- 第三关 -->
+    <rect x="872" y="80" width="368" height="240" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="886" y="106" font-size="17" font-weight="800" fill="#1f2433">主题三 · 钟楼之心 <tspan font-size="12" font-weight="500" fill="#5d6475">暮紫红 · Boss 钟楼</tspan></text>
+    <g font-size="10.5" fill="#5d6475">
+      <rect x="886" y="120" width="108" height="30" rx="6" fill="#1a1026"/><text x="886" y="164">天空顶 #1a1026</text>
+      <rect x="1002" y="120" width="108" height="30" rx="6" fill="#4a2140"/><text x="1002" y="164">天空底 #4a2140</text>
+      <rect x="1118" y="120" width="108" height="30" rx="6" fill="#2b1838"/><text x="1118" y="164">远景 #2b1838</text>
+      <rect x="886" y="180" width="108" height="30" rx="6" fill="#3d1f3f"/><text x="886" y="224">中景 #3d1f3f</text>
+      <rect x="1002" y="180" width="108" height="30" rx="6" fill="#9c6b8f"/><text x="1002" y="224">地面 #9c6b8f</text>
+      <rect x="1118" y="180" width="108" height="30" rx="6" fill="#e3b8d6"/><text x="1118" y="224">地面顶 #e3b8d6</text>
+      <rect x="886" y="240" width="108" height="30" rx="6" fill="#5f3d5b"/><text x="886" y="284">地面侧 #5f3d5b</text>
+      <rect x="1002" y="240" width="108" height="30" rx="6" fill="#ffd166"/><text x="1002" y="284">强调 #ffd166</text>
+      <rect x="1118" y="240" width="108" height="30" rx="6" fill="#ff5d5d"/><text x="1118" y="284">危险 #ff5d5d</text>
+    </g>
+  </g>
+
+  <!-- 2. 左：比例 -->
+  <g>
+    <rect x="40" y="336" width="600" height="304" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="54" y="362" font-size="17" font-weight="800" fill="#1f2433">角色与物件比例 <tspan font-size="12" font-weight="500" fill="#5d6475">1 格 = 32px · 玩家 20×28（宽×高）· 所有角色以“脚底”为锚点</tspan></text>
+
+    <!-- 32px 网格 10×5 -->
+    <rect x="64" y="404" width="320" height="160" fill="url(#grid)" stroke="#d8d2c4"/>
+    <!-- 地面（两行） -->
+    <rect x="64" y="500" width="320" height="64" fill="#c98a4b"/>
+    <rect x="64" y="500" width="320" height="6" fill="#f2c078"/>
+    <rect x="64" y="506" width="320" height="58" fill="none" stroke="#8a5a33" stroke-width="2"/>
+    <!-- 缺口 + 尖刺 -->
+    <rect x="224" y="500" width="32" height="64" fill="#f7f5f0"/>
+    <path d="M226 564 L240 532 L254 564 Z" fill="#ff6b6b"/>
+    <!-- 浮空平台 3×1 -->
+    <rect x="96" y="468" width="96" height="32" fill="#c98a4b"/>
+    <rect x="96" y="468" width="96" height="6" fill="#f2c078"/>
+    <rect x="96" y="474" width="96" height="26" fill="none" stroke="#8a5a33" stroke-width="2"/>
+    <!-- 移动平台 -->
+    <rect x="288" y="436" width="96" height="14" rx="3" fill="#6f7f9a" stroke="#a9bdd8" stroke-width="2"/>
+    <!-- 玩家 20×28（站在地面 col 3 上） -->
+    <rect x="166" y="472" width="20" height="28" fill="#9fe7ff" stroke="#1f2433" stroke-width="1.5"/>
+    <rect x="164" y="469" width="24" height="7" rx="2" fill="#ffd166" stroke="#1f2433" stroke-width="1.5"/>
+    <!-- 发条兵 24×24（地面 col 8） -->
+    <rect x="324" y="476" width="24" height="24" rx="4" fill="#b48cff" stroke="#1f2433" stroke-width="1.5"/>
+    <circle cx="336" cy="488" r="5" fill="#ffd166"/>
+    <!-- 齿轮 直径 26（平台上方） -->
+    <circle cx="144" cy="436" r="13" fill="#ffd166" stroke="#8a5a33" stroke-width="2.5"/>
+    <circle cx="144" cy="436" r="4" fill="#8a5a33"/>
+    <!-- Boss 86×64（上方空域） -->
+    <rect x="216" y="408" width="86" height="54" rx="10" fill="#3d1f3f" stroke="#e3b8d6" stroke-width="2"/>
+    <circle cx="232" cy="426" r="5" fill="#ffd166"/><circle cx="286" cy="426" r="5" fill="#ffd166"/>
+    <path d="M228 444 L259 452 L290 444" fill="none" stroke="#ff5d5d" stroke-width="3"/>
+    <!-- 终点旗 -->
+    <rect x="352" y="436" width="32" height="64" fill="none" stroke="#ffd166" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M368 436 V500" stroke="#1f2433" stroke-width="3"/>
+    <path d="M368 440 L392 450 L368 460 Z" fill="#ffd166"/>
+
+    <g font-size="11" fill="#5d6475">
+      <text x="64" y="390">浮空平台 3×1 格（单向：可从下方跳上去）</text>
+      <text x="396" y="400">发条巨鸦 Boss 86×64</text>
+      <text x="396" y="416">（第三关，悬停高度 208–240px）</text>
+      <text x="396" y="444">移动平台：3 格宽 × 14px 厚</text>
+      <text x="396" y="460">水平 / 垂直往返，站上去会被带着走</text>
+      <text x="396" y="488">终点：32×96（Boss 关需先击败 Boss）</text>
+      <text x="396" y="532">发条兵 24×24（踩头或冲刺击败）</text>
+      <text x="396" y="548">玩家 20×28 · 齿轮直径 26（碰触即收集）</text>
+      <text x="396" y="572">地面 2 格厚；缺口内为尖刺（碰到即重生）</text>
+      <text x="64" y="588">过关条件：抵达终点。评价 S/A/B/C 由用时、齿轮收集率与阵亡次数综合计算。</text>
+      <text x="64" y="610">三关预算：第一关 16 齿轮 / 3 敌 / 1 移动平台；第二关 22 齿轮 / 5 敌 / 4 移动平台 / 2 存档点；第三关 12 齿轮 / Boss 6 点耐久。</text>
+    </g>
+  </g>
+
+  <!-- 2. 右：手感数值 -->
+  <g>
+    <rect x="660" y="336" width="580" height="304" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="674" y="362" font-size="17" font-weight="800" fill="#1f2433">手感数值 <tspan font-size="12" font-weight="500" fill="#5d6475">game.js → CFG（速度 px/s，时间 s）</tspan></text>
+    <g font-size="12.5" fill="#1f2433">
+      <rect x="674" y="376" width="552" height="152" rx="10" fill="#f3f0e8"/>
+      <text x="688" y="400">RUN 奔跑 235 · ACCEL 加速 2600 · AIR_ACCEL 空中加速 1900 · FRICTION 摩擦 2500</text>
+      <text x="688" y="424">GRAVITY 重力 2100 · MAX_FALL 最大下落 780 · JUMP_CUT 松键截断 240</text>
+      <text x="688" y="448">JUMP_V 起跳 690 · DOUBLE_V 二段跳 610 · COYOTE 土狼时间 0.10 · JUMP_BUFFER 输入缓冲 0.12</text>
+      <text x="688" y="472">DASH 冲刺 640 × 0.16s · 冷却 0.70s · 无敌保留 0.09s（地面 / 空中各一次）</text>
+      <text x="688" y="496">STOMP_BOUNCE 踩敌弹起 430 · HURT_FREEZE 受击冻结 0.35s · INVINCIBLE 重生无敌 1.25s</text>
+      <text x="688" y="520">BOSS：86×64 · 俯冲 430 / 520 × 0.55s · 悬停 1.15 / 0.80s · 受击无敌 0.65s · 6 点耐久</text>
+    </g>
+    <!-- 跳跃高度条形图（实测值） -->
+    <g font-size="12" fill="#1f2433">
+      <text x="674" y="560" font-weight="700">实测位移（e2e_playwright.py 自动测量）</text>
+      <text x="674" y="590">单次跳跃</text><rect x="760" y="578" width="116" height="16" rx="4" fill="#ffd166"/><text x="884" y="590" fill="#5d6475">116px</text>
+      <text x="674" y="618">二段跳</text><rect x="760" y="606" width="206" height="16" rx="4" fill="#f2a65a"/><text x="974" y="618" fill="#5d6475">206px（理论 202px）</text>
+      <text x="674" y="646">冲刺位移</text><rect x="760" y="634" width="138" height="16" rx="4" fill="#9fe7ff"/><text x="906" y="646" fill="#5d6475">138px（0.16s × 640 + 惯性）</text>
+    </g>
+  </g>
+
+  <!-- 3. 左：字体 -->
+  <g>
+    <rect x="40" y="656" width="600" height="204" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="54" y="682" font-size="17" font-weight="800" fill="#1f2433">字体与信息层级 <tspan font-size="12" font-weight="500" fill="#5d6475">系统字体栈，不加载网络字体：'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif</tspan></text>
+    <text x="64" y="716" font-size="34" font-weight="800" fill="#1f2433">齿轮小邮差 <tspan font-size="13" font-weight="500" fill="#5d6475">H1 · 标题画面 44px / 800</tspan></text>
+    <text x="64" y="752" font-size="24" font-weight="800" fill="#1f2433">第三关 · 钟楼之心 <tspan font-size="12" font-weight="500" fill="#5d6475">H2 · 关卡标题 26px / 800</tspan></text>
+    <text x="64" y="782" font-size="16" font-weight="700" fill="#1f2433">12 / 16 齿轮　·　达标时间 01:00　·　00:42.30　·　S 级 <tspan font-size="12" font-weight="500" fill="#5d6475">HUD / 结算 16–18px / 700（数字等宽优先）</tspan></text>
+    <text x="64" y="810" font-size="13.5" fill="#1f2433">击败发条巨鸦，夺回最后一枚主发条 <tspan font-size="12" fill="#5d6475">正文 13–14px / 600</tspan></text>
+    <text x="64" y="836" font-size="11.5" fill="#5d6475">注释 11–12px：三行长提示、按键提示、「竖屏下自动显示触摸按键」</text>
+  </g>
+
+  <!-- 3. 右：UI 组件 -->
+  <g>
+    <rect x="660" y="656" width="580" height="204" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+    <text x="674" y="682" font-size="17" font-weight="800" fill="#1f2433">UI 组件 <tspan font-size="12" font-weight="500" fill="#5d6475">全部由 Canvas 2D 绘制，不依赖任何位图 / 外部字体 / 网络资源</tspan></text>
+    <!-- 横幅卡片 -->
+    <rect x="674" y="696" width="262" height="58" rx="12" fill="#1b2340" stroke="#ffd166" stroke-width="2"/>
+    <text x="688" y="720" font-size="14" font-weight="800" fill="#ffe6a3">第二阶段 · 发条风暴</text>
+    <text x="688" y="740" font-size="11" fill="#c4cbe6">巨鸦会吐出发条弹：用冲刺的无敌帧穿过去</text>
+    <!-- 按钮 -->
+    <rect x="956" y="700" width="128" height="38" rx="10" fill="#ffd166"/>
+    <text x="1020" y="725" font-size="14" font-weight="800" fill="#1f2433" text-anchor="middle">开始投递</text>
+    <rect x="1096" y="700" width="128" height="38" rx="10" fill="none" stroke="#8a5a33" stroke-width="2"/>
+    <text x="1160" y="725" font-size="14" font-weight="700" fill="#1f2433" text-anchor="middle">选择关卡</text>
+    <!-- 暂停遮罩示意 -->
+    <rect x="674" y="766" width="150" height="80" rx="10" fill="#1b2340" opacity="0.92"/>
+    <text x="684" y="786" font-size="12" font-weight="800" fill="#ffe6a3">暂停</text>
+    <text x="684" y="806" font-size="10.5" fill="#ffd166">▸ 继续游戏</text>
+    <text x="684" y="822" font-size="10.5" fill="#c4cbe6">　重新开始</text>
+    <text x="684" y="838" font-size="10.5" fill="#c4cbe6">　返回选关</text>
+    <!-- 键盘提示 chip -->
+    <rect x="840" y="770" width="76" height="28" rx="8" fill="#f3f0e8" stroke="#d8d2c4"/><text x="878" y="789" font-size="11.5" font-weight="700" fill="#1f2433" text-anchor="middle">空格 跳跃</text>
+    <rect x="924" y="770" width="76" height="28" rx="8" fill="#f3f0e8" stroke="#d8d2c4"/><text x="962" y="789" font-size="11.5" font-weight="700" fill="#1f2433" text-anchor="middle">Shift 冲刺</text>
+    <rect x="1008" y="770" width="76" height="28" rx="8" fill="#f3f0e8" stroke="#d8d2c4"/><text x="1046" y="789" font-size="11.5" font-weight="700" fill="#1f2433" text-anchor="middle">Esc 暂停</text>
+    <text x="840" y="822" font-size="11" fill="#5d6475">选关卡片：编号 + 关卡名 + 副标题 + 齿轮数 / 预算时间 + 最佳评价</text>
+    <text x="840" y="842" font-size="11" fill="#5d6475">手机端（≤760px 或粗指针）：底部显示 ← → / 冲刺 / 跳跃 四个大按钮</text>
+  </g>
+</svg>

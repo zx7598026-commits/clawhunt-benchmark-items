@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "name": "青禾庭院设计工作室 · 设计变量",
+    "version": "1.0",
+    "source": "site/css/style.css"
+  },
+  "colors": {
+    "light": {
+      "bg": "#f6f2e8",
+      "surface": "#fffdf8",
+      "surface2": "#efe9da",
+      "ink": "#1b2a21",
+      "muted": "#5a6a5f",
+      "brand": "#1f4d38",
+      "brand2": "#2f6f52",
+      "onBrand": "#f6f2e8",
+      "accent": "#b98636",
+      "accentSoft": "#f3e3c2",
+      "line": "#e0d8c6",
+      "danger": "#b3261e",
+      "ok": "#1f6d45"
+    },
+    "dark": {
+      "bg": "#0f1612",
+      "surface": "#17211b",
+      "surface2": "#1f2c24",
+      "ink": "#edf1e6",
+      "muted": "#a3b2a6",
+      "brand": "#7cc59c",
+      "brand2": "#9ad9b6",
+      "onBrand": "#0f1612",
+      "accent": "#e2b76c",
+      "accentSoft": "#2b2a1d",
+      "line": "#2a382f",
+      "danger": "#ff8f86",
+      "ok": "#7fd3a1"
+    }
+  },
+  "layout": {
+    "wrap": 1160,
+    "radius": 18,
+    "headerMinHeight": 68,
+    "breakpoints": {
+      "tablet": 980,
+      "nav": 880,
+      "mobile": 720,
+      "small": 420
+    }
+  },
+  "type": {
+    "h1": "clamp(2rem, 4.6vw, 3.4rem)",
+    "h2": "clamp(1.5rem, 2.8vw, 2.2rem)",
+    "bodyPx": 16,
+    "lineHeight": 1.7,
+    "family": "Microsoft YaHei, PingFang SC, Noto Sans SC, system-ui, -apple-system, Segoe UI, sans-serif"
+  },
+  "targets": {
+    "btnMinHeight": 46,
+    "chipMinHeight": 42,
+    "navToggle": 44,
+    "inputMinHeight": 46
+  },
+  "estimator": {
+    "rates": {
+      "courtyard": 620,
+      "terrace": 780,
+      "commercial": 860,
+      "wellness": 720
+    },
+    "styles": {
+      "natural": 1,
+      "modern": 1.08,
+      "wabi": 1.18,
+      "chinese": 1.15
+    },
+    "extras": {
+      "irrigation": 12000,
+      "lighting": 9000,
+      "smart": 6800,
+      "rain": 15000
+    },
+    "spread": 0.1,
+    "designFeeRate": 0.06,
+    "areaMin": 10,
+    "areaMax": 2000,
+    "baseDays": 18,
+    "daysPer100Sqm": 6,
+    "dayStep": 5
+  },
+  "storageKeys": {
+    "theme": "qinghe-theme",
+    "leads": "qinghe-leads-v1"
+  }
+}

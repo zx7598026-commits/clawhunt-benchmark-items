@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>齿轮小邮差 · Gear Postman</title>
+  <meta name="description" content="齿轮小邮差：原创 2D 平台跳跃网页游戏，三关、二段跳、冲刺、移动平台与发条巨鸦 Boss。纯 HTML5 Canvas，零依赖。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2340'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23ffd166'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%231b2340'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div id="stage">
+      <canvas id="game" width="960" height="544" aria-label="齿轮小邮差游戏画面" tabindex="0"></canvas>
+    </div>
+
+    <div id="touch" aria-label="触摸操作">
+      <div class="pad">
+        <button type="button" data-key="ArrowLeft" aria-label="向左">◀</button>
+        <button type="button" data-key="ArrowRight" aria-label="向右">▶</button>
+      </div>
+      <div class="pad">
+        <button type="button" data-key="ShiftLeft" class="dash" aria-label="冲刺">冲刺</button>
+        <button type="button" data-key="Space" class="jump" aria-label="跳跃">跳跃</button>
+      </div>
+    </div>
+
+    <p class="hint">
+      键盘：<b>← →</b> / <b>A D</b> 移动 · <b>空格</b> / <b>W</b> / <b>↑</b> 跳跃（空中再按 = 二段跳）· <b>Shift</b> / <b>J</b> 冲刺 ·
+      <b>Esc</b> / <b>P</b> 暂停 · <b>M</b> 静音 · 菜单可用鼠标或触摸点击
+    </p>
+    <p class="hint small">原创作品 · 纯 HTML5 Canvas + 原生 JavaScript，无第三方库、无联网请求、无素材外链。直接打开本文件即可游玩。</p>
+  </main>
+
+  <script src="src/levels.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

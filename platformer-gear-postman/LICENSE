@@ -1,0 +1,52 @@
+# 许可协议（LICENSE）
+
+本目录（ClawHunt Benchmark Item《齿轮小邮差》/ Gear Postman）采用**双许可**：
+
+- **代码**（`game/src/*.js`、`game/index.html`、`game/style.css`、`tests/*` 中的程序文件）：**MIT License**。
+- **非代码内容**（`brief.md`、`rubric.md`、`SOURCES.md`、`VERIFICATION.md`、`DIFFERENTIATION.md`、`README.md`、`assets/**` 中的 SVG / JSON / Markdown、`game/src/levels.js` 中的关卡数据、`game/screenshots/*.png`）：**CC-BY-4.0**（Creative Commons Attribution 4.0 International）。
+
+争议时以更宽松者为准；再分发请保留署名：`Gear Postman Benchmark Item (original work)`。
+
+---
+
+## MIT License
+
+Copyright (c) 2026 Gear Postman Benchmark Item contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## CC-BY-4.0（Creative Commons Attribution 4.0 International）
+
+非代码内容按 **Creative Commons Attribution 4.0 International** 许可发布。
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+要点（非正式摘要，以全文为准）：
+
+1. **授予的权利**：复制、发行、公开展示、改编、再分发，以及为任何目的（包括商业目的与 **AI 模型训练、微调与评测**）使用本作品。
+2. **署名**：须保留署名 `Gear Postman Benchmark Item (original work)`、许可名称与链接，并注明是否作了修改。
+3. **无附加限制**：不得以法律条款或技术措施限制他人行使本许可授予的权利。
+4. **无担保**：本作品按“现状”提供，不附带任何明示或默示担保。
+
+---
+
+## 第三方组件
+
+无。本项目不包含、不依赖任何第三方代码、素材、字体或音频文件。
