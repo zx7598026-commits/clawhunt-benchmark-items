@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" role="img" aria-labelledby="wf-title wf-desc" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <title id="wf-title">弹道实验室 · 低保真线框图</title>
+  <desc id="wf-desc">四格线框：A 桌面主界面、B 对比视图与上限提示、C 目标挑战模式、D 手机竖屏单列布局。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f3efe6}
+      .panel{fill:#fffcf5;stroke:#8a8272;stroke-width:2}
+      .box{fill:#fffcf5;stroke:#b5ad9c;stroke-width:1.5}
+      .bar{fill:#e9e3d5;stroke:#8a8272;stroke-width:1.5}
+      .ln{stroke:#8a8272;stroke-width:2;fill:none}
+      .thin{stroke:#b5ad9c;stroke-width:1.5;fill:none}
+      .accent{stroke:#b8431d;stroke-width:3;fill:none;stroke-linecap:round}
+      .accent-fill{fill:#b8431d}
+      .s2{stroke:#1f8a8a;stroke-width:3;fill:none;stroke-linecap:round}
+      .s3{stroke:#7a5cc7;stroke-width:3;fill:none;stroke-linecap:round}
+      .t{fill:#1c2730;font-size:16px}
+      .ts{fill:#56636e;font-size:13px}
+      .tb{fill:#1c2730;font-size:17px;font-weight:700}
+      .cap{fill:#56636e;font-size:15px;font-weight:700;letter-spacing:1px}
+      .w{fill:#ffffff;font-size:14px}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1240" height="800"/>
+
+  <!-- A. 桌面主界面 -->
+  <text class="cap" x="28" y="30">A · 桌面主界面（实验台，1440×900）</text>
+  <g transform="translate(28,42)">
+    <rect class="panel" x="0" y="0" width="576" height="338" rx="10"/>
+    <rect class="bar" x="0" y="0" width="576" height="32" rx="8"/>
+    <circle class="accent-fill" cx="22" cy="16" r="7"/><text class="t" x="38" y="21" font-size="14">弹道实验室</text>
+    <rect class="box" x="428" y="7" width="132" height="20" rx="10"/><text class="ts" x="438" y="21" font-size="11">自由实验 · 目标挑战</text>
+    <!-- 左：参数控件 -->
+    <rect class="box" x="12" y="42" width="168" height="252" rx="6"/>
+    <text class="t" x="24" y="64" font-size="14">发射参数</text>
+    <text class="ts" x="24" y="88">初速度 v₀ · 30 m/s</text>
+    <line class="thin" x1="24" y1="98" x2="168" y2="98"/><circle class="accent-fill" cx="104" cy="98" r="6"/>
+    <text class="ts" x="24" y="124">发射角 θ · 45°</text>
+    <line class="thin" x1="24" y1="134" x2="168" y2="134"/><circle class="accent-fill" cx="122" cy="134" r="6"/>
+    <text class="ts" x="24" y="160">发射高度 h₀ · 0 m</text>
+    <line class="thin" x1="24" y1="170" x2="168" y2="170"/><circle class="accent-fill" cx="36" cy="170" r="6"/>
+    <rect class="box" x="24" y="186" width="140" height="26" rx="4"/><text class="ts" x="34" y="204">环境：地球（g = 9.81）</text>
+    <rect class="box" x="24" y="218" width="140" height="26" rx="4"/><text class="ts" x="34" y="236">阻力：真空（k = 0）</text>
+    <text class="ts" x="24" y="264">风速 · 0 m/s</text>
+    <line class="thin" x1="24" y1="274" x2="168" y2="274"/><circle class="accent-fill" cx="96" cy="274" r="6"/>
+    <!-- 画布 -->
+    <rect class="box" x="190" y="42" width="374" height="158" rx="6"/>
+    <line class="ln" x1="190" y1="196" x2="564" y2="196"/>
+    <path class="thin" d="M214 196 L214 60 M214 60 L540 60 M214 128 L540 128 M290 196 L290 60 M366 196 L366 60 M442 196 L442 60 M518 196 L518 60"/>
+    <path class="accent" d="M214 192 Q300 52 398 180 Q418 196 452 196"/>
+    <path class="thin" stroke-dasharray="5 5" d="M214 192 Q300 52 398 180 Q418 196 440 196"/>
+    <circle class="accent-fill" cx="214" cy="186" r="6"/>
+    <line class="accent" x1="214" y1="186" x2="244" y2="160"/>
+    <text class="ts" x="474" y="74" font-size="11">高度 y↑ / 水平 x→</text>
+    <!-- 读数 -->
+    <rect class="box" x="190" y="208" width="118" height="52" rx="6"/><text class="ts" x="198" y="226">射程</text><text class="tb" x="198" y="250">91.7 m</text>
+    <rect class="box" x="318" y="208" width="118" height="52" rx="6"/><text class="ts" x="326" y="226">最大高度</text><text class="tb" x="326" y="250">22.9 m</text>
+    <rect class="box" x="446" y="208" width="118" height="52" rx="6"/><text class="ts" x="454" y="226">飞行时间</text><text class="tb" x="454" y="250">4.32 s</text>
+    <!-- 按钮 -->
+    <rect class="accent-fill" x="12" y="300" width="72" height="28" rx="14"/><text class="w" x="28" y="319">发射</text>
+    <rect class="box" x="92" y="300" width="60" height="28" rx="14"/><text class="t" x="104" y="319" font-size="13">单步</text>
+    <rect class="box" x="160" y="300" width="60" height="28" rx="14"/><text class="t" x="172" y="319" font-size="13">重置</text>
+    <rect class="box" x="228" y="300" width="104" height="28" rx="14"/><text class="t" x="238" y="319" font-size="13">保存到对比</text>
+    <rect class="box" x="340" y="300" width="92" height="28" rx="14"/><text class="t" x="350" y="319" font-size="13">导出 CSV</text>
+    <text class="ts" x="442" y="319" font-size="11">flight-status 实时播报</text>
+  </g>
+
+  <!-- B. 对比视图 -->
+  <text class="cap" x="640" y="30">B · 对比视图（最多 3 发，超限提示）</text>
+  <g transform="translate(640,42)">
+    <rect class="panel" x="0" y="0" width="572" height="338" rx="10"/>
+    <rect class="box" x="14" y="14" width="544" height="152" rx="6"/>
+    <line class="ln" x1="14" y1="156" x2="558" y2="156"/>
+    <path class="accent" d="M40 154 Q140 30 262 140 Q282 156 304 156"/>
+    <path class="s2" d="M40 154 Q124 62 214 146 Q232 156 258 156"/>
+    <path class="s3" d="M40 154 Q160 50 316 144 Q350 156 396 156"/>
+    <text class="ts" x="26" y="34" font-size="12">① 橙 ② 青 ③ 紫 三条已保存轨迹 + 当前轨迹，颜色取自 seriesColors</text>
+    <text class="tb" x="16" y="186" font-size="15">对比表 <tspan class="ts" font-size="12">（已保存 2 / 3）</tspan></text>
+    <rect class="bar" x="14" y="196" width="544" height="26" rx="3"/>
+    <text class="ts" x="22" y="213" font-size="12">#</text><text class="ts" x="48" y="213" font-size="12">v₀ / 角度 / h₀</text><text class="ts" x="176" y="213" font-size="12">环境 / 阻力 / 风</text><text class="ts" x="336" y="213" font-size="12">射程</text><text class="ts" x="402" y="213" font-size="12">最大高度</text><text class="ts" x="474" y="213" font-size="12">时间</text><text class="ts" x="528" y="213" font-size="12">删</text>
+    <circle class="accent-fill" cx="30" cy="236" r="5"/><text class="ts" x="48" y="241">30 / 45° / 0</text><text class="ts" x="176" y="241">地球 / 真空 / 0</text><text class="ts" x="336" y="241">91.7 m</text><text class="ts" x="402" y="241">22.9 m</text><text class="ts" x="474" y="241">4.32 s</text><text class="ts" x="530" y="241">×</text>
+    <line class="thin" x1="14" y1="258" x2="558" y2="258"/>
+    <circle cx="30" cy="278" r="5" fill="#1f8a8a"/><text class="ts" x="48" y="283">32 / 40° / 0</text><text class="ts" x="176" y="283">地球 / 中阻力 / +6</text><text class="ts" x="336" y="283">83.1 m</text><text class="ts" x="402" y="283">17.3 m</text><text class="ts" x="474" y="283">3.75 s</text><text class="ts" x="530" y="283">×</text>
+    <rect class="box" x="14" y="298" width="126" height="28" rx="14"/><text class="ts" x="26" y="317">保存到对比</text>
+    <rect class="box" x="148" y="298" width="64" height="28" rx="14"/><text class="ts" x="160" y="317">清空</text>
+    <rect class="box" x="220" y="298" width="92" height="28" rx="14"/><text class="ts" x="230" y="317">导出 CSV</text>
+    <rect class="bar" x="330" y="298" width="228" height="28" rx="14"/><text class="ts" x="342" y="317" font-size="12">第 4 发提示：轨迹已达上限（最多 3 发）</text>
+  </g>
+
+  <!-- C. 目标挑战 -->
+  <text class="cap" x="28" y="410">C · 目标挑战模式（5 关 · 每关 3 次机会 · 按靶环计分）</text>
+  <g transform="translate(28,422)">
+    <rect class="panel" x="0" y="0" width="772" height="356" rx="10"/>
+    <!-- 关卡列表 -->
+    <text class="t" x="14" y="28" font-size="14">关卡</text>
+    <rect class="accent-fill" x="12" y="40" width="160" height="34" rx="17"/><text class="w" x="26" y="62">第 1 关 · 标准抛物线 ✓</text>
+    <rect class="box" x="12" y="82" width="160" height="34" rx="17"/><text class="ts" x="26" y="104">第 2 关 · 高台抛射</text>
+    <rect class="box" x="12" y="124" width="160" height="34" rx="17"/><text class="ts" x="26" y="146">第 3 关 · 月球任务</text>
+    <rect class="box" x="12" y="166" width="160" height="34" rx="17"/><text class="ts" x="26" y="188">第 4 关 · 逆风投送</text>
+    <rect class="box" x="12" y="208" width="160" height="34" rx="17"/><text class="ts" x="26" y="230">第 5 关 · 火星远征</text>
+    <text class="ts" x="14" y="278" font-size="12">本关锁定：环境 / 阻力 / 风</text>
+    <text class="ts" x="14" y="298" font-size="12">可调：v₀ · 发射角 · 发射高度</text>
+    <text class="tb" x="14" y="336">总分 100 / 500</text>
+    <!-- 画布 + 靶 -->
+    <rect class="box" x="184" y="14" width="360" height="236" rx="6"/>
+    <line class="ln" x1="184" y1="232" x2="544" y2="232"/>
+    <path class="thin" d="M206 232 L206 40 M206 232 L530 232"/>
+    <path class="thin" stroke-dasharray="5 5" d="M206 228 Q300 60 420 150 Q440 168 470 232"/>
+    <path class="accent" d="M206 228 Q296 66 388 122"/>
+    <circle cx="404" cy="120" r="34" fill="none" stroke="#b8431d" stroke-width="2.5"/>
+    <circle cx="404" cy="120" r="23" fill="none" stroke="#b8431d" stroke-width="2"/>
+    <circle cx="404" cy="120" r="12" fill="none" stroke="#b8431d" stroke-width="2"/>
+    <circle class="accent-fill" cx="404" cy="120" r="3.5"/>
+    <text class="ts" x="444" y="112" font-size="12">靶心 (x, y) · 半径 r</text>
+    <text class="ts" x="444" y="128" font-size="12">靶心 100 / 内环 60 / 外环 30</text>
+    <circle class="accent-fill" cx="206" cy="222" r="6"/>
+    <!-- 右侧挑战面板 -->
+    <rect class="box" x="556" y="14" width="204" height="236" rx="6"/>
+    <text class="tb" x="568" y="40" font-size="15">第 1 关 · 标准抛物线</text>
+    <text class="ts" x="568" y="62" font-size="12">提示：30 m/s、45° 是最经典的</text>
+    <text class="ts" x="568" y="78" font-size="12">等距抛射，靶心在下降段。</text>
+    <text class="ts" x="568" y="106" font-size="12">剩余机会 ● ● ●</text>
+    <text class="ts" x="568" y="130" font-size="12">最近结果：命中靶心 +100</text>
+    <rect class="accent-fill" x="568" y="150" width="96" height="30" rx="15"/><text class="w" x="582" y="170">下一关 →</text>
+    <rect class="box" x="672" y="150" width="76" height="30" rx="15"/><text class="ts" x="682" y="170" font-size="12">重置本关</text>
+    <text class="ts" x="568" y="206" font-size="12">命中后出现「下一关」；</text>
+    <text class="ts" x="568" y="222" font-size="12">3 次用完未中可重置本关</text>
+    <text class="ts" x="568" y="238" font-size="12">关卡数据来自 experiments.json</text>
+    <!-- 底部说明 -->
+    <rect class="box" x="12" y="268" width="748" height="76" rx="6"/>
+    <text class="ts" x="24" y="292" font-size="12">计分：轨迹与靶心最近距离 d 与靶半径 r 的比值 → d/r ≤ 0.34 靶心 100 分；≤ 0.67 内环 60 分；≤ 1.0 外环 30 分；&gt; 1.0 脱靶 0 分。</text>
+    <text class="ts" x="24" y="314" font-size="12">每关取最佳一次成绩计入总分（满分 500）；切到挑战模式后参数控件中的环境 / 阻力 / 风被锁定为本关设定。</text>
+    <text class="ts" x="24" y="334" font-size="12">切回「自由实验」后所有控件恢复可调，已保存的对比轨迹不受影响。</text>
+  </g>
+
+  <!-- D. 手机竖屏 -->
+  <text class="cap" x="860" y="410">D · 手机竖屏（390×844，单列堆叠）</text>
+  <g transform="translate(860,422)">
+    <rect class="panel" x="18" y="0" width="196" height="356" rx="22"/>
+    <rect class="box" x="30" y="14" width="172" height="22" rx="6"/><text class="ts" x="40" y="29" font-size="11">弹道实验室 · 主题</text>
+    <rect class="box" x="30" y="44" width="172" height="20" rx="10"/><text class="ts" x="38" y="58" font-size="10">自由实验 · 目标挑战</text>
+    <rect class="box" x="30" y="72" width="172" height="78" rx="6"/>
+    <line class="thin" x1="30" y1="140" x2="202" y2="140"/>
+    <path class="accent" d="M42 137 Q96 78 150 128 Q158 136 176 140"/>
+    <rect class="box" x="30" y="158" width="82" height="36" rx="6"/><text class="ts" x="36" y="172" font-size="10">射程</text><text class="t" x="36" y="188" font-size="12">91.7 m</text>
+    <rect class="box" x="120" y="158" width="82" height="36" rx="6"/><text class="ts" x="126" y="172" font-size="10">最大高度</text><text class="t" x="126" y="188" font-size="12">22.9 m</text>
+    <rect class="box" x="30" y="202" width="86" height="32" rx="16"/><text class="ts" x="44" y="222" font-size="11">发射</text>
+    <rect class="box" x="122" y="202" width="80" height="32" rx="16"/><text class="ts" x="134" y="222" font-size="11">重置</text>
+    <rect class="box" x="30" y="242" width="172" height="44" rx="6"/><text class="ts" x="38" y="260" font-size="10">高度-时间曲线 y(t)</text><path class="accent" d="M40 280 Q100 246 190 280"/>
+    <rect class="box" x="30" y="294" width="172" height="22" rx="6"/><text class="ts" x="38" y="309" font-size="10">初速度 v₀ · 30 m/s</text>
+    <rect class="box" x="30" y="322" width="172" height="22" rx="6"/><text class="ts" x="38" y="337" font-size="10">发射角 θ · 45°</text>
+    <text class="ts" x="232" y="26" font-size="12">纵向顺序：</text>
+    <text class="ts" x="232" y="48" font-size="12">1 页眉（品牌 + 主题）</text>
+    <text class="ts" x="232" y="70" font-size="12">2 模式切换</text>
+    <text class="ts" x="232" y="92" font-size="12">3 画布舞台（铺满宽度）</text>
+    <text class="ts" x="232" y="114" font-size="12">4 读数 2×2</text>
+    <text class="ts" x="232" y="136" font-size="12">5 操作按钮（≥ 44px 高）</text>
+    <text class="ts" x="232" y="158" font-size="12">6 参数控件（单列）</text>
+    <text class="ts" x="232" y="180" font-size="12">7 双曲线图上下堆叠</text>
+    <text class="ts" x="232" y="202" font-size="12">8 对比表（横向滚动）</text>
+    <text class="ts" x="232" y="224" font-size="12">9 挑战面板（选中后出现）</text>
+    <text class="ts" x="232" y="246" font-size="12">10 数据表（可收起）</text>
+    <text class="ts" x="232" y="276" font-size="12">要求：无横向滚动，</text>
+    <text class="ts" x="232" y="296" font-size="12">画布宽度 ≤ 视口宽度，</text>
+    <text class="ts" x="232" y="316" font-size="12">触控目标 ≥ 44×44 px。</text>
+  </g>
+</svg>

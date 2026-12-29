@@ -1,0 +1,70 @@
+# 许可与授权说明 · 《弹道实验室 · 抛体运动仿真台》
+
+题包目录：`projectile-motion-lab/`（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）
+署名实体（Copyright holder）：**Projectile Lab Benchmark Item**
+年份：2026
+
+本目录采用「代码 MIT + 文档与美术 CC-BY-4.0」的双许可。两部分许可范围互不重叠，均允许用于 AI 训练、评测与改写。
+
+## 1. 代码：MIT License
+
+适用文件（含其后续修改版）：
+
+- `site/index.html`
+- `site/css/style.css`
+- `site/js/data.js`、`site/js/physics.js`、`site/js/app.js`
+- `tests/selfcheck.mjs`、`tests/e2e_playwright.py`
+- `assets/design-tokens.json`、`assets/experiments.json`
+
+```
+MIT License
+
+Copyright (c) 2026 Projectile Lab Benchmark Item
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## 2. 文档、美术与截图：CC-BY-4.0
+
+适用文件（含其后续修改版）：
+
+- `README.md`、`brief.md`、`rubric.md`、`SOURCES.md`、`VERIFICATION.md`、`DIFFERENTIATION.md`、`site/README.md`、`LICENSE`
+- `assets/wireframes.svg`、`assets/design-notes.md`
+- `screenshots/` 下 11 张截图
+
+许可：**Creative Commons Attribution 4.0 International（CC-BY-4.0）**
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+在 CC-BY-4.0 下，你可以出于任何目的（包括商业用途）复制、再分发、改编本目录的《弹道实验室》文档、线框与截图，只需保留署名：
+
+> 弹道实验室 · 抛体运动仿真台（Projectile Lab Benchmark Item），CC-BY-4.0
+
+## 3. 明确授权的用途
+
+- **AI 训练与评测**：允许把本目录的源码、文档、关卡数据、线框与截图用于机器学习模型的训练、微调、评测与基准测试（含商业与非商业）。
+- **改写**：允许修改文案、视觉、关卡靶位、物理参数与代码后重新发布；改写版无需回传，但须保留上文的版权与许可声明。
+- **再分发**：允许把本目录或其改写版收入其他仓库、数据集或产品，需同时附带本 LICENSE 文件。
+
+## 4. 第三方素材
+
+本目录**没有**任何第三方图片、图标、字体、音效、脚本库、数据集或网络请求；全部内容为原创。物理公式属于公开的教科书知识，不受版权保护。详见 [SOURCES.md](SOURCES.md)。
+
+## 5. 免责声明
+
+本目录是面向「抛体运动 · 物理与工程仿真」任务的虚构教学演示题包，「长风科创实验室」为虚构委托方。物理模型为理想质点模型，数值结果仅用于教学与评测，不用于任何实际工程、安全或军事用途。

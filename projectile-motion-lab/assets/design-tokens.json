@@ -1,0 +1,80 @@
+{
+  "name": "弹道实验室 · 设计变量",
+  "version": "1.0.0",
+  "description": "浅色 / 深色两套语义配色、曲线色、圆角、版心宽度、断点、字体、间距刻度与触控目标尺寸。参考成品 site/css/style.css 中的 CSS 自定义属性与此文件逐项相等。",
+  "light": {
+    "bg": "#f3efe6",
+    "surface": "#fffcf5",
+    "surface2": "#e9e3d5",
+    "ink": "#1c2730",
+    "muted": "#56636e",
+    "line": "#cdc5b3",
+    "accent": "#b8431d",
+    "accentInk": "#ffffff",
+    "ok": "#2c6e49",
+    "warn": "#a83a12",
+    "sky": "#dbe7f0",
+    "grid": "#d8d1c1"
+  },
+  "dark": {
+    "bg": "#10161b",
+    "surface": "#18212a",
+    "surface2": "#212d38",
+    "ink": "#e9eef2",
+    "muted": "#9fb0bd",
+    "line": "#30404d",
+    "accent": "#f08a4b",
+    "accentInk": "#10161b",
+    "ok": "#6fcf97",
+    "warn": "#ff8a65",
+    "sky": "#1d3446",
+    "grid": "#2a3946"
+  },
+  "series": [
+    "#e4572e",
+    "#1f8a8a",
+    "#7a5cc7"
+  ],
+  "radius": 14,
+  "wrap": 1200,
+  "breakpoints": [
+    1040,
+    860,
+    640,
+    420
+  ],
+  "font": {
+    "sans": "\"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace"
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "target": 44,
+  "keyMap": {
+    "bg": "--bg",
+    "surface": "--surface",
+    "surface2": "--surface-2",
+    "ink": "--ink",
+    "muted": "--muted",
+    "line": "--line",
+    "accent": "--accent",
+    "accentInk": "--accent-ink",
+    "ok": "--ok",
+    "warn": "--warn",
+    "sky": "--sky",
+    "grid": "--grid",
+    "target": "--tap"
+  },
+  "notes": {
+    "target": "触控目标最小尺寸（px），对应 CSS 变量 --tap；按钮、滑块、下拉与选择关卡按钮的高度均不小于它",
+    "space": "间距刻度（px），按 4 的倍数递增"
+  }
+}

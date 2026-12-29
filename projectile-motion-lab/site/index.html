@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="弹道实验室：抛体运动互动仿真台。调节初速度、发射角与发射高度，对比理想解析解、空气阻力与风，保存最多 3 发轨迹同屏对比，完成 5 关命中靶心挑战并导出 CSV。">
+<title>弹道实验室 · 抛体运动仿真台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%2715%27%20fill%3D%27%23b8431d%27%2F%3E%3Cpath%20d%3D%27M6%2023%20Q16%204%2026%2023%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 23 Q16 2 27 23" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="23.5" cy="9.5" r="1.8" fill="currentColor"/></svg>
+      <span class="brand-name">弹道实验室</span><span class="brand-sub">PROJECTILE LAB</span>
+    </a>
+    <nav class="site-nav" aria-label="页内导航">
+      <a href="#lab">实验台</a>
+      <a href="#compare">对比</a>
+      <a href="#challenge">挑战</a>
+      <a href="#data">数据表</a>
+      <a href="#notes">说明</a>
+    </nav>
+    <button id="btn-theme" class="btn ghost theme-toggle" type="button" aria-pressed="false" aria-label="切换到深色主题">深色</button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">长风科创实验室 · 物理交互实验 03</p>
+        <h1 id="hero-title">弹道实验室<span>抛体运动仿真台</span></h1>
+        <p class="lead">调一调初速度、发射角和发射高度，看小球在地球、月球、火星和木星上划出怎样的抛物线；再打开空气阻力与风，对比理想解析解与数值积分的差别——最后到「目标挑战」里用 5 关命中靶心检验你的直觉。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#lab">开始实验</a>
+          <a class="btn ghost" href="#challenge">直接挑战</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>4</dt><dd>颗星球的重力</dd></div>
+          <div><dt>4</dt><dd>档空气阻力</dd></div>
+          <div><dt>3</dt><dd>条轨迹同屏对比</dd></div>
+          <div><dt>5</dt><dd>关靶心挑战</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 380" aria-hidden="true" focusable="false">
+          <rect x="0" y="0" width="520" height="380" rx="18" fill="var(--sky)" opacity="0.85"/>
+          <g stroke="var(--grid)" stroke-width="1.5" opacity="0.9">
+            <path d="M40 330 H500 M40 270 H500 M40 210 H500 M40 150 H500 M40 90 H500 M40 330 V50 M130 330 V50 M220 330 V50 M310 330 V50 M400 330 V50 M490 330 V50"/>
+          </g>
+          <path d="M50 326 Q230 20 430 250 Q452 300 500 330" fill="none" stroke="var(--series-1)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M50 326 Q190 130 330 280 Q352 318 400 330" fill="none" stroke="var(--series-2)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+          <path d="M50 326 Q300 40 500 318" fill="none" stroke="var(--series-3)" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 9"/>
+          <circle cx="50" cy="326" r="9" fill="var(--accent)"/>
+          <line x1="50" y1="326" x2="104" y2="270" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="430" cy="250" r="26" fill="none" stroke="var(--accent)" stroke-width="3"/>
+          <circle cx="430" cy="250" r="15" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <circle cx="430" cy="250" r="4" fill="var(--accent)"/>
+          <text x="64" y="348" fill="var(--ink)" font-size="15" font-family="var(--font-mono)">x = 0</text>
+          <text x="448" y="226" fill="var(--ink)" font-size="15" font-family="var(--font-mono)">靶心</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="lab" class="section" aria-labelledby="lab-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">01 · 实验台</p>
+        <h2 id="lab-title">发射你的第一发</h2>
+        <p>参数一改，读数、曲线与数据表立刻按「预测轨迹」更新；点「发射」就能看小球沿轨迹飞行，暂停后可以单步 +0.02 s 逐帧观察。切到「目标挑战」后，环境、阻力与风会被本关锁定。</p>
+      </div>
+      <div class="mode-bar" role="group" aria-label="模式切换">
+        <button id="mode-free" class="btn seg" type="button" aria-pressed="true">自由实验</button>
+        <button id="mode-challenge" class="btn seg" type="button" aria-pressed="false">目标挑战</button>
+        <span id="mode-note" class="mode-note">自由实验：所有参数可调</span>
+      </div>
+      <div class="lab-grid">
+        <form id="controls" class="card controls" aria-labelledby="controls-title" novalidate>
+          <h3 id="controls-title">发射参数</h3>
+          <div class="field">
+            <label for="in-v0">初速度 v₀ <output id="out-v0" for="in-v0">30 m/s</output></label>
+            <input id="in-v0" type="range" min="10" max="80" step="1" value="30" aria-describedby="hint-v0">
+            <p id="hint-v0" class="hint">范围 10–80 m/s，步长 1</p>
+          </div>
+          <div class="field">
+            <label for="in-angle">发射角 θ <output id="out-angle" for="in-angle">45°</output></label>
+            <input id="in-angle" type="range" min="5" max="85" step="1" value="45" aria-describedby="hint-angle">
+            <p id="hint-angle" class="hint">范围 5°–85°，0° 为水平、90° 为竖直</p>
+          </div>
+          <div class="field">
+            <label for="in-h0">发射高度 h₀ <output id="out-h0" for="in-h0">0 m</output></label>
+            <input id="in-h0" type="range" min="0" max="50" step="1" value="0" aria-describedby="hint-h0">
+            <p id="hint-h0" class="hint">范围 0–50 m，高于地面发射</p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="in-env">环境（重力）</label>
+              <select id="in-env"></select>
+            </div>
+            <div class="field">
+              <label for="in-drag">空气阻力</label>
+              <select id="in-drag"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-wind">风速（+x 为正，顺风） <output id="out-wind" for="in-wind">0 m/s</output></label>
+            <input id="in-wind" type="range" min="-10" max="10" step="0.5" value="0" aria-describedby="hint-wind">
+            <p id="hint-wind" class="hint">范围 −10 到 +10 m/s；无阻力（k = 0）时风不影响轨迹</p>
+          </div>
+          <p id="lock-note" class="lock-note" hidden>挑战模式：环境、阻力与风由本关锁定；本关可调初速度、发射角与发射高度。</p>
+          <div class="actions" role="group" aria-label="发射操作">
+            <button id="btn-launch" class="btn primary" type="submit">发射</button>
+            <button id="btn-step" class="btn" type="button" disabled>单步 +0.02 s</button>
+            <button id="btn-reset" class="btn" type="button">重置</button>
+            <button id="btn-save" class="btn" type="button">保存到对比</button>
+            <button id="btn-csv" class="btn" type="button">导出 CSV</button>
+          </div>
+          <p id="save-msg" class="save-msg" role="status"></p>
+        </form>
+
+        <div class="stage-col">
+          <div class="card stage-card">
+            <div class="stage-head">
+              <h3>场景与轨迹</h3>
+              <span id="flight-status" class="status-pill" role="status" aria-live="polite">未发射</span>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="stage" width="760" height="420" role="img" aria-label="抛体运动场景：带网格的背景、地面、发射点、当前轨迹，以及挑战模式下的同心靶环"></canvas>
+            </div>
+            <div class="readouts" role="group" aria-label="读数面板">
+              <div class="readout">
+                <span class="readout-label">射程 R</span>
+                <strong id="read-range">91.7 m</strong>
+                <span class="readout-sub" id="sub-range">预测值</span>
+              </div>
+              <div class="readout">
+                <span class="readout-label">最大高度 H</span>
+                <strong id="read-apex">22.9 m</strong>
+                <span class="readout-sub" id="sub-apex">预测值</span>
+              </div>
+              <div class="readout">
+                <span class="readout-label">飞行时间 T</span>
+                <strong id="read-tflight">4.32 s</strong>
+                <span class="readout-sub" id="sub-tflight">预测值</span>
+              </div>
+              <div class="readout wide">
+                <span class="readout-label">实时 · 时间 / 高度 / 速率</span>
+                <strong id="read-live">0.00 s · 0.0 m · 30.0 m/s</strong>
+                <span class="readout-sub" id="sub-method">预测方法：RK4 数值积分（真空下与解析解一致）</span>
+              </div>
+            </div>
+          </div>
+          <div class="card chart-card">
+            <h3>曲线：高度与速率随时间</h3>
+            <div class="charts">
+              <figure>
+                <canvas id="chart-height" width="380" height="210" role="img" aria-label="高度随时间变化曲线 y(t)"></canvas>
+                <figcaption>高度 y(t) / m</figcaption>
+              </figure>
+              <figure>
+                <canvas id="chart-speed" width="380" height="210" role="img" aria-label="速率随时间变化曲线，竖线标出当前播放时刻"></canvas>
+                <figcaption>速率 |v|(t) / m·s⁻¹</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="section alt" aria-labelledby="compare-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">02 · 多弹对比</p>
+        <h2 id="compare-title">把最多 3 发放在一起比</h2>
+        <p>一次发射完成后点「保存到对比」，这条轨迹会以固定颜色叠加在场景与曲线里，并记入下表。最多保存 3 发；想换一组，先删除单条或清空对比。</p>
+      </div>
+      <div class="card table-card">
+        <div class="table-head">
+          <h3>对比表</h3>
+          <span id="compare-count" class="count">0 / 3</span>
+          <button id="btn-clear" class="btn ghost" type="button">清空对比</button>
+        </div>
+        <div class="table-scroll">
+          <table id="compare-table" class="data-table">
+            <caption class="sr-only">已保存轨迹的参数与结果对照</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th><th scope="col">v₀<br>m/s</th><th scope="col">发射角<br>°</th><th scope="col">h₀<br>m</th>
+                <th scope="col">环境</th><th scope="col">阻力 k<br>1/m</th><th scope="col">风<br>m/s</th>
+                <th scope="col">射程<br>m</th><th scope="col">最大高度<br>m</th><th scope="col">飞行时间<br>s</th><th scope="col">操作</th>
+              </tr>
+            </thead>
+            <tbody id="compare-body">
+              <tr class="empty"><td colspan="11">还没有保存的轨迹——发射完成后点击「保存到对比」（最多 3 发）。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="challenge" class="section" aria-labelledby="challenge-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">03 · 目标挑战</p>
+        <h2 id="challenge-title">5 关「命中靶心」</h2>
+        <p>每关锁定环境、阻力与风，只把初速度、发射角、发射高度留给你。落地后按轨迹离靶心的最近距离 d 与靶半径 r 的比值计分：d/r ≤ 0.34 靶心 100 分，≤ 0.67 内环 60 分，≤ 1.0 外环 30 分，否则脱靶。每关 3 次机会，取最佳成绩计入总分（满分 500）。</p>
+      </div>
+      <div class="challenge-grid">
+        <div class="card level-card">
+          <h3>选择关卡</h3>
+          <ol id="level-list" class="level-list"></ol>
+          <p class="score-total">总分 <strong id="level-score">0</strong> / 500</p>
+          <button id="btn-retry" class="btn" type="button" hidden>重置本关机会</button>
+        </div>
+        <div class="card level-detail">
+          <h3 id="level-title">第 1 关 · 标准抛物线</h3>
+          <p id="level-hint" class="hint"></p>
+          <dl class="level-facts">
+            <div><dt>环境 / 阻力 / 风</dt><dd id="level-env">地球 · 真空 · 无风</dd></div>
+            <div><dt>靶心位置</dt><dd id="level-target">x = 63.6 m，y = 19.5 m，半径 r = 6 m</dd></div>
+            <div><dt>剩余机会</dt><dd id="level-attempts">● ● ●</dd></div>
+            <div><dt>最近结果</dt><dd id="level-result">尚未发射</dd></div>
+          </dl>
+          <div class="actions">
+            <button id="btn-enter-challenge" class="btn primary" type="button">进入挑战模式</button>
+            <button id="btn-next" class="btn ok" type="button" hidden>下一关 →</button>
+          </div>
+          <p class="hint" id="challenge-note">选中关卡后会自动切到「目标挑战」并在「实验台」里应用本关设定；在实验台点「发射」，落地瞬间出成绩。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="section alt" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">04 · 数据表</p>
+        <h2 id="data-title">每隔 0.1 秒查一次数</h2>
+        <p>下表是当前轨迹每 0.1 s 的采样（末行是落地瞬间）。按 Esc 可收起；「导出 CSV」导出完整采样点（默认每 0.005 s 一个点，落地行在末尾），列依次为 t、x、y、vx、vy、speed。</p>
+        <button id="btn-data" class="btn ghost" type="button" aria-expanded="true" aria-controls="data-panel">收起数据表</button>
+      </div>
+      <div id="data-panel" class="card table-card">
+        <div class="table-scroll table-tall">
+          <table id="data-table" class="data-table mono">
+            <caption class="sr-only">当前轨迹每 0.1 秒采样数据</caption>
+            <thead>
+              <tr><th scope="col">t (s)</th><th scope="col">x (m)</th><th scope="col">y (m)</th><th scope="col">vx (m/s)</th><th scope="col">vy (m/s)</th><th scope="col">速率 (m/s)</th></tr>
+            </thead>
+            <tbody id="data-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="section" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">05 · 说明</p>
+        <h2 id="notes-title">模型、操作与来源</h2>
+      </div>
+      <div class="notes-grid">
+        <article class="card note">
+          <h3>物理模型</h3>
+          <p>小球视为质点，从 (0, h₀) 以初速度 v₀、发射角 θ 射出（x 向右、y 向上）。真空无风时是理想抛体，程序同时给出教科书的解析解；打开空气阻力后按二次阻力模型积分：a = −k·|v相对|·v相对 − (0, g)，其中 v相对 = v − (风, 0)。</p>
+          <p>数值积分用经典四阶龙格–库塔法（RK4），固定步长 0.001 s，落地时刻用线性插值定位。真空条件下数值解与解析解一致；k &gt; 0 时可用机械能（单位质量）随时间衰减来检查积分是否可信。</p>
+        </article>
+        <article class="card note">
+          <h3>操作方式</h3>
+          <ul>
+            <li><strong>键盘</strong>：Tab 在控件间移动，方向键调滑块，Enter 或空格按按钮；「发射」获得焦点时按 Enter 即发射。</li>
+            <li><strong>暂停与单步</strong>：飞行中点「暂停」，再用「单步 +0.02 s」逐帧推进。</li>
+            <li><strong>对比</strong>：落地后点「保存到对比」，最多 3 发；每行末尾的「删除」可单独移除。</li>
+            <li><strong>数据表</strong>：任意位置按 Esc 收起或展开数据表；「导出 CSV」下载完整采样数据。</li>
+            <li><strong>主题</strong>：右上角按钮切换浅色 / 深色，选择保存在本机浏览器（localStorage 的 lab-theme）。</li>
+            <li><strong>减少动态效果</strong>：系统开启「减少动态效果」时，发射后直接给出最终轨迹与成绩，不做逐帧动画。</li>
+          </ul>
+        </article>
+        <article class="card note">
+          <h3>计分与关卡数据</h3>
+          <p>靶环比例、每关靶心坐标与半径、4 颗星球重力、4 档阻力、参数范围与默认值都写在 <code>js/data.js</code> 中，与 <code>assets/experiments.json</code> 逐字段一致。改动数据后刷新页面即可生效，无需构建。</p>
+          <p>命中判定看整条轨迹折线与靶心的最近距离，而不是只看落点；所以「飞过靶心」也算命中，落点反而在靶后。</p>
+        </article>
+        <article class="card note">
+          <h3>来源与授权</h3>
+          <p>本页为虚构机构「长风科创实验室」委托制作的演示作品，所有文案、图形、关卡与数据均为原创，没有第三方图片、字体、脚本或网络请求，离线也能完整运行。代码以 MIT 许可发布，文档与美术以 CC-BY-4.0 许可发布，允许复制、改写、再分发与用于 AI 训练和评测。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>弹道实验室 · 抛体运动仿真台 —— 原创虚构教学演示，代码 MIT / 文档与美术 CC-BY-4.0。</p>
+    <p><a href="#top">回到顶部 ↑</a></p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
