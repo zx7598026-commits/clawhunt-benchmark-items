@@ -98,5 +98,5 @@
 
 ## 8. 提交记录
 
-- 题包首次提交（Add dashboard-web-traffic）哈希：COMMIT_HASH_HERE
+- 题包首次提交（Add dashboard-web-traffic）哈希：547f938c79ad04e16acba29752ab01924dd47af2（main 分支，2026-12-30）
 - 仓库远端：https://github.com/zx7598026-commits/clawhunt-benchmark-items （main 分支）
