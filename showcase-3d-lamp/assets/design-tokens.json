@@ -1,0 +1,51 @@
+{
+  "$schema": "shiguang-lamp/design-tokens@1",
+  "color": {
+    "bg-top": "#0E131A",
+    "bg-bottom": "#1B2430",
+    "surface": "rgba(22, 30, 40, 0.82)",
+    "surface-border": "rgba(255, 255, 255, 0.10)",
+    "text": "#F2EFE8",
+    "text-muted": "#A9B2BE",
+    "accent": "#E2A45C",
+    "accent-strong": "#F3BE7E",
+    "danger": "#E06C5A",
+    "ok": "#79C29A",
+    "focus-ring": "#F3BE7E"
+  },
+  "font": {
+    "family-sans": "\"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "family-mono": "\"Cascadia Mono\", Consolas, \"SFMono-Regular\", monospace",
+    "size-xs": "11px",
+    "size-sm": "13px",
+    "size-md": "15px",
+    "size-lg": "20px",
+    "size-xl": "28px",
+    "size-hero": "44px"
+  },
+  "space": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "24px",
+    "6": "32px",
+    "7": "48px"
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "14px",
+    "lg": "22px",
+    "pill": "999px"
+  },
+  "shadow": {
+    "panel": "0 18px 48px rgba(0, 0, 0, 0.38)",
+    "soft": "0 6px 18px rgba(0, 0, 0, 0.25)"
+  },
+  "motion": {
+    "fast": "120ms",
+    "base": "220ms",
+    "slow": "420ms",
+    "ease": "cubic-bezier(0.22, 0.61, 0.36, 1)"
+  }
+}

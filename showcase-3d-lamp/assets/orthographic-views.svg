@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="SG-L1 护眼台灯三视图：正视图、侧视图、俯视图与关键尺寸">
+  <title>SG-L1「拾光」护眼台灯 · 正交三视图与关键尺寸</title>
+  <desc>单位 mm。正视图高 420、灯罩宽 180、底座宽 160；侧视图显示下灯臂 300 后倾 22°、上灯臂 280 前倾 68°、底座厚 26、转轴关节半径 17；俯视图底座直径 160、灯罩直径 180。</desc>
+  <rect x="0" y="0" width="1200" height="560" fill="#0E131A"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#A9B2BE" font-size="13">
+    <text x="40" y="40" fill="#F2EFE8" font-size="20" font-weight="600">SG-L1「拾光」护眼台灯 · 正交三视图（单位 mm，比例 1:2）</text>
+    <text x="40" y="64">左：正视图（从正面看）· 中：侧视图（从右侧看，+Z 朝右）· 右：俯视图（从上方看）</text>
+  </g>
+  <g stroke="#3A4757" stroke-width="1">
+    <line x1="30" y1="500" x2="380" y2="500"/>
+    <line x1="430" y1="500" x2="830" y2="500"/>
+    <line x1="880" y1="500" x2="1170" y2="500"/>
+  </g>
+  <!-- 正视图：中心 x=205，地面 y=500，1mm = 0.5px（1:2），高 420 → 210px，顶 y=290 -->
+  <g id="front-view" fill="none" stroke="#F2EFE8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 底座：宽 80px，高 13px -->
+    <rect x="165" y="487" width="80" height="13" rx="4"/>
+    <!-- 下灯臂（正面看宽度 22 → 11px），略内倾不可见，画成竖直 150px 高：从 y=487 到 337 -->
+    <rect x="199.5" y="337" width="11" height="150" rx="3"/>
+    <!-- 上灯臂（正面看宽 11px）从 y=337 到 310 -->
+    <rect x="199.5" y="310" width="11" height="27" rx="3"/>
+    <!-- 转轴关节 -->
+    <circle cx="205" cy="337" r="9" fill="#0E131A"/>
+    <!-- 灯罩：直径 180 → 90px 宽，高 30px（含颈部） -->
+    <path d="M160 309 Q160 290 205 290 Q250 290 250 309 Z"/>
+    <rect x="199" y="304" width="12" height="8" rx="2" fill="#0E131A"/>
+  </g>
+  <!-- 正视图尺寸线 -->
+  <g stroke="#E2A45C" stroke-width="1" fill="#E2A45C" font-family="Cascadia Mono, Consolas, monospace" font-size="12">
+    <line x1="300" y1="290" x2="300" y2="500"/>
+    <line x1="295" y1="290" x2="305" y2="290"/><line x1="295" y1="500" x2="305" y2="500"/>
+    <text x="308" y="398">420</text>
+    <line x1="160" y1="282" x2="250" y2="282"/>
+    <line x1="160" y1="277" x2="160" y2="289"/><line x1="250" y1="277" x2="250" y2="289"/>
+    <text x="190" y="274">Ø180</text>
+    <line x1="165" y1="516" x2="245" y2="516"/>
+    <line x1="165" y1="511" x2="165" y2="521"/><line x1="245" y1="511" x2="245" y2="521"/>
+    <text x="190" y="534">Ø160</text>
+  </g>
+  <!-- 侧视图：地面 y=500，1:2。底座中心 x=600，底座半径 40px（160mm）。下灯臂后倾 22°：长 150px，水平 -56.2，竖直 139.1；关节处 (543.8, 361-13=...) -->
+  <g id="side-view" fill="none" stroke="#F2EFE8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 底座：x 560..640, y 487..500；触控条在底座上方前缘（右侧） -->
+    <rect x="560" y="487" width="80" height="13" rx="4"/>
+    <line x1="622" y1="487" x2="636" y2="487" stroke="#E2A45C" stroke-width="3"/>
+    <!-- 下灯臂：从底座上方转轴底座 (592, 487) 沿 22° 后倾到关节：dx=-0.3746*150=-56.2，dy=-0.9272*150=-139.1 -->
+    <line x1="592" y1="487" x2="535.8" y2="347.9"/>
+    <!-- 上灯臂：从关节 (535.8,347.9) 前倾 68°、长 140px：dx=0.9272*140=129.8，dy=-0.3746*140=-52.4 -->
+    <line x1="535.8" y1="347.9" x2="665.6" y2="295.5"/>
+    <!-- 转轴关节 -->
+    <circle cx="535.8" cy="347.9" r="8.5" fill="#0E131A"/>
+    <!-- 灯罩（侧视同正视宽 90，高 30，灯罩中心 x=665.6+ (0.132-0.132) 即取灯罩中心在 666）：顶部 y=290 -->
+    <path d="M621 309 Q621 290 666 290 Q711 290 711 309 Z"/>
+    <line x1="640" y1="309" x2="692" y2="309"/>
+  </g>
+  <!-- 侧视图尺寸与角度 -->
+  <g stroke="#E2A45C" stroke-width="1" fill="#E2A45C" font-family="Cascadia Mono, Consolas, monospace" font-size="12">
+    <text x="520" y="428" transform="rotate(-68 520 428)">300</text>
+    <text x="608" y="330">280</text>
+    <text x="700" y="270">Ø180 / 30</text>
+    <line x1="770" y1="290" x2="770" y2="500"/>
+    <line x1="765" y1="290" x2="775" y2="290"/><line x1="765" y1="500" x2="775" y2="500"/>
+    <text x="778" y="398">420</text>
+    <text x="560" y="460">下灯臂后倾 22°</text>
+    <text x="620" y="360">上灯臂前倾 68°</text>
+    <text x="770" y="493">底座厚 26</text>
+  </g>
+  <!-- 俯视图：底座圆 r=40 at (1020, 420)；灯罩圆 r=45 at (1055, 420)... 同轴族：底座中心 x=1000，灯罩投影中心在 +z 方向 (132-(-15)=147mm→73.5px) 即 x=1073.5 -->
+  <g id="top-view" fill="none" stroke="#F2EFE8" stroke-width="2.2">
+    <circle cx="1000" cy="400" r="40"/>
+    <circle cx="1000" cy="400" r="4" fill="#F2EFE8"/>
+    <circle cx="1073" cy="400" r="45" stroke-dasharray="6 5"/>
+    <circle cx="1073" cy="400" r="31" stroke="#E2A45C" stroke-width="1.6" stroke-dasharray="2 4"/>
+    <line x1="600" y1="400" x2="1118" y2="400" stroke="#3A4757" stroke-width="1" stroke-dasharray="4 4"/>
+    <rect x="960" y="393" width="80" height="7" stroke="#A9B2BE" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+  <g fill="#A9B2BE" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12">
+    <text x="940" y="470">底座 Ø160（实线）</text>
+    <text x="1040" y="470">灯罩 Ø180（虚线）· 环形 LED Ø132</text>
+    <text x="940" y="488">触控条：底座前缘 44 × 8</text>
+    <text x="40" y="300" fill="#6C7786">关键参数：12 W · 850 lm · Ra 95 · 3000–5000 K · 调光 5–100% · 1.2 kg · 灯高 420 · 灯罩 Ø180 · 底座 Ø160 · 灯臂 300 + 280</text>
+  </g>
+</svg>
