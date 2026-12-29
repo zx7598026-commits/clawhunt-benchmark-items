@@ -145,6 +145,6 @@
 ## 6. 与仓库 commit 的对应方式
 
 - 题包在仓库中位于 `corporate-site-chengchuan/` 目录（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）。
-- 本次验证（自检 570 / 570、e2e 206 / 206）运行时的题包内容，对应 **题包内容提交（pack commit）：`PACK-COMMIT`**，即把 `deliverables/8377/` 全部文件收入 `corporate-site-chengchuan/` 的那次提交。
-- 该提交之后仅有一次只针对本文件的提交：把本文件中的两处标记替换为上述完整 40 位 commit 哈希，不涉及任何其它文件；之后的 HEAD 为补哈希提交，题包内容与 `PACK-COMMIT` 完全一致。
-- 复核方法：检出 `PACK-COMMIT`（或其后任一提交）后进入 `corporate-site-chengchuan/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 570 / 570 与 206 / 206；若后续提交改动了题包内文件，以新提交上重跑的结果为准。
+- 本次验证（自检 570 / 570、e2e 206 / 206）运行时的题包内容，对应 **题包内容提交（pack commit）：`d48b1384c3b81d4ab6124a4cc259874caeb1f820`**，即把 `deliverables/8377/` 全部文件收入 `corporate-site-chengchuan/` 的那次提交。
+- 该提交之后仅有一次只针对本文件的提交：把本文件中的两处标记替换为上述完整 40 位 commit 哈希，不涉及任何其它文件；之后的 HEAD 为补哈希提交，题包内容与 `d48b1384c3b81d4ab6124a4cc259874caeb1f820` 完全一致。
+- 复核方法：检出 `d48b1384c3b81d4ab6124a4cc259874caeb1f820`（或其后任一提交）后进入 `corporate-site-chengchuan/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 570 / 570 与 206 / 206；若后续提交改动了题包内文件，以新提交上重跑的结果为准。
