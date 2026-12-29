@@ -127,6 +127,6 @@ e2e 每次运行都会重新生成 `showcase/screenshots/` 下的 15 张截图�
 ## 6. 与仓库 commit 的对应方式
 
 - 题包在仓库中位于 `showcase-3d-lamp/` 目录（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）。
-- 本次验证（自检 45 / 45、e2e 33 / 33）运行时的题包内容，与提交 `PACK_COMMIT_HASH_PENDING` 中 `showcase-3d-lamp/` 目录的内容一致：该提交收录了验证完成时的全部题包文件（含 15 张截图），验证后未改动题包内任何实现、素材或测试。
+- 本次验证（自检 45 / 45、e2e 33 / 33）运行时的题包内容，与提交 `531d6c85ed6a423052ef777ed1efc290d1fced5d` 中 `showcase-3d-lamp/` 目录的内容一致：该提交收录了验证完成时的全部题包文件（含 15 张截图），验证后未改动题包内任何实现、素材或测试。
 - 该提交之后仅有一次只针对本文件的提交：把上一版本文件里的哈希标记替换为上述完整 commit 哈希（不涉及任何其它文件）。
-- 复核方法：检出 `PACK_COMMIT_HASH_PENDING`（或其后任一提交）后进入 `showcase-3d-lamp/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 45 / 45 与 33 / 33；若后续提交改动了题包内文件，以新提交上重跑的结果为准。
+- 复核方法：检出 `531d6c85ed6a423052ef777ed1efc290d1fced5d`（或其后任一提交）后进入 `showcase-3d-lamp/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 45 / 45 与 33 / 33；若后续提交改动了题包内文件，以新提交上重跑的结果为准。
