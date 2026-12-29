@@ -89,9 +89,9 @@ PILOT_JSON {"reason": "clear", "ok": true, "level": "eye-of-tide", "scene": "cle
 ## 5. 仓库与 commit 对应
 
 - 仓库：GitHub `clawhunt-benchmark-items`（Public，main 分支），题包目录 `platformer-tide-lamplighter/`（即本目录的副本，不含 `__pycache__`）。
-- PACK-COMMIT: __PACKCOMMIT__
+- PACK-COMMIT: bf7107f1b74ef7062ba3eebec9d68c56f8ca0d90
   - 该提交纳入题包的全部文件（含本文件、`tests/pilot.js`、`tests/pilot_driver.py` 与 16 张截图）。
-  - 其后只有一个回填提交：仅把本文件里的 `__PACKCOMMIT__` 替换为上面的完整哈希，其余文件不变。
+  - 其后只有一个回填提交：仅把本文件里的两处 `bf7107f1b74ef7062ba3eebec9d68c56f8ca0d90` 标记替换为上面的完整哈希，其余文件不变。
 - 仓库副本内复跑：`node tests/selfcheck.mjs` 258 / 258；`node tests/pilot.js` 通关（`"ok": true`）；`git status` 干净。
 
 ## 6. 未纳入自动断言的项目与说明
