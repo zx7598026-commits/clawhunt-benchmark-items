@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>潮汐提灯人 · Tide Lamplighter</title>
+  <meta name="description" content="潮汐提灯人：原创 2D 平台跳跃网页游戏，三关、提灯滑翔、灯油、潮汐浮标、碎木台、风带与大潮追击。纯 HTML5 Canvas，零依赖。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314203a'/%3E%3Cpath d='M20 22h24l-4 28H24z' fill='%23ffd166'/%3E%3Cpath d='M18 18h28v6H18z' fill='%23f0a37a'/%3E%3Ccircle cx='32' cy='36' r='6' fill='%23fff3c4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <div id="stage">
+      <canvas id="game" width="960" height="544" aria-label="潮汐提灯人游戏画面" tabindex="0"></canvas>
+    </div>
+
+    <div id="touch" aria-label="触摸操作">
+      <div class="pad">
+        <button type="button" data-key="ArrowLeft" aria-label="向左">◀</button>
+        <button type="button" data-key="ArrowRight" aria-label="向右">▶</button>
+      </div>
+      <div class="pad">
+        <button type="button" data-key="Escape" class="pause" aria-label="暂停">暂停</button>
+        <button type="button" data-key="Space" class="jump" aria-label="跳跃与滑翔">提灯</button>
+      </div>
+    </div>
+
+    <p class="hint">
+      键盘：<b>← →</b> / <b>A D</b> 移动 · <b>空格</b> / <b>W</b> / <b>↑</b> 跳跃（按住跳得更高；下落时按住 = 展开提灯滑翔，消耗灯油）·
+      <b>Esc</b> / <b>P</b> 暂停 · <b>M</b> 静音 · 菜单可用鼠标或触摸点击
+    </p>
+    <p class="hint small">原创作品 · 纯 HTML5 Canvas + 原生 JavaScript，无第三方库、无联网请求、无素材外链。直接打开本文件即可游玩。</p>
+  </main>
+
+  <script src="src/levels.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

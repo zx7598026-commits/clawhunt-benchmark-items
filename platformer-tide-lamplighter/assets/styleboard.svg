@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-label="潮汐提灯人 视觉规范板">
+  <rect width="1200" height="820" fill="#0d1424"/>
+  <rect x="24" y="24" width="1152" height="772" rx="18" fill="#121b31" stroke="#2a3a5e" stroke-width="2"/>
+  <text x="56" y="78" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#f4e9c8">潮汐提灯人 · Tide Lamplighter · 视觉规范板</text>
+  <text x="56" y="106" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#9fb0cc">画布 960×544 · TILE 32 · 17 行 · 三关主题各 10 色键 · 全部由 Canvas 2D 即时绘制，无位图</text>
+
+  <!-- L1 -->
+  <g transform="translate(56,132)">
+    <rect width="336" height="188" rx="12" fill="#1b1a33" stroke="#3a3560"/>
+    <text x="16" y="28" font-size="17" font-weight="700" fill="#ffd166" font-family="Segoe UI, Microsoft YaHei, sans-serif">第一关 · 余烬滩 ember-shore</text>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#d95d4a"/>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#1f1b3a" opacity="0.55"/>
+    <text x="24" y="67" font-size="12" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">skyTop #1f1b3a → skyBottom #d95d4a</text>
+    <text x="16" y="104" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">far #33285a  mid #52315c  solid #6d4a5a</text>
+    <text x="16" y="124" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">solidTop #f0a37a  solidSide #3f2a3c</text>
+    <text x="16" y="144" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">accent #ffd166  water #2a6f8f  glow #ffb86b</text>
+    <rect x="16" y="156" width="60" height="18" fill="#33285a"/><rect x="80" y="156" width="60" height="18" fill="#52315c"/><rect x="144" y="156" width="60" height="18" fill="#6d4a5a"/><rect x="208" y="156" width="60" height="18" fill="#f0a37a"/><rect x="272" y="156" width="48" height="18" fill="#ffd166"/>
+  </g>
+  <!-- L2 -->
+  <g transform="translate(432,132)">
+    <rect width="336" height="188" rx="12" fill="#0f2438" stroke="#2b5566"/>
+    <text x="16" y="28" font-size="17" font-weight="700" fill="#ffe08a" font-family="Segoe UI, Microsoft YaHei, sans-serif">第二关 · 沉船湾 wreck-bay</text>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#2a8a8c"/>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#0b1f33" opacity="0.6"/>
+    <text x="24" y="67" font-size="12" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">skyTop #0b1f33 → skyBottom #2a8a8c</text>
+    <text x="16" y="104" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">far #123a4c  mid #1a5560  solid #3e6470</text>
+    <text x="16" y="124" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">solidTop #8fd3c9  solidSide #223c4a</text>
+    <text x="16" y="144" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">accent #ffe08a  water #155a7a  glow #7fe7ff</text>
+    <rect x="16" y="156" width="60" height="18" fill="#123a4c"/><rect x="80" y="156" width="60" height="18" fill="#1a5560"/><rect x="144" y="156" width="60" height="18" fill="#3e6470"/><rect x="208" y="156" width="60" height="18" fill="#8fd3c9"/><rect x="272" y="156" width="48" height="18" fill="#ffe08a"/>
+  </g>
+  <!-- L3 -->
+  <g transform="translate(808,132)">
+    <rect width="336" height="188" rx="12" fill="#1a1138" stroke="#4a3a7a"/>
+    <text x="16" y="28" font-size="17" font-weight="700" fill="#ffd166" font-family="Segoe UI, Microsoft YaHei, sans-serif">第三关 · 潮眼 eye-of-tide</text>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#5b2a7a"/>
+    <rect x="16" y="42" width="304" height="40" rx="6" fill="#140b2e" opacity="0.55"/>
+    <text x="24" y="67" font-size="12" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">skyTop #140b2e → skyBottom #5b2a7a</text>
+    <text x="16" y="104" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">far #241452  mid #3a1f6b  solid #4a3a7a</text>
+    <text x="16" y="124" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">solidTop #b39cff  solidSide #2a1f52</text>
+    <text x="16" y="144" font-size="12" fill="#c9d4ea" font-family="Consolas, monospace">accent #ffd166  water #2b3f9e  glow #9fb7ff</text>
+    <rect x="16" y="156" width="60" height="18" fill="#241452"/><rect x="80" y="156" width="60" height="18" fill="#3a1f6b"/><rect x="144" y="156" width="60" height="18" fill="#4a3a7a"/><rect x="208" y="156" width="60" height="18" fill="#b39cff"/><rect x="272" y="156" width="48" height="18" fill="#ffd166"/>
+  </g>
+
+  <!-- characters & objects -->
+  <g transform="translate(56,344)">
+    <rect width="420" height="270" rx="12" fill="#101a30" stroke="#2a3a5e"/>
+    <text x="16" y="28" font-size="16" font-weight="700" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">角色与物件（矢量示意）</text>
+    <!-- lamplighter -->
+    <g transform="translate(24,60)">
+      <rect x="12" y="40" width="26" height="52" rx="9" fill="#2d4a7a"/>
+      <circle cx="25" cy="28" r="15" fill="#f2d2b0"/>
+      <path d="M10 22 Q25 2 40 22 L36 14 Q25 6 14 14 Z" fill="#3a5f96"/>
+      <rect x="42" y="44" width="6" height="30" fill="#6b5a44"/>
+      <rect x="34" y="20" width="22" height="26" rx="4" fill="#ffd166" stroke="#8a6a20" stroke-width="2"/>
+      <circle cx="45" cy="33" r="6" fill="#fff3c4"/>
+      <rect x="8" y="92" width="14" height="10" rx="3" fill="#1d2b48"/><rect x="28" y="92" width="14" height="10" rx="3" fill="#1d2b48"/>
+      <text x="6" y="124" font-size="12" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">提灯人（20×28 判定盒）</text>
+    </g>
+    <!-- crab -->
+    <g transform="translate(160,84)">
+      <ellipse cx="34" cy="40" rx="26" ry="15" fill="#c2472f"/>
+      <circle cx="22" cy="31" r="5" fill="#fff3c4"/><circle cx="46" cy="31" r="5" fill="#fff3c4"/>
+      <circle cx="22" cy="31" r="2" fill="#1a1220"/><circle cx="46" cy="31" r="2" fill="#1a1220"/>
+      <rect x="2" y="10" width="14" height="16" rx="4" fill="#e06a3c"/><rect x="52" y="10" width="14" height="16" rx="4" fill="#e06a3c"/>
+      <path d="M14 48 L6 62 M22 54 L18 64 M34 54 L34 64 M46 54 L50 64 M54 48 L62 62" stroke="#8a2f1f" stroke-width="3" fill="none"/>
+      <circle cx="34" cy="24" r="5" fill="#ffd166"/>
+      <text x="-8" y="94" font-size="12" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">灯笼蟹（踩头击败）</text>
+    </g>
+    <!-- shell, jar, buoy, crumble -->
+    <g transform="translate(250,64)">
+      <path d="M12 26 Q22 2 32 26 Q22 34 12 26 Z" fill="#9fb7ff"/><circle cx="22" cy="22" r="4" fill="#fff3c4"/>
+      <text x="-4" y="52" font-size="11" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">萤贝 +1（半径 26）</text>
+      <rect x="12" y="78" width="20" height="26" rx="5" fill="#d9a441"/><rect x="17" y="72" width="10" height="8" rx="2" fill="#8a6a20"/>
+      <text x="-2" y="122" font-size="11" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">灯油罐 +45</text>
+    </g>
+    <g transform="translate(334,64)">
+      <rect x="0" y="20" width="52" height="16" rx="6" fill="#f0a37a"/><rect x="4" y="36" width="8" height="20" fill="#8a5a44"/><rect x="40" y="36" width="8" height="20" fill="#8a5a44"/>
+      <path d="M0 14 Q26 0 52 14" stroke="#ffd166" stroke-width="3" fill="none"/>
+      <text x="-8" y="76" font-size="11" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">浮标（随潮汐升降）</text>
+      <rect x="0" y="100" width="52" height="14" rx="3" fill="#a0785a"/><path d="M10 100 L14 114 M26 100 L26 114 M42 100 L38 114" stroke="#5a3d2a" stroke-width="2"/>
+      <text x="-4" y="134" font-size="11" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">碎木台（0.55s / 2.4s）</text>
+    </g>
+  </g>
+
+  <!-- CFG numbers -->
+  <g transform="translate(496,344)">
+    <rect width="648" height="270" rx="12" fill="#101a30" stroke="#2a3a5e"/>
+    <text x="16" y="28" font-size="16" font-weight="700" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">手感数值（CFG，24 项，不可更改）</text>
+    <g font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#c9d4ea">
+      <text x="16" y="58">RUN 250   ACCEL 2700   AIR_ACCEL 2100   FRICTION 2600   AIR_DRAG 520</text>
+      <text x="16" y="82">GRAVITY 2000   MAX_FALL 820   JUMP_V 670   JUMP_CUT 220</text>
+      <text x="16" y="106">COYOTE 0.10s   JUMP_BUFFER 0.12s   GLIDE_FALL 150</text>
+      <text x="16" y="130">OIL_MAX 100   OIL_DRAIN 20/s   OIL_REFILL 45/s   OIL_MIN 12   OIL_JAR 45</text>
+      <text x="16" y="154">STOMP_BOUNCE 420   HURT_FREEZE 0.35s   INVINCIBLE_TIME 1.25s</text>
+      <text x="16" y="178">SHELL_RADIUS 26   CRUMBLE_DELAY 0.55s   CRUMBLE_RESPAWN 2.4s</text>
+      <text x="16" y="202">WIND_UP_MAX 420   STEP 1/120 s   TILE 32 px</text>
+    </g>
+    <text x="16" y="234" font-size="13" fill="#ffd166" font-family="Segoe UI, Microsoft YaHei, sans-serif">满跳高度 = JUMP_V² / (2·GRAVITY) = 670² / 4000 ≈ 112.25 px → 能上 3 格，上不了 4 格</text>
+    <text x="16" y="256" font-size="13" fill="#ffd166" font-family="Segoe UI, Microsoft YaHei, sans-serif">大潮：(15.8 − 6.2) / 0.30 = 32 秒到顶；评级 S ≥ 3.4 / A ≥ 2.4 / B ≥ 1.4 / C</text>
+  </g>
+
+  <!-- UI components -->
+  <g transform="translate(56,632)">
+    <rect width="1088" height="148" rx="12" fill="#101a30" stroke="#2a3a5e"/>
+    <text x="16" y="28" font-size="16" font-weight="700" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">UI 组件（深色面板 + 琥珀强调）</text>
+    <rect x="20" y="46" width="176" height="76" rx="10" fill="#1a2744" stroke="#3a4f7a"/><text x="34" y="76" font-size="14" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">读数卡</text><text x="34" y="102" font-size="22" font-weight="700" fill="#ffd166" font-family="Consolas, monospace">01:23.45</text>
+    <rect x="216" y="46" width="176" height="76" rx="10" fill="#ffd166"/><text x="230" y="76" font-size="14" font-weight="700" fill="#2a1c00" font-family="Segoe UI, Microsoft YaHei, sans-serif">主按钮（实色文字）</text><text x="230" y="102" font-size="14" font-weight="700" fill="#2a1c00" font-family="Segoe UI, Microsoft YaHei, sans-serif">开始游戏 / 下一关</text>
+    <rect x="412" y="46" width="176" height="76" rx="10" fill="#152039" stroke="#3a4f7a" stroke-dasharray="6 4"/><text x="426" y="76" font-size="14" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">半透明遮罩面板</text><text x="426" y="102" font-size="13" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">暂停 / 横幅 / 结算</text>
+    <rect x="608" y="46" width="220" height="76" rx="10" fill="#0e1628" stroke="#3a4f7a"/><text x="622" y="72" font-size="13" fill="#f4e9c8" font-family="Segoe UI, Microsoft YaHei, sans-serif">灯油条（OIL_MIN 刻度）</text><rect x="622" y="86" width="180" height="16" rx="8" fill="#22304f"/><rect x="622" y="86" width="122" height="16" rx="8" fill="#ffd166"/><rect x="640" y="84" width="2" height="20" fill="#ffffff" opacity="0.65"/>
+    <text x="848" y="70" font-size="13" fill="#c9d4ea" font-family="Segoe UI, Microsoft YaHei, sans-serif">字体：系统无衬线栈</text>
+    <text x="848" y="92" font-size="13" fill="#c9d4ea" font-family="Segoe UI, Microsoft YaHei, sans-serif">数字：等宽 / 表格数字</text>
+    <text x="848" y="114" font-size="13" fill="#c9d4ea" font-family="Segoe UI, Microsoft YaHei, sans-serif">手机按钮 ≥ 44px 高</text>
+    <text x="20" y="140" font-size="12" fill="#9fb0cc" font-family="Segoe UI, Microsoft YaHei, sans-serif">所有界面均在 960×544 逻辑画布内绘制；面板背景不透明度 ≥ 0.82，正文文字对比度 ≥ 4.5:1。</text>
+  </g>
+</svg>
