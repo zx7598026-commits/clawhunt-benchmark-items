@@ -12,7 +12,7 @@
 | 浏览器视口 | 桌面 1440×900；移动端 390×844（触屏、移动模式） |
 | 运行日期 | 2026-12-29（北京时间） |
 | 网络 | 自检与 e2e 全程离线；e2e 只访问脚本自己在 127.0.0.1 挑的空闲端口 |
-| 仓库对应 commit | @@COMMIT@@（见第 6 节） |
+| 仓库对应 commit | 93febc0d0f5d656f1b1c17440613a94c972a0979（题包所在提交，见第 6 节） |
 
 ## 2. 自检（tests/selfcheck.mjs）
 
@@ -119,6 +119,6 @@ e2e 每次运行都会重新生成 `screenshots/` 下的 11 张截图。本包�
 ## 6. 与仓库 commit 的对应方式
 
 - 题包在仓库中位于 `projectile-motion-lab/` 目录（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）。
-- 本次验证（自检 337 / 337、e2e 111 / 111）运行时的题包内容，与该目录在 **commit `@@COMMIT@@`** 中的内容完全一致：验证完成后未再修改题包内任何文件，随后原样提交并推送。
-- 复核方法：检出该 commit 后进入 `projectile-motion-lab/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 337 / 337 与 111 / 111；若后续 commit 改动了题包内文件，以新 commit 上重跑的结果为准。
-- 本文件自身也被随后的该 commit 收录，因此「本文件记载的数字」与「该 commit 上的运行结果」一一对应。
+- 本次验证（自检 337 / 337、e2e 111 / 111）运行时的题包内容，与 **commit `93febc0d0f5d656f1b1c17440613a94c972a0979`** 中 `projectile-motion-lab/` 目录的内容一致：该提交收录了验证完成时的全部题包文件（含 11 张截图与 30 个文件），验证后未改动题包内任何实现或素材。
+- 该提交之后仅有一次只针对本文件的提交：把上一版本文件里的两处哈希标记替换为上述完整 commit 哈希（不涉及任何其它文件）。
+- 复核方法：检出 `93febc0d0f5d656f1b1c17440613a94c972a0979`（或其后任一提交）后进入 `projectile-motion-lab/`，运行 `node tests/selfcheck.mjs` 与 `python -X utf8 tests/e2e_playwright.py`，应分别得到 337 / 337 与 111 / 111；若后续 commit 改动了题包内文件，以新 commit 上重跑的结果为准。
