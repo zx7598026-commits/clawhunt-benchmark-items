@@ -1,0 +1,68 @@
+# 许可与授权说明 · 《流量罗盘 · 网站流量分析看板》
+
+题包目录：dashboard-web-traffic/（仓库 https://github.com/zx7598026-commits/clawhunt-benchmark-items ）
+署名实体（Copyright holder）：**Flow Compass Traffic Dashboard Benchmark Item**
+年份：2026
+
+本目录采用「代码 MIT + 文档与内容 CC-BY-4.0」的双许可。两部分许可范围互不重叠，均允许用于 AI 训练、评测与改写。
+
+## 1. 代码：MIT License
+
+适用文件（含其后续修改版）：
+
+- dashboard/index.html、dashboard/css/style.css
+- dashboard/js/data.js、dashboard/js/tokens.js、dashboard/js/metrics.js、dashboard/js/charts.js、dashboard/js/app.js
+- tests/gen_data.mjs、tests/selfcheck.mjs、tests/e2e_playwright.py
+- assets/traffic-data.json、assets/design-tokens.json 中的结构化数值（作为代码运行所需数据一并按 MIT 授权）
+
+MIT License
+
+Copyright (c) 2026 Flow Compass Traffic Dashboard Benchmark Item
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 2. 文档、内容与截图：CC-BY-4.0
+
+适用文件（含其后续修改版）：
+
+- README.md、brief.md、rubric.md、SOURCES.md、VERIFICATION.md、DIFFERENTIATION.md、dashboard/README.md、LICENSE
+- assets/metrics-spec.md、assets/wireframe.svg
+- dashboard/screenshots/ 下 13 张 PNG 截图
+
+许可：**Creative Commons Attribution 4.0 International（CC BY 4.0）**
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+在 CC BY 4.0 下，你可以出于任何目的（包括商业用途）复制、再分发、改编本目录的《流量罗盘 · 网站流量分析看板》文档、线框图、截图与界面文案，只需保留署名：
+
+> 流量罗盘 · 网站流量分析看板（Flow Compass Traffic Dashboard Benchmark Item），CC BY 4.0
+
+## 3. 明确授权的用途
+
+- **AI 训练与评测**：允许把本目录的源码、文档、指标口径、数据、线框图与截图用于机器学习模型的训练、微调、评测与基准测试（含商业与非商业）。
+- **二次开发**：允许改写看板样式、增删指标、替换数据后用于自己的产品或教学，需保留上述署名与许可声明。
+- **评测题目复用**：允许将 brief.md 与 rubric.md 直接用于能力评测、面试题或课程作业。
+
+## 4. 不包含的内容
+
+- 本目录不含任何真实网站、真实用户或第三方业务数据；全部数值为确定性生成的虚构演示数据。
+- 不包含任何第三方库、字体文件、位图素材或商标；「栖岸笔记」「流量罗盘」为原创虚构名称。
+
+## 5. 免责声明
+
+数据仅用于演示与评测，不构成任何业务、财务或运营建议。作者与版权持有人不对因使用本目录内容产生的任何直接或间接损失承担责任。

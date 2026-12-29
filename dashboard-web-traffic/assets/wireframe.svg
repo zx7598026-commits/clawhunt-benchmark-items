@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 920" width="1240" height="920" role="img" aria-labelledby="wf-title wf-desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="wf-title">流量罗盘 · 线框图</title>
+  <desc id="wf-desc">桌面 1440 宽与手机 390 宽两档线框：顶栏、筛选栏、6 张 KPI 卡、流量趋势与设备分布、渠道排行与转化漏斗、分时热力图、留存队列与热门页面表。</desc>
+  <rect width="1240" height="920" fill="#F8FAFC"/>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#0F172A">流量罗盘 · 网站流量分析看板 — 线框示意图</text>
+  <text x="20" y="48" font-size="12" fill="#475569">桌面基准 1440 宽（左）· 手机 390 宽 @2x（右）· 区块顺序与真实成品一致，标注见右下角</text>
+  <g id="desktop" transform="translate(20,60)">
+    <rect x="0" y="0" width="900" height="840" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="14" y="20" font-size="11" fill="#64748B">桌面 1440 × 900（内容最大宽 1320，图中等比缩写）</text>
+    <rect x="14" y="28" width="872" height="42" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <rect x="26" y="38" width="30" height="30" rx="7" fill="#2563EB"/><text x="32" y="58" font-size="14" font-weight="700" fill="#FFFFFF">栖</text>
+    <rect x="64" y="40" width="110" height="8" rx="3" fill="#94A3B8"/><rect x="64" y="53" width="190" height="11" rx="3" fill="#334155"/>
+    <rect x="712" y="38" width="76" height="30" rx="7" fill="#FFFFFF" stroke="#94A3B8"/><text x="724" y="57" font-size="11" fill="#334155">深色主题</text>
+    <rect x="796" y="38" width="76" height="30" rx="7" fill="#2563EB"/><text x="808" y="57" font-size="11" fill="#FFFFFF">导出 CSV</text>
+    <rect x="14" y="78" width="872" height="74" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="26" y="95" font-size="10" fill="#64748B">时间窗口</text>
+    <rect x="26" y="101" width="42" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/><text x="34" y="117" font-size="10" fill="#334155">近7天</text>
+    <rect x="70" y="101" width="46" height="24" rx="5" fill="#2563EB"/><text x="77" y="117" font-size="10" fill="#FFFFFF">近30天</text>
+    <rect x="118" y="101" width="42" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/><text x="126" y="117" font-size="10" fill="#334155">近60天</text>
+    <text x="182" y="95" font-size="10" fill="#64748B">趋势指标</text>
+    <rect x="182" y="101" width="96" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/><text x="191" y="117" font-size="10" fill="#334155">访问次数 ▾</text>
+    <text x="298" y="95" font-size="10" fill="#64748B">渠道筛选</text>
+    <rect x="298" y="101" width="72" height="24" rx="12" fill="#2563EB" stroke="#2563EB"/><text x="307" y="117" font-size="10" fill="#FFFFFF">全部渠道</text>
+    <rect x="376" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="385" y="117" font-size="10" fill="#334155">直接访问</text>
+    <rect x="444" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="453" y="117" font-size="10" fill="#334155">自然搜索</text>
+    <rect x="512" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="521" y="117" font-size="10" fill="#334155">社交媒体</text>
+    <rect x="580" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="589" y="117" font-size="10" fill="#334155">外部引荐</text>
+    <rect x="648" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="657" y="117" font-size="10" fill="#334155">邮件订阅</text>
+    <rect x="716" y="101" width="62" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="725" y="117" font-size="10" fill="#334155">付费推广</text>
+    <text x="26" y="141" font-size="10" fill="#64748B">当前窗口 2026-12-01 → 2026-12-30（30 天）· 上一窗口 2026-11-01 → 2026-11-30 · 渠道：全部渠道</text>
+    <text x="14" y="170" font-size="12" font-weight="700" fill="#0F172A">核心指标</text><text x="70" y="170" font-size="10" fill="#64748B">6 张卡同排 · 环比徽标（好 / 坏 / 持平）· 计算式说明</text>
+    <rect x="14" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="24" y="194" font-size="9" fill="#64748B">独立访客</text>
+    <rect x="24" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="24" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="70" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="160" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="170" y="194" font-size="9" fill="#64748B">访问次数</text>
+    <rect x="170" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="170" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="216" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="306" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="316" y="194" font-size="9" fill="#64748B">浏览量</text>
+    <rect x="316" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="316" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="362" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="452" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="462" y="194" font-size="9" fill="#64748B">平均访问时长</text>
+    <rect x="462" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="462" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="508" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="598" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="608" y="194" font-size="9" fill="#64748B">跳出率</text>
+    <rect x="608" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="608" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="654" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="744" y="178" width="138" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="754" y="194" font-size="9" fill="#64748B">转化率</text>
+    <rect x="754" y="200" width="62" height="12" rx="3" fill="#334155"/>
+    <rect x="754" y="218" width="40" height="12" rx="6" fill="#DCFCE7" stroke="#16A34A"/><rect x="800" y="221" width="38" height="6" rx="3" fill="#CBD5E1"/>
+    <rect x="14" y="250" width="548" height="200" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="26" y="268" font-size="12" font-weight="700" fill="#0F172A">流量趋势</text><text x="400" y="268" font-size="10" fill="#64748B">近 30 天 · 访问次数 · 对比前 30 天</text>
+    <line x1="60" y1="300" x2="60" y2="420" stroke="#CBD5E1"/><line x1="60" y1="420" x2="540" y2="420" stroke="#CBD5E1"/>
+    <line x1="60" y1="300" x2="540" y2="300" stroke="#E2E8F0" stroke-dasharray="3 3"/><line x1="60" y1="340" x2="540" y2="340" stroke="#E2E8F0" stroke-dasharray="3 3"/><line x1="60" y1="380" x2="540" y2="380" stroke="#E2E8F0" stroke-dasharray="3 3"/>
+    <polygon points="60,420 60,388 100,372 140,394 180,366 220,384 260,356 300,382 340,364 380,340 420,372 460,348 500,364 540,342 540,420" fill="#DBEAFE" opacity="0.7"/>
+    <polyline points="60,388 100,372 140,394 180,366 220,384 260,356 300,382 340,364 380,340 420,372 460,348 500,364 540,342" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+    <polyline points="60,398 100,390 140,378 180,396 220,368 260,376 300,362 340,388 380,360 420,378 460,356 500,372 540,352" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="398" y1="298" x2="398" y2="420" stroke="#16A34A" stroke-dasharray="4 3"/><polygon points="398,294 393,304 403,304" fill="#16A34A"/>
+    <rect x="330" y="306" width="156" height="40" rx="6" fill="#0F172A" opacity="0.88"/><text x="340" y="322" font-size="9" fill="#FFFFFF">2026-12-12</text><text x="340" y="336" font-size="9" fill="#E2E8F0">本期 4,586 · 上一窗口 4,984 · ▲ 峰值</text>
+    <rect x="60" y="430" width="22" height="4" fill="#2563EB"/><text x="88" y="436" font-size="9" fill="#64748B">本期</text><line x1="122" y1="432" x2="146" y2="432" stroke="#94A3B8" stroke-dasharray="4 3"/><text x="152" y="436" font-size="9" fill="#64748B">上一窗口</text><line x1="206" y1="432" x2="230" y2="432" stroke="#16A34A" stroke-dasharray="4 3"/><text x="236" y="436" font-size="9" fill="#64748B">异常日（▲峰值 / ▼谷值）</text>
+    <rect x="570" y="250" width="316" height="200" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="582" y="268" font-size="12" font-weight="700" fill="#0F172A">设备分布</text>
+    <circle cx="650" cy="350" r="42" fill="none" stroke="#E2E8F0" stroke-width="16"/>
+    <circle cx="650" cy="350" r="42" fill="none" stroke="#3B82F6" stroke-width="16" stroke-dasharray="90 264" transform="rotate(-90 650 350)"/>
+    <circle cx="650" cy="350" r="42" fill="none" stroke="#14B8A6" stroke-width="16" stroke-dasharray="156 264" stroke-dashoffset="-92" transform="rotate(-90 650 350)"/>
+    <circle cx="650" cy="350" r="42" fill="none" stroke="#F59E0B" stroke-width="16" stroke-dasharray="16 264" stroke-dashoffset="-250" transform="rotate(-90 650 350)"/>
+    <text x="650" y="348" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">148,488</text><text x="650" y="361" text-anchor="middle" font-size="8" fill="#64748B">访问次数</text>
+    <rect x="716" y="302" width="9" height="9" rx="2" fill="#3B82F6"/><text x="731" y="310" font-size="10" fill="#334155">桌面端  50,489 · 34.0%</text>
+    <rect x="716" y="336" width="9" height="9" rx="2" fill="#14B8A6"/><text x="731" y="344" font-size="10" fill="#334155">手机  88,414 · 59.5%</text>
+    <rect x="716" y="370" width="9" height="9" rx="2" fill="#F59E0B"/><text x="731" y="378" font-size="10" fill="#334155">平板  9,585 · 6.5%</text>
+    <rect x="14" y="458" width="440" height="158" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="26" y="476" font-size="12" font-weight="700" fill="#0F172A">渠道排行</text><text x="86" y="476" font-size="9" fill="#64748B">始终全渠道对比 · 点击一行联动筛选全屏</text>
+    <text x="26" y="496" font-size="10" fill="#334155">自然搜索</text>
+    <rect x="96" y="486" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="486" width="233" height="12" rx="6" fill="#2563EB" opacity="0.95"/>
+    <text x="356" y="496" font-size="9" fill="#334155">55,934 · 37.7%</text>
+    <text x="26" y="516" font-size="10" fill="#334155">直接访问</text>
+    <rect x="96" y="506" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="506" width="140" height="12" rx="6" fill="#2563EB" opacity="0.83"/>
+    <text x="356" y="516" font-size="9" fill="#334155">33,798 · 22.8%</text>
+    <text x="26" y="536" font-size="10" fill="#334155">社交媒体</text>
+    <rect x="96" y="526" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="526" width="93" height="12" rx="6" fill="#2563EB" opacity="0.71"/>
+    <text x="356" y="536" font-size="9" fill="#334155">22,363 · 15.1%</text>
+    <text x="26" y="556" font-size="10" fill="#334155">付费推广</text>
+    <rect x="96" y="546" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="546" width="73" height="12" rx="6" fill="#2563EB" opacity="0.59"/>
+    <text x="356" y="556" font-size="9" fill="#334155">17,534 · 11.8%</text>
+    <text x="26" y="576" font-size="10" fill="#334155">外部引荐</text>
+    <rect x="96" y="566" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="566" width="48" height="12" rx="6" fill="#2563EB" opacity="0.47"/>
+    <text x="356" y="576" font-size="9" fill="#334155">11,453 · 7.7%</text>
+    <text x="26" y="596" font-size="10" fill="#334155">邮件订阅</text>
+    <rect x="96" y="586" width="250" height="12" rx="6" fill="#F1F5F9"/><rect x="96" y="586" width="30" height="12" rx="6" fill="#2563EB" opacity="0.35"/>
+    <text x="356" y="596" font-size="9" fill="#334155">7,406 · 5.0%</text>
+    <rect x="464" y="458" width="422" height="158" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="476" y="476" font-size="12" font-weight="700" fill="#0F172A">转化漏斗</text><text x="536" y="476" font-size="9" fill="#64748B">访问次数 → 多页访问 → 深度互动 → 完成转化</text>
+    <text x="476" y="497" font-size="10" fill="#334155">访问次数</text><text x="870" y="497" text-anchor="end" font-size="10" font-weight="700" fill="#0F172A">148,488</text>
+    <rect x="476" y="501" width="398" height="7" rx="3.5" fill="#F1F5F9"/><rect x="476" y="501" width="366" height="7" rx="3.5" fill="#2563EB" opacity="0.95"/>
+    <text x="476" y="517" font-size="8" fill="#64748B">起点 100.0%</text>
+    <text x="476" y="528" font-size="10" fill="#334155">多页访问</text><text x="870" y="528" text-anchor="end" font-size="10" font-weight="700" fill="#0F172A">75,401</text>
+    <rect x="476" y="532" width="398" height="7" rx="3.5" fill="#F1F5F9"/><rect x="476" y="532" width="199" height="7" rx="3.5" fill="#2563EB" opacity="0.79"/>
+    <text x="476" y="548" font-size="8" fill="#64748B">较上一步 50.8% · 占首步 50.8%</text>
+    <text x="476" y="559" font-size="10" fill="#334155">深度互动</text><text x="870" y="559" text-anchor="end" font-size="10" font-weight="700" fill="#0F172A">28,545</text>
+    <rect x="476" y="563" width="398" height="7" rx="3.5" fill="#F1F5F9"/><rect x="476" y="563" width="119" height="7" rx="3.5" fill="#2563EB" opacity="0.63"/>
+    <text x="476" y="579" font-size="8" fill="#64748B">较上一步 37.9% · 占首步 19.2%</text>
+    <text x="476" y="590" font-size="10" fill="#334155">完成转化</text><text x="870" y="590" text-anchor="end" font-size="10" font-weight="700" fill="#0F172A">2,722</text>
+    <rect x="476" y="594" width="398" height="7" rx="3.5" fill="#F1F5F9"/><rect x="476" y="594" width="40" height="7" rx="3.5" fill="#2563EB" opacity="0.47"/>
+    <text x="476" y="610" font-size="8" fill="#64748B">较上一步 9.5% · 占首步 1.8%</text>
+    <rect x="14" y="624" width="872" height="112" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="26" y="642" font-size="12" font-weight="700" fill="#0F172A">分时热力图 7 × 24 = 168 格</text><text x="206" y="642" font-size="9" fill="#64748B">单元格 = 四舍五入(窗口访问次数 × weights[d][h]) · 8 级色阶 · 峰值格描边</text>
+    <text x="28" y="656" font-size="8" fill="#64748B">周一</text>
+    <rect x="50" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="648" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="648" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="490" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="512" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="534" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="648" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="668" font-size="8" fill="#64748B">周二</text>
+    <rect x="50" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="660" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="660" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="490" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="512" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="534" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="660" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="680" font-size="8" fill="#64748B">周三</text>
+    <rect x="50" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="672" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="672" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="490" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="512" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="534" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="672" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="692" font-size="8" fill="#64748B">周四</text>
+    <rect x="50" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="684" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="684" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="490" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="512" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="534" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="684" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="704" font-size="8" fill="#64748B">周五</text>
+    <rect x="50" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="696" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="696" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="490" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="512" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="534" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="696" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="716" font-size="8" fill="#64748B">周六</text>
+    <rect x="50" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="708" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="708" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="708" width="19" height="9" rx="2" fill="#1E3A8A"/>
+    <rect x="490" y="708" width="19" height="9" rx="2" fill="#1E3A8A" stroke="#0F172A" stroke-width="1.5"/>
+    <rect x="512" y="708" width="19" height="9" rx="2" fill="#1E3A8A"/>
+    <rect x="534" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="708" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="28" y="728" font-size="8" fill="#64748B">周日</text>
+    <rect x="50" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="72" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="94" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="116" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="138" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="160" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="182" y="720" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="204" y="720" width="19" height="9" rx="2" fill="#DBEAFE"/>
+    <rect x="226" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="248" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="270" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="292" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="314" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="336" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="358" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="380" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="402" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="424" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="446" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="468" y="720" width="19" height="9" rx="2" fill="#1E3A8A"/>
+    <rect x="490" y="720" width="19" height="9" rx="2" fill="#1E3A8A"/>
+    <rect x="512" y="720" width="19" height="9" rx="2" fill="#1E3A8A"/>
+    <rect x="534" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <rect x="556" y="720" width="19" height="9" rx="2" fill="#EFF6FF"/>
+    <text x="50" y="734" font-size="8" fill="#64748B">00</text><text x="160" y="734" font-size="8" fill="#64748B">06</text><text x="270" y="734" font-size="8" fill="#64748B">12</text><text x="380" y="734" font-size="8" fill="#64748B">18</text><text x="560" y="734" font-size="8" fill="#64748B">23 时</text>
+    <text x="630" y="650" font-size="9" fill="#334155">少 → 多（8 级）</text>
+    <rect x="630" y="656" width="19" height="10" rx="2" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="652" y="656" width="19" height="10" rx="2" fill="#DBEAFE" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="674" y="656" width="19" height="10" rx="2" fill="#BFDBFE" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="696" y="656" width="19" height="10" rx="2" fill="#93C5FD" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="718" y="656" width="19" height="10" rx="2" fill="#60A5FA" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="740" y="656" width="19" height="10" rx="2" fill="#3B82F6" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="762" y="656" width="19" height="10" rx="2" fill="#1D4ED8" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="784" y="656" width="19" height="10" rx="2" fill="#1E3A8A" stroke="#CBD5E1" stroke-width="0.5"/>
+    <rect x="630" y="678" width="236" height="24" rx="5" fill="#F8FAFC" stroke="#2563EB" stroke-dasharray="4 3"/><text x="640" y="694" font-size="9" fill="#334155">峰值：周六 20:00–21:00（约 1,969 次）</text>
+    <text x="630" y="718" font-size="8" fill="#64748B">权重最高格按遍历顺序取第一个</text>
+    <rect x="14" y="744" width="428" height="92" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="26" y="762" font-size="12" font-weight="700" fill="#0F172A">留存队列 8 × 8（静态，不随筛选变化）</text>
+    <text x="26" y="778" font-size="8" fill="#64748B">队列</text><text x="70" y="778" font-size="8" fill="#64748B">新访客</text><text x="126" y="778" font-size="8" fill="#64748B">D0  D1  D2  D3  D4  D5  D6  D7</text>
+    <rect x="26" y="784" width="86" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="126" y="784" width="24" height="7" rx="2" fill="#1E3A8A"/>
+    <rect x="156" y="784" width="24" height="7" rx="2" fill="#3B82F6"/>
+    <rect x="186" y="784" width="24" height="7" rx="2" fill="#60A5FA"/>
+    <rect x="216" y="784" width="24" height="7" rx="2" fill="#93C5FD"/>
+    <rect x="246" y="784" width="24" height="7" rx="2" fill="#BFDBFE"/>
+    <rect x="276" y="784" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="306" y="784" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="336" y="784" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="26" y="794" width="86" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="126" y="794" width="24" height="7" rx="2" fill="#1E3A8A"/>
+    <rect x="156" y="794" width="24" height="7" rx="2" fill="#60A5FA"/>
+    <rect x="186" y="794" width="24" height="7" rx="2" fill="#93C5FD"/>
+    <rect x="216" y="794" width="24" height="7" rx="2" fill="#BFDBFE"/>
+    <rect x="246" y="794" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="276" y="794" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="306" y="794" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="336" y="794" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="26" y="804" width="86" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="126" y="804" width="24" height="7" rx="2" fill="#1E3A8A"/>
+    <rect x="156" y="804" width="24" height="7" rx="2" fill="#93C5FD"/>
+    <rect x="186" y="804" width="24" height="7" rx="2" fill="#BFDBFE"/>
+    <rect x="216" y="804" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="246" y="804" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="276" y="804" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="306" y="804" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="336" y="804" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="26" y="814" width="86" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="126" y="814" width="24" height="7" rx="2" fill="#1E3A8A"/>
+    <rect x="156" y="814" width="24" height="7" rx="2" fill="#BFDBFE"/>
+    <rect x="186" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="216" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="246" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="276" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="306" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="336" y="814" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="26" y="824" width="86" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="126" y="824" width="24" height="7" rx="2" fill="#1E3A8A"/>
+    <rect x="156" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="186" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="216" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="246" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="276" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="306" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="336" y="824" width="24" height="7" rx="2" fill="#DBEAFE"/>
+    <rect x="454" y="744" width="432" height="92" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="466" y="762" font-size="12" font-weight="700" fill="#0F172A">热门页面 10 行（可按浏览量切换升/降序）</text>
+    <text x="466" y="778" font-size="8" fill="#64748B">#</text><text x="486" y="778" font-size="8" fill="#64748B">页面标题 / 路径</text><text x="760" y="778" font-size="8" fill="#64748B">浏览量 ↓</text><text x="840" y="778" font-size="8" fill="#64748B">占比</text>
+    <text x="466" y="790" font-size="7" fill="#64748B">1</text><rect x="486" y="784" width="120" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="790" font-size="7" fill="#334155">40,123</text><rect x="840" y="784" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="466" y="798" font-size="7" fill="#64748B">2</text><rect x="486" y="792" width="144" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="798" font-size="7" fill="#334155">35,867</text><rect x="840" y="792" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="466" y="806" font-size="7" fill="#64748B">3</text><rect x="486" y="800" width="168" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="806" font-size="7" fill="#334155">28,572</text><rect x="840" y="800" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="466" y="814" font-size="7" fill="#64748B">4</text><rect x="486" y="808" width="120" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="814" font-size="7" fill="#334155">26,141</text><rect x="840" y="808" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="466" y="822" font-size="7" fill="#64748B">5</text><rect x="486" y="816" width="144" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="822" font-size="7" fill="#334155">23,709</text><rect x="840" y="816" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="466" y="830" font-size="7" fill="#64748B">6</text><rect x="486" y="824" width="168" height="6" rx="2" fill="#E2E8F0"/><text x="760" y="830" font-size="7" fill="#334155">21,581</text><rect x="840" y="824" width="28" height="6" rx="2" fill="#CBD5E1"/>
+    <text x="526" y="826" font-size="8" fill="#64748B">前 10 合计占窗口浏览量 77.8%（其余归入其他）</text>
+    <text x="450" y="830" text-anchor="middle" font-size="9" fill="#64748B">页脚：虚构站点与确定性生成的模拟数据 · 零第三方库 · 零网络请求</text>
+  </g>
+  <g id="notes" transform="translate(940,60)">
+    <rect x="0" y="0" width="284" height="840" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="16" y="26" font-size="13" font-weight="700" fill="#0F172A">线框说明</text>
+    <text x="16" y="54" font-size="10.5" fill="#334155">① 桌面 ≥1100 px：筛选栏一行，KPI 6 列，</text>
+    <text x="16" y="75" font-size="10.5" fill="#334155">   趋势（约 1.55fr）与设备（1fr）双栏。</text>
+    <text x="16" y="96" font-size="10.5" fill="#334155">② 手机 ≤720 px：KPI 2 列，全部区块单栏；</text>
+    <text x="16" y="117" font-size="10.5" fill="#334155">   热力图 / 留存表 / 页面表容器内横向滚动。</text>
+    <text x="16" y="138" font-size="10.5" fill="#334155">③ 趋势与设备由 Canvas 2D 现场绘制，</text>
+    <text x="16" y="159" font-size="10.5" fill="#334155">   热力格 / 留存格 / 排行条为 DOM 元素。</text>
+    <text x="16" y="180" font-size="10.5" fill="#334155">④ 所有区块有标题或 aria-label；</text>
+    <text x="16" y="201" font-size="10.5" fill="#334155">   首次 Tab 聚焦「跳到主要内容」。</text>
+    <text x="16" y="222" font-size="10.5" fill="#334155">⑤ 筛选栏三组控件：时间窗口（7/30/60 天）、</text>
+    <text x="16" y="243" font-size="10.5" fill="#334155">   趋势指标（4 个）、渠道（全部 + 6 个）。</text>
+    <text x="16" y="264" font-size="10.5" fill="#334155">⑥ 异常日：60 天 2 条、30 天 1 条、7 天 0 条</text>
+    <text x="16" y="285" font-size="10.5" fill="#334155">   （空状态文案）。</text>
+    <text x="16" y="306" font-size="10.5" fill="#334155">⑦ 导出 CSV：UTF-8 无 BOM、LF、末尾换行，</text>
+    <text x="16" y="327" font-size="10.5" fill="#334155">   文件名 qiannote-traffic-<days>d-<channel>.csv。</text>
+    <text x="16" y="348" font-size="10.5" fill="#334155">⑧ 双主题：浅色 / 深色两套变量，切换后</text>
+    <text x="16" y="369" font-size="10.5" fill="#334155">   图表按新主题色重绘。</text>
+    <line x1="16" y1="356" x2="268" y2="356" stroke="#E2E8F0"/>
+    <text x="16" y="376" font-size="11" font-weight="700" fill="#0F172A">手机 390 × 844 @2x（单列）</text>
+    <rect x="22" y="388" width="240" height="436" rx="16" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="36" y="410" font-size="11" font-weight="700" fill="#0F172A">栖 流量罗盘</text>
+    <rect x="36" y="420" width="50" height="20" rx="5" fill="#FFFFFF" stroke="#94A3B8"/><text x="42" y="434" font-size="8" fill="#334155">浅色主题</text>
+    <rect x="92" y="420" width="46" height="20" rx="5" fill="#2563EB"/><text x="99" y="434" font-size="8" fill="#FFFFFF">导出CSV</text>
+    <rect x="36" y="448" width="212" height="62" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="42" y="454" width="76" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/><text x="47" y="464" font-size="7" fill="#334155">近7天</text>
+    <rect x="120" y="454" width="44" height="14" rx="4" fill="#2563EB"/><text x="127" y="464" font-size="7" fill="#FFFFFF">近30天</text>
+    <rect x="166" y="454" width="40" height="14" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/><text x="172" y="464" font-size="7" fill="#334155">近60天</text>
+    <rect x="42" y="472" width="72" height="14" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/><text x="48" y="482" font-size="7" fill="#334155">访问次数 ▾</text>
+    <rect x="42" y="489" width="38" height="14" rx="7" fill="#2563EB"/><text x="48" y="499" font-size="7" fill="#FFFFFF">全部渠道</text>
+    <rect x="84" y="489" width="38" height="14" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="90" y="499" font-size="7" fill="#334155">直接访问</text>
+    <rect x="126" y="489" width="38" height="14" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="132" y="499" font-size="7" fill="#334155">自然搜索</text>
+    <rect x="168" y="489" width="38" height="14" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="174" y="499" font-size="7" fill="#334155">社交媒体</text>
+    <rect x="36" y="518" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="44" y="525" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="44" y="535" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="144" y="518" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="152" y="525" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="152" y="535" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="36" y="554" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="44" y="561" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="44" y="571" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="144" y="554" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="152" y="561" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="152" y="571" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="36" y="590" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="44" y="597" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="44" y="607" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="144" y="590" width="102" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><rect x="152" y="597" width="34" height="6" rx="2" fill="#94A3B8"/><rect x="152" y="607" width="48" height="8" rx="2" fill="#334155"/>
+    <rect x="36" y="628" width="212" height="52" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="44" y="642" font-size="9" font-weight="700" fill="#0F172A">流量趋势</text>
+    <polyline points="44,668 64,660 84,666 104,652 124,662 144,654 164,664 184,648 204,658 238,650" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <rect x="36" y="686" width="212" height="40" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="44" y="700" font-size="9" font-weight="700" fill="#0F172A">设备分布</text>
+    <circle cx="64" cy="712" r="11" fill="none" stroke="#3B82F6" stroke-width="6"/><rect x="86" y="704" width="90" height="5" rx="2" fill="#CBD5E1"/><rect x="86" y="713" width="70" height="5" rx="2" fill="#CBD5E1"/>
+    <rect x="36" y="732" width="212" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/><text x="44" y="746" font-size="9" font-weight="700" fill="#0F172A">渠道排行 · 漏斗</text><rect x="44" y="751" width="80" height="7" rx="2" fill="#93C5FD"/><rect x="130" y="751" width="110" height="7" rx="2" fill="#E2E8F0"/>
+    <rect x="36" y="770" width="212" height="22" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-dasharray="4 3"/><text x="44" y="785" font-size="8" fill="#1E40AF">热力图 / 留存表 / 页面表：容器内横向滚动</text>
+    <text x="36" y="808" font-size="8" fill="#64748B">页面宽度 390 · 无横向溢出 · KPI 2 列 · 图表整行</text>
+  </g>
+</svg>

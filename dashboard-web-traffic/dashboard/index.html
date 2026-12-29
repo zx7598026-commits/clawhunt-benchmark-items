@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="流量罗盘：栖岸笔记（虚构站点）的网站流量分析看板——零依赖、零外链，全部数据由确定性脚本生成。">
+  <title>流量罗盘 · 网站流量分析看板｜栖岸笔记</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563EB'/%3E%3Cpath d='M8 21l5-6 4 4 7-8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">栖</span>
+      <div>
+        <p class="brand-site">栖岸笔记 <span class="brand-env">虚构站点 · 演示数据</span></p>
+        <h1>流量罗盘 · 网站流量分析看板</h1>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" id="theme-toggle" class="btn" aria-pressed="false">深色主题</button>
+      <button type="button" id="export-csv" class="btn btn-primary">导出 CSV</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="card controls" aria-label="筛选条件">
+      <div class="control-group">
+        <span class="control-label" id="window-label">时间窗口</span>
+        <div class="seg" role="group" aria-labelledby="window-label">
+          <button type="button" class="seg-btn" data-days="7" aria-pressed="false">近 7 天</button>
+          <button type="button" class="seg-btn" data-days="30" aria-pressed="true">近 30 天</button>
+          <button type="button" class="seg-btn" data-days="60" aria-pressed="false">近 60 天</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <label class="control-label" for="metric-select">趋势指标</label>
+        <select id="metric-select">
+          <option value="visits">访问次数</option>
+          <option value="pageviews">浏览量</option>
+          <option value="visitors">独立访客</option>
+          <option value="conversions">转化次数</option>
+        </select>
+      </div>
+      <div class="control-group control-channel">
+        <span class="control-label" id="channel-label">渠道筛选</span>
+        <div class="chips" role="group" aria-labelledby="channel-label">
+          <button type="button" class="chip" data-channel="all" aria-pressed="true">全部渠道</button>
+          <button type="button" class="chip" data-channel="direct" aria-pressed="false">直接访问</button>
+          <button type="button" class="chip" data-channel="search" aria-pressed="false">自然搜索</button>
+          <button type="button" class="chip" data-channel="social" aria-pressed="false">社交媒体</button>
+          <button type="button" class="chip" data-channel="referral" aria-pressed="false">外部引荐</button>
+          <button type="button" class="chip" data-channel="email" aria-pressed="false">邮件订阅</button>
+          <button type="button" class="chip" data-channel="paid" aria-pressed="false">付费推广</button>
+        </div>
+      </div>
+      <p class="controls-note" id="range-note">正在加载数据…</p>
+    </section>
+
+    <p id="status-live" class="sr-only" role="status" aria-live="polite"></p>
+
+    <section class="card kpi-section" aria-labelledby="kpi-title">
+      <div class="section-head">
+        <h2 id="kpi-title">核心指标</h2>
+        <p class="section-sub">环比 = 与前一个等长窗口相比的变化</p>
+      </div>
+      <div id="kpi-grid" class="kpi-grid"></div>
+    </section>
+
+    <div class="grid-2">
+      <article class="card trend-card" aria-labelledby="trend-title">
+        <div class="section-head">
+          <h2 id="trend-title">流量趋势</h2>
+          <p class="section-sub" id="trend-caption">—</p>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="trend-canvas" width="900" height="300" role="img" aria-label="流量趋势图：当前窗口与上一窗口逐日对比"></canvas>
+          <div id="trend-tip" class="trend-tip" hidden></div>
+        </div>
+        <ul class="trend-legend" aria-label="趋势图图例">
+          <li><span class="lg-line" aria-hidden="true"></span>本期（实线 + 面积）</li>
+          <li><span class="lg-line dashed" aria-hidden="true"></span>上一窗口（虚线，按第 1 天…第 N 天对齐）</li>
+          <li><span class="lg-line anomaly" aria-hidden="true"></span>异常日（▲ 峰值 / ▼ 谷值）</li>
+        </ul>
+        <ul id="annotations" class="annotations" aria-label="异常日标注"></ul>
+      </article>
+
+      <article class="card device-card" aria-labelledby="device-title">
+        <div class="section-head">
+          <h2 id="device-title">设备分布</h2>
+          <p class="section-sub">按访问次数</p>
+        </div>
+        <div class="device-body">
+          <div class="canvas-wrap donut-wrap">
+            <canvas id="device-canvas" width="220" height="220" role="img" aria-label="设备分布环形图"></canvas>
+          </div>
+          <ul id="device-legend" class="legend" aria-label="设备分布明细"></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="grid-2">
+      <article class="card rank-card" aria-labelledby="rank-title">
+        <div class="section-head">
+          <h2 id="rank-title">渠道排行</h2>
+          <p class="section-sub">按访问次数降序 · 选择渠道可联动全屏（再点一次取消）</p>
+        </div>
+        <ol id="channel-rank" class="rank-list"></ol>
+      </article>
+
+      <article class="card funnel-card" aria-labelledby="funnel-title">
+        <div class="section-head">
+          <h2 id="funnel-title">转化漏斗</h2>
+          <p class="section-sub">访问次数 → 多页访问 → 深度互动 → 完成转化</p>
+        </div>
+        <ol id="funnel" class="funnel"></ol>
+      </article>
+    </div>
+
+    <section class="card heat-card" aria-labelledby="heat-title">
+      <div class="section-head">
+        <h2 id="heat-title">7×24 分时热力图</h2>
+        <p class="section-sub" id="heat-caption">—</p>
+      </div>
+      <div class="heat-scroll">
+        <div id="hourly-heatmap" class="heat-inner" role="img" aria-label="星期与小时分时访问热力图"></div>
+      </div>
+      <div class="heat-legend" id="heat-legend" aria-hidden="true"></div>
+    </section>
+
+    <section class="card retention-card" aria-labelledby="retention-title">
+      <div class="section-head">
+        <h2 id="retention-title">周留存队列</h2>
+        <p class="section-sub">行 = 新访客周队列（人数） · 列 = 第 k 天留存率 %（D0 恒为 100.0）</p>
+      </div>
+      <div class="ret-scroll">
+        <table id="retention-table" class="ret-table">
+          <caption class="sr-only">按周划分的新访客留存队列：每个队列在第 0 天到第 7 天的留存率</caption>
+          <thead id="retention-head"></thead>
+          <tbody id="retention-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card pages-card" aria-labelledby="pages-title">
+      <div class="section-head">
+        <h2 id="pages-title">热门页面 Top 10</h2>
+        <p class="section-sub" id="pages-caption">—</p>
+      </div>
+      <div class="table-scroll">
+        <table id="pages-table" class="pages-table">
+          <caption class="sr-only">当前窗口浏览量最高的 10 个页面</caption>
+          <thead>
+            <tr>
+              <th scope="col">排名</th>
+              <th scope="col">页面</th>
+              <th scope="col" class="pages-num"><button type="button" id="pages-sort" class="sort-btn" aria-pressed="false">浏览量 ↓</button></th>
+              <th scope="col" class="pages-num">占窗口浏览量份额</th>
+            </tr>
+          </thead>
+          <tbody id="pages-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>栖岸笔记 · 流量罗盘 —— 虚构站点与确定性生成的模拟数据，仅用于评测与教学；零第三方库、零网络请求。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/tokens.js"></script>
+  <script src="js/metrics.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
