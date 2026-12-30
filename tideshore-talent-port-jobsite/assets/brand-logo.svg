@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="汐岸人才港标志：灯塔与潮汐线">
+  <title>汐岸人才港 TIDESHORE TALENT PORT</title>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="#0b6e75"/>
+  <path d="M25 46 L25 22 L39 16 L39 46 Z" fill="#f2fdfd"/>
+  <path d="M25 22 L39 16 L39 22 L25 28 Z" fill="#bf4a30"/>
+  <path d="M16 48 Q24 42 32 48 T48 48" fill="none" stroke="#f2fdfd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 55 Q24 49 32 55 T48 55" fill="none" stroke="#f2fdfd" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="32" cy="12" r="3" fill="#f2fdfd"/>
+  <text x="78" y="31" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#10262e">汐岸人才港</text>
+  <text x="79" y="49" font-family="Consolas, monospace" font-size="10" letter-spacing="2" fill="#566b74">TIDESHORE TALENT PORT</text>
+</svg>

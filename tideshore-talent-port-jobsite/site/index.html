@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汐岸人才港 · 澜港滨海文旅产业园区招聘平台（虚构演示）</title>
+  <meta name="description" content="汐岸人才港 TIDESHORE TALENT PORT：澜港滨海文旅产业园区官方招聘平台（虚构品牌演示）。30 个文旅岗位，支持搜索筛选、薪资排序、职位详情、收藏与在线申请。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="44" height="44" rx="12" class="bm-bg"></rect>
+          <path d="M19 35 V17 L29 13 V35 Z" class="bm-tower"></path>
+          <path d="M19 17 L29 13 L29 18 L19 22 Z" class="bm-roof"></path>
+          <path d="M12 37 Q18 32 24 37 T36 37" class="bm-wave"></path>
+          <circle cx="24" cy="9" r="2.4" class="bm-dot"></circle>
+        </svg>
+        <span class="brand-text">
+          <strong>汐岸人才港</strong>
+          <small>TIDESHORE TALENT PORT</small>
+        </span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <a href="#jobs" aria-current="page">职位</a>
+        <a href="#insights">看板</a>
+        <a href="#apply">在线申请</a>
+        <a href="#employers">雇主</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="btn-theme" class="btn-quiet" type="button" aria-pressed="false" aria-label="切换深浅主题">深色</button>
+        <button id="btn-menu" class="btn-menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 -->
+    <section id="top" class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">澜港滨海文旅产业园区 · 官方招聘平台（虚构演示）</p>
+        <h1 id="hero-title">在海岸线上，<br>找一份和风景一起上班的工作</h1>
+        <p class="lead">汐岸人才港汇集园区内文旅运营、酒店民宿、品牌营销、研学教育与数字技术五类岗位，支持关键词搜索、多条件筛选、薪资排序与在线申请。</p>
+        <form id="hero-search" class="hero-search" role="search" aria-label="快捷搜索职位">
+          <label class="sr-only" for="hero-q">搜索职位关键词</label>
+          <input id="hero-q" type="search" placeholder="试试「运营」「研学」「前端」">
+          <button class="btn btn-primary" type="submit">开始找工作</button>
+        </form>
+        <div class="stat-row">
+          <div class="stat-card">
+            <strong class="stat-value" id="stat-jobs">30</strong>
+            <span class="stat-label">在招职位</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-value" id="stat-cities">5</strong>
+            <span class="stat-label">滨海城市</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-value" id="stat-cats">5</strong>
+            <span class="stat-label">职位类别</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-value" id="stat-salary">9.9<em>千</em></strong>
+            <span class="stat-label">平均起薪 / 月</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <figure class="art-card">
+          <svg viewBox="0 0 480 360" role="img" aria-label="汐岸人才港示意插画：灯塔、海浪、栈桥与远处的工作岗位气泡">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#cfe9ec"></stop>
+                <stop offset="1" stop-color="#eef7f8"></stop>
+              </linearGradient>
+            </defs>
+            <rect x="16" y="16" width="448" height="328" rx="20" fill="url(#sky)"></rect>
+            <circle cx="380" cy="86" r="30" class="art-sun"></circle>
+            <path d="M16 250 Q80 222 144 250 T272 250 T400 250 T464 250 L464 344 L16 344 Z" class="art-sea"></path>
+            <path d="M40 286 Q96 268 152 286 T264 286 T376 286" class="art-wave"></path>
+            <path d="M60 314 Q120 298 180 314 T300 314" class="art-wave art-wave-2"></path>
+            <path d="M300 232 L300 122 L338 104 L338 232 Z" class="art-tower"></path>
+            <path d="M300 122 L338 104 L338 124 L300 142 Z" class="art-roof"></path>
+            <circle cx="319" cy="92" r="7" class="art-lamp"></circle>
+            <path d="M218 240 L360 240 L376 256 L206 256 Z" class="art-pier"></path>
+            <path d="M232 256 V282 M262 256 V282 M292 256 V282 M322 256 V282 M352 256 V282" class="art-pile"></path>
+            <rect x="150" y="70" width="108" height="58" rx="12" class="art-bubble"></rect>
+            <path d="M176 128 L176 146 L196 128 Z" class="art-bubble"></path>
+            <path d="M168 88 H240 M168 102 H222" class="art-line"></path>
+            <rect x="56" y="120" width="68" height="46" rx="10" class="art-bubble art-bubble-2"></rect>
+            <path d="M78 166 L78 180 L94 166 Z" class="art-bubble art-bubble-2"></path>
+            <path d="M70 136 H108 M70 148 H98" class="art-line"></path>
+            <text x="40" y="336" class="art-caption">30 个岗位 · 5 座滨海城市 · 一起在海岸边工作</text>
+          </svg>
+          <figcaption>园区岗位覆盖景区运营、民宿酒店、品牌营销、研学课堂与数字技术。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 职位搜索 -->
+    <section id="jobs" class="section wrap" aria-labelledby="jobs-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">职位搜索</p>
+          <h2 id="jobs-title">按你的条件，找到合适的海岸岗位</h2>
+          <p class="lead">关键词与 5 组筛选条件同时生效；点击职位卡片查看详情，可收藏或直接申请。</p>
+        </div>
+        <p class="count-pill" id="result-count" aria-live="polite">共 30 个职位 · 第 1 / 5 页</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field field-search">
+          <label for="q">关键词</label>
+          <input id="q" type="search" placeholder="职位、雇主、类别或城市">
+        </div>
+        <div class="field">
+          <label for="f-category">职位类别</label>
+          <select id="f-category"></select>
+        </div>
+        <div class="field">
+          <label for="f-city">城市</label>
+          <select id="f-city"></select>
+        </div>
+        <div class="field">
+          <label for="f-type">工作性质</label>
+          <select id="f-type"></select>
+        </div>
+        <div class="field">
+          <label for="f-exp">经验要求</label>
+          <select id="f-exp"></select>
+        </div>
+        <div class="field">
+          <label for="f-salary">起薪</label>
+          <select id="f-salary">
+            <option value="0">不限</option>
+            <option value="8">8 千以上</option>
+            <option value="12">12 千以上</option>
+            <option value="18">18 千以上</option>
+            <option value="25">25 千以上</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">排序方式</label>
+          <select id="sort">
+            <option value="latest">最新发布</option>
+            <option value="salary">薪资从高到低</option>
+            <option value="match">匹配度优先</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <label class="fav-toggle" for="only-fav">
+            <input id="only-fav" type="checkbox">
+            <span>仅看收藏（<span id="fav-count">0</span>）</span>
+          </label>
+          <button id="btn-reset" class="btn btn-ghost" type="button">重置筛选</button>
+        </div>
+      </div>
+
+      <div class="jobs-layout">
+        <div class="jobs-main">
+          <ul id="job-list" class="job-list" aria-live="polite"></ul>
+          <div id="empty-state" class="empty-state" hidden>
+            <h3>没有符合条件的职位</h3>
+            <p class="muted">换个关键词或放宽筛选条件试试。</p>
+            <button id="btn-clear-empty" class="btn btn-ghost" type="button">清空筛选</button>
+          </div>
+          <nav id="pager" class="pager" aria-label="职位分页"></nav>
+        </div>
+
+        <aside id="job-detail" class="detail-panel" aria-label="职位详情" tabindex="-1" hidden>
+          <div id="detail-body"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 数据看板 -->
+    <section id="insights" class="section wrap" aria-labelledby="insights-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">数据看板</p>
+          <h2 id="insights-title">岗位分布与平均起薪</h2>
+          <p class="lead">图表由职位数据实时计算，数字与上方列表一致。</p>
+        </div>
+      </div>
+      <div class="chart-grid">
+        <figure class="chart-card">
+          <figcaption>
+            <h3>各城市在招职位数</h3>
+            <span class="muted">单位：个职位</span>
+          </figcaption>
+          <div id="chart-city" class="chart-box" role="img" aria-label="各城市在招职位数柱状图"></div>
+        </figure>
+        <figure class="chart-card">
+          <figcaption>
+            <h3>各类别平均起薪</h3>
+            <span class="muted">单位：千元/月（按薪资下限平均）</span>
+          </figcaption>
+          <div id="chart-salary" class="chart-box" role="img" aria-label="各类别平均起薪柱状图"></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 在线申请 -->
+    <section id="apply" class="section wrap" aria-labelledby="apply-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">在线申请</p>
+          <h2 id="apply-title">投出你的简历摘要</h2>
+          <p class="lead">本页面只做演示：不会发送任何数据，也不会保存任何内容。</p>
+        </div>
+      </div>
+
+      <div class="apply-layout">
+        <form id="apply-form" class="apply-form" novalidate>
+          <div class="field">
+            <label for="ap-job">申请职位 <span class="req" aria-hidden="true">*</span></label>
+            <select id="ap-job" aria-describedby="ap-job-err"></select>
+            <p class="error" id="ap-job-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="ap-name">姓名 <span class="req" aria-hidden="true">*</span></label>
+            <input id="ap-name" type="text" autocomplete="name" placeholder="如：林潮生" aria-describedby="ap-name-err">
+            <p class="error" id="ap-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="ap-email">邮箱 <span class="req" aria-hidden="true">*</span></label>
+            <input id="ap-email" type="email" autocomplete="email" placeholder="如：chaosheng.lin@example.com" aria-describedby="ap-email-err">
+            <p class="error" id="ap-email-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="ap-phone">手机号 <span class="req" aria-hidden="true">*</span></label>
+            <input id="ap-phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="11 位手机号" aria-describedby="ap-phone-err">
+            <p class="error" id="ap-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="ap-resume">简历摘要（10–300 字） <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="ap-resume" rows="4" placeholder="用两三句话介绍你的经历与为什么适合这个岗位。" aria-describedby="ap-resume-err ap-count"></textarea>
+            <p class="counter" id="ap-count">0 / 300</p>
+            <p class="error" id="ap-resume-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="ap-avail">可到岗时间 <span class="req" aria-hidden="true">*</span></label>
+            <select id="ap-avail" aria-describedby="ap-avail-err">
+              <option value="">请选择可到岗时间</option>
+              <option value="now">随时到岗</option>
+              <option value="week">1 周内</option>
+              <option value="month">2–4 周内</option>
+              <option value="later">1 个月以上</option>
+            </select>
+            <p class="error" id="ap-avail-err" hidden></p>
+          </div>
+          <div class="field checkbox-field">
+            <label class="checkbox-label" for="ap-terms">
+              <input id="ap-terms" type="checkbox" aria-describedby="ap-terms-err">
+              <span>我已阅读并同意投递条款：本页面为演示环境，所填信息不会上传或保存。</span>
+            </label>
+            <p class="error" id="ap-terms-err" hidden></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">提交申请</button>
+          <p class="form-status" id="apply-status" aria-live="polite"></p>
+        </form>
+
+        <aside id="apply-receipt" class="receipt-panel" role="region" aria-label="申请回执" tabindex="-1" hidden>
+          <p class="receipt-badge">提交成功</p>
+          <h3>申请回执</h3>
+          <p class="receipt-code">回执编号：<strong id="rc-code">AP-00000000-0001</strong></p>
+          <dl class="receipt-dl">
+            <dt>申请职位</dt><dd id="rc-job"></dd>
+            <dt>姓名</dt><dd id="rc-name"></dd>
+            <dt>邮箱</dt><dd id="rc-email"></dd>
+            <dt>可到岗时间</dt><dd id="rc-avail"></dd>
+          </dl>
+          <p class="receipt-note">演示环境：不会真的发送简历，也不会保存到任何地方。</p>
+          <button id="btn-again" class="btn btn-ghost" type="button">再投一份</button>
+        </aside>
+
+        <aside class="contact-card" aria-label="平台联系方式">
+          <h3>平台联系方式</h3>
+          <p>邮箱：<strong>hr-demo@tideshore.example</strong></p>
+          <p>电话：<strong>400-000-8315</strong>（虚构）</p>
+          <p>地址：澜港市潮音大道 1 号滨海文旅产业园区（虚构地址）</p>
+          <p class="muted">汐岸人才港为虚构演示品牌，电话、地址与邮箱均不指向真实机构。</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 雇主 -->
+    <section id="employers" class="section wrap" aria-labelledby="employers-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">园区雇主</p>
+          <h2 id="employers-title">六家核心雇主，五座滨海城市</h2>
+        </div>
+      </div>
+      <ul id="employer-list" class="employer-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>汐岸人才港 · TIDESHORE TALENT PORT</strong>
+        <p class="muted">本页面为虚构品牌（汐岸人才港）的演示招聘平台，园区、雇主、职位、薪资、联系人姓名与联系方式均为虚构演示信息。</p>
+      </div>
+      <div class="footer-meta">
+        <p>代码 MIT License · 文档与素材 CC-BY-4.0</p>
+        <p class="muted">© 2026 Tideshore Talent Port Demo Item</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

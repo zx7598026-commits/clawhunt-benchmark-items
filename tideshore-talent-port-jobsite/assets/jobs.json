@@ -1,0 +1,311 @@
+{
+  "brand": {
+    "name": "汐岸人才港",
+    "en": "TIDESHORE TALENT PORT",
+    "park": "澜港滨海文旅产业园区",
+    "tagline": "在海岸线上，找一份和风景一起上班的工作",
+    "subtitle": "汐岸人才港是澜港滨海文旅产业园区官方招聘平台（虚构品牌演示），汇集园区内文旅运营、酒店民宿、品牌营销、研学教育与数字技术五类岗位。",
+    "contactEmail": "hr-demo@tideshore.example",
+    "contactPhone": "400-000-8315",
+    "address": "澜港市潮音大道 1 号滨海文旅产业园区（虚构地址）"
+  },
+  "categories": [
+    { "id": "operations", "name": "文旅运营" },
+    { "id": "hospitality", "name": "酒店民宿" },
+    { "id": "marketing", "name": "品牌营销" },
+    { "id": "education", "name": "研学教育" },
+    { "id": "tech", "name": "数字技术" }
+  ],
+  "cities": [
+    { "id": "langang", "name": "澜港市" },
+    { "id": "wuyu", "name": "雾屿市" },
+    { "id": "qinglan", "name": "青岚市" },
+    { "id": "beijia", "name": "北岬市" },
+    { "id": "qiwang", "name": "栖湾市" }
+  ],
+  "types": [
+    { "id": "full", "name": "全职" },
+    { "id": "part", "name": "兼职" },
+    { "id": "intern", "name": "实习" }
+  ],
+  "experiences": [
+    { "id": "fresh", "name": "应届 / 1 年内" },
+    { "id": "junior", "name": "1–3 年" },
+    { "id": "mid", "name": "3–5 年" },
+    { "id": "senior", "name": "5 年以上" }
+  ],
+  "salaryThresholds": [8, 12, 18, 25],
+  "pageSize": 6,
+  "jobs": [
+    {
+      "id": "j01", "title": "文旅项目运营专员", "employer": "拾潮文旅集团", "category": "operations", "city": "langang",
+      "type": "full", "experience": "junior", "salaryMin": 9, "salaryMax": 13, "postedAt": "2026-12-28", "match": 92,
+      "summary": "负责滨海景区亲子活动与市集项目的日常运营、排期协调与现场执行。",
+      "duties": ["跟进活动排期、物料与供应商对接", "整理活动复盘数据并输出改进清单", "维护商户与演艺团队的日常沟通"],
+      "requirements": ["1–3 年活动运营或文旅项目经验", "能适应节假日轮班与户外现场工作", "熟练使用表格与在线协作文档"],
+      "benefits": ["五险一金", "项目奖金", "员工餐补", "年度体检"],
+      "employerInfo": "拾潮文旅集团专注滨海休闲度假街区运营，运营澜港潮音湾与北岬帆影半岛两处文旅项目。"
+    },
+    {
+      "id": "j02", "title": "滨海民宿店长", "employer": "雾屿海盐民宿", "category": "hospitality", "city": "wuyu",
+      "type": "full", "experience": "mid", "salaryMin": 12, "salaryMax": 18, "postedAt": "2026-12-26", "match": 88,
+      "summary": "全面负责雾屿海盐民宿的入住体验、房态管理与小团队排班。",
+      "duties": ["管理 18 间客房的房态、清洁与设施维护", "处理住客投诉与差评回访", "带教管家团队并控制运营成本"],
+      "requirements": ["3–5 年精品民宿或酒店运营经验", "普通话标准，具备基础英语接待能力", "有排班与成本核算经验"],
+      "benefits": ["五险一金", "包住宿", "季度绩效", "年底双薪"],
+      "employerInfo": "雾屿海盐民宿位于雾屿市南湾渔村，由旧渔港仓库改造而成，主打海景院落与手作早餐。"
+    },
+    {
+      "id": "j03", "title": "新媒体内容策划", "employer": "潮汐线文化传媒", "category": "marketing", "city": "langang",
+      "type": "full", "experience": "junior", "salaryMin": 8, "salaryMax": 12, "postedAt": "2026-12-30", "match": 95,
+      "summary": "为园区官方账号与文旅品牌策划短视频选题、图文专题与线上互动。",
+      "duties": ["产出周度选题与脚本", "对接摄影师与达人完成内容拍摄", "跟踪数据并复盘内容表现"],
+      "requirements": ["1–3 年新媒体运营经验", "文字功底好，熟悉短视频平台玩法", "能提供个人作品链接或作品集"],
+      "benefits": ["五险一金", "弹性打卡", "内容爆款奖金"],
+      "employerInfo": "潮汐线文化传媒服务澜港本地文旅品牌，团队 20 人，专注海岸生活方式内容。"
+    },
+    {
+      "id": "j04", "title": "研学课程设计师", "employer": "青岚海洋研学中心", "category": "education", "city": "qinglan",
+      "type": "full", "experience": "mid", "salaryMin": 11, "salaryMax": 16, "postedAt": "2026-12-24", "match": 90,
+      "summary": "面向中小学生设计海洋生态与潮间带主题的研学课程与任务手册。",
+      "duties": ["研发 1–3 日海洋研学课程包", "配合导师完成课程试讲与迭代", "整理课程安全预案与评估表"],
+      "requirements": ["3–5 年课程设计或教育产品经验", "有自然教育、地理或生物背景优先", "能接受周末营地驻场"],
+      "benefits": ["五险一金", "寒暑假调休", "课程研发奖金"],
+      "employerInfo": "青岚海洋研学中心运营青岚湾自然学校，与本地中小学合作开展海洋主题营地课程。"
+    },
+    {
+      "id": "j05", "title": "前端开发工程师", "employer": "汐岸数字科技", "category": "tech", "city": "langang",
+      "type": "full", "experience": "senior", "salaryMin": 20, "salaryMax": 30, "postedAt": "2026-12-29", "match": 98,
+      "summary": "负责园区招聘平台与智慧景区小程序的前端架构与性能优化。",
+      "duties": ["搭建组件库与前端工程规范", "优化首屏加载与无障碍体验", "参与需求评审与代码评审"],
+      "requirements": ["5 年以上前端开发经验", "精通原生 JavaScript 与可访问性规范", "有大型单页应用性能优化案例"],
+      "benefits": ["五险一金", "弹性工作", "技术分享日", "年度体检"],
+      "employerInfo": "汐岸数字科技为滨海文旅园区提供数字化产品，负责票务、导览与人才平台研发。"
+    },
+    {
+      "id": "j06", "title": "园区客户服务专员", "employer": "汐岸园区运营", "category": "operations", "city": "beijia",
+      "type": "full", "experience": "fresh", "salaryMin": 6, "salaryMax": 8, "postedAt": "2026-12-22", "match": 82,
+      "summary": "在园区游客中心负责咨询引导、失物登记与商户联络。",
+      "duties": ["接待游客咨询并指引路线", "登记并回访失物与投诉", "协助园区活动秩序维护"],
+      "requirements": ["应届生或 1 年内工作经验", "亲和力强，普通话流利", "会基础英语口语者优先"],
+      "benefits": ["五险一金", "轮班补贴", "免费园区通行"],
+      "employerInfo": "汐岸园区运营负责北岬帆影半岛园区的游客服务、安保与商户协调。"
+    },
+    {
+      "id": "j07", "title": "民宿管家", "employer": "栖湾木屋民宿", "category": "hospitality", "city": "qiwang",
+      "type": "full", "experience": "junior", "salaryMin": 7, "salaryMax": 10, "postedAt": "2026-12-25", "match": 86,
+      "summary": "负责住客全流程接待、院落早餐服务与房态整理。",
+      "duties": ["完成入住、退房与行李接送", "制作院落手作早餐", "维护客房与公区秩序"],
+      "requirements": ["1–3 年民宿或酒店服务经验", "细致有耐心，能住店", "会基础咖啡制作优先"],
+      "benefits": ["包吃住", "季度奖金", "五险一金"],
+      "employerInfo": "栖湾木屋民宿由 12 栋独立木屋组成，主打海岸森林徒步与晨间瑜伽。"
+    },
+    {
+      "id": "j08", "title": "品牌活动策划", "employer": "潮汐线文化传媒", "category": "marketing", "city": "wuyu",
+      "type": "full", "experience": "mid", "salaryMin": 13, "salaryMax": 19, "postedAt": "2026-12-27", "match": 91,
+      "summary": "策划滨海音乐节、海岸市集等品牌活动并负责落地执行。",
+      "duties": ["撰写活动方案与预算", "统筹舞台、市集与志愿者资源", "撰写结案报告与商务复盘"],
+      "requirements": ["3–5 年活动策划经验", "具备大型活动现场统筹能力", "能接受户外与夜间布场"],
+      "benefits": ["五险一金", "项目提成", "调休制度"],
+      "employerInfo": "潮汐线文化传媒每年策划多场海岸主题市集与音乐活动。"
+    },
+    {
+      "id": "j09", "title": "研学带队导师", "employer": "青岚海洋研学中心", "category": "education", "city": "langang",
+      "type": "part", "experience": "fresh", "salaryMin": 5, "salaryMax": 7, "postedAt": "2026-12-21", "match": 80,
+      "summary": "周末与假期带领亲子家庭完成潮间带观察与净滩研学任务。",
+      "duties": ["带队讲解海洋生态知识", "维持营员安全与秩序", "回收并整理课程反馈表"],
+      "requirements": ["应届生或在校生均可", "喜爱户外与自然教育", "具备基础急救知识优先"],
+      "benefits": ["课时补贴", "交通补贴", "免费培训"],
+      "employerInfo": "青岚海洋研学中心在澜港与青岚运营多个自然教育营地。"
+    },
+    {
+      "id": "j10", "title": "数据分析师", "employer": "汐岸数字科技", "category": "tech", "city": "qinglan",
+      "type": "full", "experience": "mid", "salaryMin": 15, "salaryMax": 22, "postedAt": "2026-12-29", "match": 94,
+      "summary": "分析园区客流、票务与招聘平台数据，输出可视化经营报表。",
+      "duties": ["建立客流与收入指标看板", "完成活动复盘与预测", "协同产品与运营提出数据建议"],
+      "requirements": ["3–5 年数据分析经验", "熟练使用 SQL 与可视化工具", "统计或数学相关专业优先"],
+      "benefits": ["五险一金", "弹性工作", "年度学习基金"],
+      "employerInfo": "汐岸数字科技是园区数字化服务商，负责智慧文旅数据平台建设。"
+    },
+    {
+      "id": "j11", "title": "景区直播主播", "employer": "拾潮文旅集团", "category": "marketing", "city": "beijia",
+      "type": "part", "experience": "junior", "salaryMin": 6, "salaryMax": 12, "postedAt": "2026-12-23", "match": 78,
+      "summary": "在帆影半岛景区进行户外直播，介绍门票套餐与节庆活动。",
+      "duties": ["策划并执行每日直播场次", "与观众互动并介绍产品", "整理直播数据与话术"],
+      "requirements": ["1–3 年直播或主持经验", "镜头感好，抗压能力强", "可接受户外与节假日排班"],
+      "benefits": ["按场结算", "销售提成", "景区交通补贴"],
+      "employerInfo": "拾潮文旅集团运营北岬帆影半岛景区，节庆活动丰富。"
+    },
+    {
+      "id": "j12", "title": "酒店前厅主管", "employer": "澜港潮音国际酒店", "category": "hospitality", "city": "langang",
+      "type": "full", "experience": "mid", "salaryMin": 10, "salaryMax": 14, "postedAt": "2026-12-20", "match": 84,
+      "summary": "负责酒店前厅接待、入住流程与前台团队管理。",
+      "duties": ["统筹前台排班与培训", "处理会员与 OTA 订单异常", "提升入住满意度与差评处理效率"],
+      "requirements": ["3–5 年前厅或客服主管经验", "熟悉酒店管理系统", "英语口语可日常沟通"],
+      "benefits": ["五险一金", "员工食堂", "季度奖金"],
+      "employerInfo": "澜港潮音国际酒店拥有 160 间海景客房，是澜港滨海文旅园区的标志性酒店。"
+    },
+    {
+      "id": "j13", "title": "文旅产品经理", "employer": "拾潮文旅集团", "category": "operations", "city": "qinglan",
+      "type": "full", "experience": "senior", "salaryMin": 18, "salaryMax": 26, "postedAt": "2026-12-28", "match": 96,
+      "summary": "负责滨海度假产品线的规划、定价与迭代，连接资源方与渠道。",
+      "duties": ["设计 2–3 日滨海度假套餐", "制定定价与渠道合作策略", "跟踪产品数据并优化体验"],
+      "requirements": ["5 年以上旅游产品经验", "具备完整产品从 0 到 1 的经历", "较强商业谈判能力"],
+      "benefits": ["五险一金", "年度旅游基金", "项目分红"],
+      "employerInfo": "拾潮文旅集团是澜港本地文旅产品运营商，覆盖街区、景区与度假套餐。"
+    },
+    {
+      "id": "j14", "title": "UI/UX 设计师", "employer": "汐岸数字科技", "category": "tech", "city": "langang",
+      "type": "full", "experience": "junior", "salaryMin": 12, "salaryMax": 17, "postedAt": "2026-12-26", "match": 93,
+      "summary": "负责招聘平台与景区导览产品的界面、交互与设计系统维护。",
+      "duties": ["输出高保真界面与交互原型", "维护设计规范与组件库", "参与用户访谈与可用性测试"],
+      "requirements": ["1–3 年 UI/UX 设计经验", "熟悉响应式与无障碍设计", "能提供作品集"],
+      "benefits": ["五险一金", "弹性打卡", "设计工具报销"],
+      "employerInfo": "汐岸数字科技设计团队负责园区所有线上产品的体验设计。"
+    },
+    {
+      "id": "j15", "title": "海洋研学讲师", "employer": "雾屿海洋课堂", "category": "education", "city": "wuyu",
+      "type": "full", "experience": "junior", "salaryMin": 8, "salaryMax": 11, "postedAt": "2026-12-24", "match": 87,
+      "summary": "面向亲子家庭讲授海洋生物与海岸地质课程。",
+      "duties": ["准备课程教具与讲解稿", "完成室内与潮间带现场教学", "维护营员安全与出勤记录"],
+      "requirements": ["1–3 年教学或科普讲解经验", "普通话标准，表达生动", "可接受周末排班"],
+      "benefits": ["五险一金", "课时津贴", "免费培训"],
+      "employerInfo": "雾屿海洋课堂在雾屿市开设亲子海洋科普课程与夏令营。"
+    },
+    {
+      "id": "j16", "title": "园艺景观维护员", "employer": "汐岸园区运营", "category": "operations", "city": "qiwang",
+      "type": "part", "experience": "fresh", "salaryMin": 4, "salaryMax": 6, "postedAt": "2026-12-19", "match": 72,
+      "summary": "负责园区花境、草坪与滨海步道的日常养护。",
+      "duties": ["完成浇水、修剪与施肥", "记录植物病虫害情况", "协助节庆花卉布置"],
+      "requirements": ["应届生或 1 年内经验", "能适应户外体力工作", "有园艺基础优先"],
+      "benefits": ["交通补贴", "高温补贴", "意外保险"],
+      "employerInfo": "汐岸园区运营负责栖湾滨海公园的绿化与景观维护。"
+    },
+    {
+      "id": "j17", "title": "品牌视觉设计师", "employer": "潮汐线文化传媒", "category": "marketing", "city": "qinglan",
+      "type": "full", "experience": "junior", "salaryMin": 9, "salaryMax": 14, "postedAt": "2026-12-23", "match": 85,
+      "summary": "为文旅品牌设计视觉物料、活动主视觉与周边产品。",
+      "duties": ["产出活动主视觉与延展物料", "协助品牌手册与导视设计", "对接印刷与制作供应商"],
+      "requirements": ["1–3 年平面或视觉设计经验", "熟悉印刷工艺与规范", "能提供完整作品集"],
+      "benefits": ["五险一金", "项目奖金", "调休制度"],
+      "employerInfo": "潮汐线文化传媒为多个滨海品牌提供视觉与内容服务。"
+    },
+    {
+      "id": "j18", "title": "后端开发工程师", "employer": "汐岸数字科技", "category": "tech", "city": "langang",
+      "type": "full", "experience": "mid", "salaryMin": 18, "salaryMax": 25, "postedAt": "2026-12-27", "match": 97,
+      "summary": "负责票务、预约与招聘平台的后端服务设计与维护。",
+      "duties": ["设计与开发业务接口", "优化数据库与系统稳定性", "参与线上值班与故障排查"],
+      "requirements": ["3–5 年后端开发经验", "熟悉关系型数据库与缓存", "有高并发接口优化经验优先"],
+      "benefits": ["五险一金", "弹性工作", "年度体检", "技术分享"],
+      "employerInfo": "汐岸数字科技为园区多个文旅产品提供后端技术支持。"
+    },
+    {
+      "id": "j19", "title": "民宿运营实习生", "employer": "雾屿海盐民宿", "category": "hospitality", "city": "wuyu",
+      "type": "intern", "experience": "fresh", "salaryMin": 3, "salaryMax": 4, "postedAt": "2026-12-18", "match": 70,
+      "summary": "协助民宿日常接待、线上内容维护与住客体验整理。",
+      "duties": ["协助入住接待与客房检查", "整理住客问卷与点评回复", "拍摄院落与早餐日常素材"],
+      "requirements": ["在校生或应届生", "可实习 3 个月以上", "细心，愿意学习民宿运营"],
+      "benefits": ["实习补贴", "包住宿", "实习证明"],
+      "employerInfo": "雾屿海盐民宿是雾屿市南湾的精品海景民宿。"
+    },
+    {
+      "id": "j20", "title": "文旅活动执行", "employer": "拾潮文旅集团", "category": "operations", "city": "beijia",
+      "type": "full", "experience": "fresh", "salaryMin": 6, "salaryMax": 8, "postedAt": "2026-12-22", "match": 79,
+      "summary": "配合活动策划完成现场布置、物料清点与秩序维护。",
+      "duties": ["执行活动布场与撤场", "负责签到与游客引导", "记录现场问题并反馈"],
+      "requirements": ["应届生或 1 年内经验", "体力好，可接受节假日工作", "有活动志愿经验优先"],
+      "benefits": ["五险一金", "活动补贴", "员工餐补"],
+      "employerInfo": "拾潮文旅集团在北岬帆影半岛常年举办海岸市集与节庆活动。"
+    },
+    {
+      "id": "j21", "title": "大客户销售经理", "employer": "澜港潮音国际酒店", "category": "marketing", "city": "langang",
+      "type": "full", "experience": "senior", "salaryMin": 16, "salaryMax": 28, "postedAt": "2026-12-25", "match": 89,
+      "summary": "负责企业会议、团建与婚宴大客户的开发与维护。",
+      "duties": ["开发并维护企业客户", "制定会议与宴会销售方案", "完成季度销售指标"],
+      "requirements": ["5 年以上酒店或会展销售经验", "拥有本地企业客户资源", "优秀的商务谈判能力"],
+      "benefits": ["五险一金", "销售提成", "年度奖金"],
+      "employerInfo": "澜港潮音国际酒店拥有 600 平方米海景宴会厅，承接会议与婚宴。"
+    },
+    {
+      "id": "j22", "title": "研学项目实习生", "employer": "青岚海洋研学中心", "category": "education", "city": "qinglan",
+      "type": "intern", "experience": "fresh", "salaryMin": 3, "salaryMax": 4, "postedAt": "2026-12-17", "match": 73,
+      "summary": "协助研学营地的签到、物资准备与活动记录。",
+      "duties": ["整理营员名单与安全告知书", "协助布置课程场地与教具", "拍摄活动照片并归档"],
+      "requirements": ["在校生或应届生", "可实习 2 个月以上", "喜欢与孩子相处"],
+      "benefits": ["实习补贴", "营地餐食", "实习证明"],
+      "employerInfo": "青岚海洋研学中心在青岚湾自然学校开展海洋主题营地课程。"
+    },
+    {
+      "id": "j23", "title": "客服质检专员", "employer": "汐岸园区运营", "category": "operations", "city": "qiwang",
+      "type": "full", "experience": "junior", "salaryMin": 7, "salaryMax": 9, "postedAt": "2026-12-21", "match": 76,
+      "summary": "抽检游客服务与民宿客服录音，整理服务质量周报。",
+      "duties": ["按标准抽检服务记录", "统计常见问题与改进建议", "配合培训团队完成案例复盘"],
+      "requirements": ["1–3 年客服或质检经验", "耐心细致，文字表达清晰", "熟练使用表格工具"],
+      "benefits": ["五险一金", "轮班补贴", "节日福利"],
+      "employerInfo": "汐岸园区运营负责栖湾片区游客服务与客服质量管理。"
+    },
+    {
+      "id": "j24", "title": "短视频剪辑师", "employer": "雾屿海洋课堂", "category": "marketing", "city": "wuyu",
+      "type": "full", "experience": "junior", "salaryMin": 8, "salaryMax": 12, "postedAt": "2026-12-26", "match": 83,
+      "summary": "剪辑海洋研学与亲子活动短视频，负责节奏与字幕包装。",
+      "duties": ["完成短视频剪辑与调色", "输出字幕、封面与多平台版本", "配合策划优化选题"],
+      "requirements": ["1–3 年视频剪辑经验", "熟悉主流剪辑软件", "能提供个人作品链接"],
+      "benefits": ["五险一金", "弹性打卡", "爆款奖金"],
+      "employerInfo": "雾屿海洋课堂通过短视频分享海洋科普与营地日常。"
+    },
+    {
+      "id": "j25", "title": "智慧景区运维工程师", "employer": "汐岸数字科技", "category": "tech", "city": "beijia",
+      "type": "full", "experience": "mid", "salaryMin": 13, "salaryMax": 19, "postedAt": "2026-12-24", "match": 88,
+      "summary": "维护景区闸机、监控与网络设备的稳定运行。",
+      "duties": ["巡检服务器与现场终端", "处理票务与导览系统故障", "编写运维文档与应急预案"],
+      "requirements": ["3–5 年运维或网络工程经验", "能接受景区现场故障响应", "熟悉 Linux 基础操作"],
+      "benefits": ["五险一金", "值班补贴", "年度体检"],
+      "employerInfo": "汐岸数字科技负责北岬帆影半岛智慧景区系统运维。"
+    },
+    {
+      "id": "j26", "title": "前厅接待", "employer": "澜港潮音国际酒店", "category": "hospitality", "city": "langang",
+      "type": "part", "experience": "junior", "salaryMin": 5, "salaryMax": 7, "postedAt": "2026-12-20", "match": 74,
+      "summary": "负责前台入住退房办理与宾客问询。",
+      "duties": ["办理入住与退房手续", "回应宾客咨询与叫车需求", "交接班记录与房卡管理"],
+      "requirements": ["1–3 年前台或服务经验", "可接受晚班轮值", "英语基础沟通优先"],
+      "benefits": ["夜班补贴", "员工餐", "转正机会"],
+      "employerInfo": "澜港潮音国际酒店是园区内规模最大的海景酒店。"
+    },
+    {
+      "id": "j27", "title": "文旅招商专员", "employer": "汐岸园区运营", "category": "operations", "city": "langang",
+      "type": "full", "experience": "mid", "salaryMin": 11, "salaryMax": 16, "postedAt": "2026-12-29", "match": 86,
+      "summary": "负责园区商铺与文创工坊的招商洽谈与入驻服务。",
+      "duties": ["拓展并筛选意向品牌", "起草招商合作方案与合同要点", "协助商户落地开业"],
+      "requirements": ["3–5 年商业招商或地产运营经验", "熟悉文旅商业业态", "较强的沟通与谈判能力"],
+      "benefits": ["五险一金", "招商提成", "年度体检"],
+      "employerInfo": "汐岸园区运营负责澜港滨海文旅园区的商业招商与运营。"
+    },
+    {
+      "id": "j28", "title": "自然教育导师", "employer": "北岬帆影营地", "category": "education", "city": "beijia",
+      "type": "full", "experience": "junior", "salaryMin": 7, "salaryMax": 10, "postedAt": "2026-12-23", "match": 81,
+      "summary": "带领亲子家庭完成海岸徒步、观鸟与自然笔记课程。",
+      "duties": ["准备徒步路线与安全装备", "带领自然观察并讲解", "收集家长反馈并优化路线"],
+      "requirements": ["1–3 年营地或自然教育经验", "能适应户外徒步", "有户外急救证书优先"],
+      "benefits": ["五险一金", "营地餐食", "课时津贴"],
+      "employerInfo": "北岬帆影营地位于北岬半岛海岸线，提供徒步与观鸟课程。"
+    },
+    {
+      "id": "j29", "title": "海外市场专员", "employer": "栖湾木屋民宿", "category": "marketing", "city": "qiwang",
+      "type": "full", "experience": "senior", "salaryMin": 15, "salaryMax": 24, "postedAt": "2026-12-27", "match": 92,
+      "summary": "拓展海外预订渠道与英文内容运营，提升境外客源占比。",
+      "duties": ["维护海外 OTA 与直订渠道", "撰写英文社媒与邮件营销内容", "分析客源结构与投放效果"],
+      "requirements": ["5 年以上海外市场或跨境运营经验", "英语可作为工作语言", "熟悉国际 OTA 平台"],
+      "benefits": ["五险一金", "海外出差补贴", "年度奖金"],
+      "employerInfo": "栖湾木屋民宿正在拓展海外海岸度假客源。"
+    },
+    {
+      "id": "j30", "title": "测试工程师", "employer": "汐岸数字科技", "category": "tech", "city": "qinglan",
+      "type": "full", "experience": "junior", "salaryMin": 11, "salaryMax": 15, "postedAt": "2026-12-28", "match": 91,
+      "summary": "负责招聘平台与票务系统的功能测试与回归用例维护。",
+      "duties": ["编写并执行测试用例", "跟踪缺陷闭环并输出报告", "维护自动化回归脚本"],
+      "requirements": ["1–3 年软件测试经验", "熟悉 Web 测试与基础自动化", "细致，有良好沟通习惯"],
+      "benefits": ["五险一金", "弹性打卡", "年度体检"],
+      "employerInfo": "汐岸数字科技测试团队负责园区线上系统的质量保障。"
+    }
+  ]
+}

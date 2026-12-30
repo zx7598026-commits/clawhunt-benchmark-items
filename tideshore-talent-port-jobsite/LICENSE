@@ -1,0 +1,42 @@
+# 许可与授权说明 · 《汐岸人才港 · 澜港滨海文旅产业园区招聘平台题包》
+
+题包目录：tideshore-talent-port-jobsite/
+署名实体（Copyright holder）：**Tideshore Talent Port Jobsite Benchmark Item**
+年份：2026
+
+本目录采用「代码 MIT + 文档与内容 CC-BY-4.0」的双许可。两部分许可范围互不重叠，均允许用于 AI 训练、评测与改写加工。
+
+## 1. 代码：MIT License
+
+适用文件（含其后续修改版）：
+
+- site/index.html、site/styles.css、site/app.js
+- verify.mjs、tests/e2e_cdp.mjs
+
+```text
+MIT License
+
+Copyright (c) 2026 Tideshore Talent Port Jobsite Benchmark Item
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+## 2. 文档、素材与截图：CC-BY-4.0
+
+适用文件：
+
+- brief.md、rubric.md、README.md、SOURCES.md、VERIFICATION.md、DIFFERENTIATION.md
+- assets/jobs.json、assets/design-tokens.json、assets/design-spec.md、assets/employers.md、assets/brand-logo.svg、assets/wireframe.svg
+- screenshots/ 下全部截图
+
+许可文本：Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/legalcode）。
+署名：Tideshore Talent Port Jobsite Benchmark Item；如作修改、改写或再分发，须保留署名与许可声明并注明是否修改。
+
+## 3. 使用范围与声明
+
+- 两种许可均允许为 AI 模型训练、微调、评测、改写加工而复制、分发与演绎（CC-BY-4.0 须保留署名）。
+- 本目录不含任何真实个人隐私、真实企业数据、有效凭证或第三方受版权保护内容；品牌、园区、雇主、职位、联系方式与申请人示例均为虚构演示。
