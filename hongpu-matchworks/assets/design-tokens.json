@@ -1,0 +1,216 @@
+{
+  "name": "虹珀棋园 · 设计变量",
+  "version": "1.0.0",
+  "description": "浅色 / 深色各 13 个语义色、7 种元素的棋盘配色（底色 + 字形色）、字体栈、圆角、版心、断点与触控尺寸；game/styles.css 的变量逐项与它对应。对比度记录由 WCAG 2.1 相对亮度公式算出，全部 ≥ 4.5。",
+  "light": {
+    "bg": "#fbf6ec",
+    "surface": "#fffdf8",
+    "surface2": "#f1e8d6",
+    "ink": "#2a1f12",
+    "muted": "#6a5741",
+    "line": "#d9c9ae",
+    "accent": "#0b6a73",
+    "accentInk": "#f2fcfc",
+    "accent2": "#b3541e",
+    "accent2Ink": "#fff7f0",
+    "ok": "#256a41",
+    "warn": "#a8352a",
+    "cool": "#5a55c8"
+  },
+  "dark": {
+    "bg": "#131019",
+    "surface": "#1c1725",
+    "surface2": "#272035",
+    "ink": "#f5efe4",
+    "muted": "#b3a593",
+    "line": "#3a3148",
+    "accent": "#4fd1c5",
+    "accentInk": "#06231f",
+    "accent2": "#f0a15a",
+    "accent2Ink": "#2a1503",
+    "ok": "#6fd39b",
+    "warn": "#ff8a7a",
+    "cool": "#a9a4ff"
+  },
+  "elements": [
+    {
+      "index": 0,
+      "id": "amber",
+      "name": "虹珀",
+      "glyph": "◆",
+      "light": {
+        "bg": "#e0a020",
+        "glyph": "#2b1c00"
+      },
+      "dark": {
+        "bg": "#f0b23a",
+        "glyph": "#2b1c00"
+      }
+    },
+    {
+      "index": 1,
+      "id": "tide",
+      "name": "潮蓝",
+      "glyph": "●",
+      "light": {
+        "bg": "#2870c0",
+        "glyph": "#ffffff"
+      },
+      "dark": {
+        "bg": "#4f9be6",
+        "glyph": "#06182b"
+      }
+    },
+    {
+      "index": 2,
+      "id": "moss",
+      "name": "苔绿",
+      "glyph": "▲",
+      "light": {
+        "bg": "#2f8142",
+        "glyph": "#ffffff"
+      },
+      "dark": {
+        "bg": "#5bbd6e",
+        "glyph": "#06210c"
+      }
+    },
+    {
+      "index": 3,
+      "id": "frost",
+      "name": "霜白",
+      "glyph": "✦",
+      "light": {
+        "bg": "#e6ecf2",
+        "glyph": "#243447"
+      },
+      "dark": {
+        "bg": "#dfe8f2",
+        "glyph": "#1c2a3a"
+      }
+    },
+    {
+      "index": 4,
+      "id": "ember",
+      "name": "焰橙",
+      "glyph": "✹",
+      "light": {
+        "bg": "#b54612",
+        "glyph": "#fff8f2"
+      },
+      "dark": {
+        "bg": "#ff7a45",
+        "glyph": "#2b0f02"
+      }
+    },
+    {
+      "index": 5,
+      "id": "vine",
+      "name": "藤紫",
+      "glyph": "❋",
+      "light": {
+        "bg": "#7b56c9",
+        "glyph": "#ffffff"
+      },
+      "dark": {
+        "bg": "#9b7ce8",
+        "glyph": "#150a33"
+      }
+    },
+    {
+      "index": 6,
+      "id": "sand",
+      "name": "砂金",
+      "glyph": "◈",
+      "light": {
+        "bg": "#c9a227",
+        "glyph": "#2a2100"
+      },
+      "dark": {
+        "bg": "#e0b84a",
+        "glyph": "#2a2100"
+      }
+    }
+  ],
+  "contrast": {
+    "light": {
+      "ink/bg": 14.96,
+      "ink/surface": 15.85,
+      "ink/surface2": 13.24,
+      "muted/bg": 6.39,
+      "muted/surface": 6.77,
+      "muted/surface2": 5.65,
+      "accentInk/accent": 6.05,
+      "accent2Ink/accent2": 4.71,
+      "accent/surface": 6.22,
+      "accent/surface2": 5.19,
+      "accent2/surface": 4.91,
+      "cool/surface": 5.79,
+      "cool/surface2": 4.84,
+      "ok/surface": 6.42,
+      "ok/surface2": 5.36,
+      "warn/surface": 6.44,
+      "warn/surface2": 5.38
+    },
+    "dark": {
+      "ink/bg": 16.44,
+      "ink/surface": 15.31,
+      "ink/surface2": 13.65,
+      "muted/bg": 7.81,
+      "muted/surface": 7.27,
+      "muted/surface2": 6.49,
+      "accentInk/accent": 8.88,
+      "accent2Ink/accent2": 8.24,
+      "accent/surface": 9.39,
+      "accent/surface2": 8.38,
+      "accent2/surface": 8.3,
+      "cool/surface": 7.88,
+      "cool/surface2": 7.02,
+      "ok/surface": 9.57,
+      "ok/surface2": 8.53,
+      "warn/surface": 7.65,
+      "warn/surface2": 6.82
+    }
+  },
+  "elementContrast": {
+    "light": [
+      "amber 7.27",
+      "tide 5.04",
+      "moss 4.84",
+      "frost 10.65",
+      "ember 5.19",
+      "vine 5.23",
+      "sand 6.6"
+    ],
+    "dark": [
+      "amber 8.78",
+      "tide 6.11",
+      "moss 7.27",
+      "frost 11.77",
+      "ember 6.93",
+      "vine 5.74",
+      "sand 8.45"
+    ]
+  },
+  "font": {
+    "sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "radius": 18,
+  "radiusSm": 12,
+  "wrap": 1240,
+  "breakpoints": [
+    1024,
+    900,
+    640
+  ],
+  "tap": 44,
+  "board": {
+    "cellRadius": 10,
+    "gap": 4,
+    "cols": 8,
+    "rows": 8,
+    "maxWidth": 560
+  },
+  "shadow": "0 14px 34px rgba(42, 31, 18, 0.14)"
+}
