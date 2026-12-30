@@ -1,0 +1,109 @@
+{
+  "brand": {
+    "name": "澜图波动实验室",
+    "en": "LANTU WAVE LAB",
+    "tagline": "把一池水，变成看得见的声波",
+    "studio": "澜图声学馆（虚构展馆）",
+    "address": "虚构地址：澄湾路 21 号声学展厅",
+    "note": "所有工况、参数与说明均为虚构演示数据，用于波动传播交互仿真题包。"
+  },
+  "meta": {
+    "version": "1.0.0",
+    "defaultPreset": "w01",
+    "gridCols": 120,
+    "gridRows": 80,
+    "defaultTimeScale": 1
+  },
+  "presets": [
+    {
+      "id": "w01", "name": "静水单脉冲", "boundary": "fixed", "c": 0.40, "damping": 0.998, "freq": 18, "colorGain": 6.0,
+      "sources": [{ "type": "impulse", "x": 60, "y": 40, "amp": 1.0 }],
+      "barriers": [],
+      "description": "在固定边界的水面投下一颗石子：单个脉冲向四周扩散，撞到边界后反弹回来。"
+    },
+    {
+      "id": "w02", "name": "双源干涉", "boundary": "absorbing", "c": 0.40, "damping": 0.999, "freq": 20, "colorGain": 1.0,
+      "sources": [
+        { "type": "harmonic", "x": 42, "y": 40, "amp": 0.5 },
+        { "type": "harmonic", "x": 78, "y": 40, "amp": 0.5 }
+      ],
+      "barriers": [],
+      "description": "两个同频点源左右并排：波峰相遇处加强、波谷相遇处抵消，形成干涉条纹。"
+    },
+    {
+      "id": "w03", "name": "平面波遇墙", "boundary": "fixed", "c": 0.40, "damping": 0.999, "freq": 16, "colorGain": 1.0,
+      "sources": [{ "type": "plane", "x": 3, "y": 40, "amp": 0.5 }],
+      "barriers": [{ "x": 92, "y": 16, "w": 4, "h": 48 }],
+      "description": "从左边缘推进的平面波撞上一堵实心墙，被反射后与入射波叠加。"
+    },
+    {
+      "id": "w04", "name": "狭缝衍射", "boundary": "absorbing", "c": 0.40, "damping": 0.999, "freq": 16, "colorGain": 1.0,
+      "sources": [{ "type": "plane", "x": 3, "y": 40, "amp": 0.6 }],
+      "barriers": [
+        { "x": 62, "y": 0, "w": 4, "h": 33 },
+        { "x": 62, "y": 47, "w": 4, "h": 33 }
+      ],
+      "description": "平面波穿过中间一道窄缝，出射后向两侧散开，形成弧形衍射波前。"
+    },
+    {
+      "id": "w05", "name": "腔体驻波", "boundary": "fixed", "c": 0.45, "damping": 0.9995, "freq": 15, "colorGain": 1.0,
+      "sources": [{ "type": "harmonic", "x": 60, "y": 40, "amp": 0.45 }],
+      "barriers": [],
+      "description": "固定边界腔体里的中心连续源：入射波与反射波叠加，出现稳定的驻波节点与腹点。"
+    },
+    {
+      "id": "w06", "name": "自由边界回弹", "boundary": "free", "c": 0.45, "damping": 0.999, "freq": 18, "colorGain": 6.0,
+      "sources": [{ "type": "impulse", "x": 22, "y": 16, "amp": 1.1 }],
+      "barriers": [],
+      "description": "自由边界不强制归零，脉冲打到池边后以同相位弹回。"
+    },
+    {
+      "id": "w07", "name": "无反射吸收", "boundary": "absorbing", "c": 0.40, "damping": 0.999, "freq": 18, "colorGain": 6.0,
+      "sources": [{ "type": "impulse", "x": 60, "y": 40, "amp": 1.0 }],
+      "barriers": [],
+      "description": "吸收边界模拟无限大的水面：脉冲扩散出去后不再反射回来。"
+    },
+    {
+      "id": "w08", "name": "四源阵列", "boundary": "absorbing", "c": 0.40, "damping": 0.999, "freq": 24, "colorGain": 1.0,
+      "sources": [
+        { "type": "harmonic", "x": 36, "y": 24, "amp": 0.4 },
+        { "type": "harmonic", "x": 84, "y": 24, "amp": 0.4 },
+        { "type": "harmonic", "x": 36, "y": 56, "amp": 0.4 },
+        { "type": "harmonic", "x": 84, "y": 56, "amp": 0.4 }
+      ],
+      "barriers": [],
+      "description": "四个同频点源排成矩形阵列，在中央形成对称的加强区与相消区。"
+    },
+    {
+      "id": "w09", "name": "高频涟漪", "boundary": "absorbing", "c": 0.45, "damping": 0.9995, "freq": 48, "colorGain": 1.0,
+      "sources": [{ "type": "harmonic", "x": 60, "y": 40, "amp": 0.55 }],
+      "barriers": [],
+      "description": "高频连续源产生密集的同心圆涟漪，相邻波峰间距明显变短。"
+    },
+    {
+      "id": "w10", "name": "障碍回廊", "boundary": "absorbing", "c": 0.40, "damping": 0.999, "freq": 18, "colorGain": 6.0,
+      "sources": [{ "type": "impulse", "x": 18, "y": 40, "amp": 1.2 }],
+      "barriers": [
+        { "x": 40, "y": 20, "w": 4, "h": 40 },
+        { "x": 62, "y": 20, "w": 4, "h": 40 },
+        { "x": 84, "y": 20, "w": 4, "h": 40 }
+      ],
+      "description": "三道挡板留出上下回廊，脉冲绕过障碍物后在其后方重新汇聚。"
+    },
+    {
+      "id": "w11", "name": "强阻尼衰减", "boundary": "free", "c": 0.40, "damping": 0.97, "freq": 18, "colorGain": 6.0,
+      "sources": [{ "type": "impulse", "x": 60, "y": 40, "amp": 1.2 }],
+      "barriers": [],
+      "description": "阻尼调到 0.97，脉冲只扩散几格就迅速衰减，用来观察能量耗散。"
+    },
+    {
+      "id": "w12", "name": "双脉冲对撞", "boundary": "fixed", "c": 0.45, "damping": 0.999, "freq": 18, "colorGain": 6.0,
+      "sources": [
+        { "type": "impulse", "x": 28, "y": 40, "amp": 1.0 },
+        { "type": "impulse", "x": 92, "y": 40, "amp": 1.0 }
+      ],
+      "barriers": [],
+      "description": "左右两端同时投下两个脉冲，相向而行，在中线相遇后彼此穿过并继续传播。"
+    }
+  ]
+}

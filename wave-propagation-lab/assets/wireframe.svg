@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" width="1440" height="1040">
+  <title>澜图波动实验室线框图：A 桌面波场与侧栏 / B 预设与调节 / C 统计与帮助 / D 手机竖屏</title>
+  <rect width="1440" height="1040" fill="#f4f7fa"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#10212c">
+    <text x="40" y="44" font-size="22" font-weight="700">澜图波动实验室 · 波动传播仿真台线框（1440 × 1040）</text>
+    <text x="40" y="70" font-size="13" fill="#4f6472">A 桌面波场与侧栏 · B 12 个工况预设与调节 · C 实时统计与帮助弹窗 · D 手机竖屏（390）</text>
+
+    <g id="frame-a" transform="translate(40,96)">
+      <rect width="840" height="520" rx="16" fill="#ffffff" stroke="#c9d7e0" stroke-width="2"/>
+      <text x="24" y="36" font-size="12" fill="#4f6472">页头：澜图波动实验室 · 主题切换 · 玩法说明</text>
+      <text x="24" y="68" font-size="20" font-weight="700">把一池水，变成看得见的声波</text>
+      <rect x="24" y="84" width="100" height="36" rx="18" fill="#0b6a8d"/>
+      <text x="46" y="107" font-size="11" fill="#f3fbff">暂停 / 开始</text>
+      <rect x="136" y="84" width="80" height="36" rx="18" fill="none" stroke="#0b6a8d"/>
+      <text x="160" y="107" font-size="11" fill="#0b6a8d">重置</text>
+      <rect x="24" y="140" width="580" height="386" rx="12" fill="#e8eef4" stroke="#c9d7e0"/>
+      <rect x="24" y="140" width="580" height="386" rx="12" fill="none" stroke="#0b6a8d" stroke-width="2" stroke-dasharray="6 6"/>
+      <circle cx="200" cy="280" r="18" fill="none" stroke="#0b6a8d" stroke-width="2"/>
+      <circle cx="200" cy="280" r="36" fill="none" stroke="#5ab6d6" stroke-width="2"/>
+      <circle cx="200" cy="280" r="54" fill="none" stroke="#f4c46a" stroke-width="2"/>
+      <circle cx="200" cy="280" r="72" fill="none" stroke="#e08a2e" stroke-width="2"/>
+      <rect x="420" y="210" width="16" height="180" fill="#10212c" opacity="0.7"/>
+      <text x="40" y="168" font-size="10" fill="#4f6472">Canvas 2D · 120 × 80 网格 · 逐格填色</text>
+      <text x="300" y="464" font-size="10" fill="#4f6472">点击 / 拖动注入脉冲</text>
+      <rect x="620" y="140" width="196" height="386" rx="12" fill="#e8eef4"/>
+      <text x="634" y="166" font-size="12" font-weight="700">控制栏</text>
+      <text x="634" y="194" font-size="10">工况预设 12 个按钮</text>
+      <text x="634" y="222" font-size="10">波速系数 C 0.10–0.50</text>
+      <text x="634" y="248" font-size="10">阻尼 0.960–1.000</text>
+      <text x="634" y="274" font-size="10">激励幅度 0.25–2.00×</text>
+      <text x="634" y="300" font-size="10">连续源频率 8–60</text>
+      <text x="634" y="326" font-size="10">时间倍率 0.25–2.00×</text>
+      <text x="634" y="362" font-size="10">能量曲线 SVG 折线</text>
+      <text x="634" y="392" font-size="10">暂停徽章 · 临界提示</text>
+      <text x="634" y="424" font-size="10">快捷键：空格 · R · H</text>
+    </g>
+
+    <g id="frame-b" transform="translate(900,96)">
+      <rect width="500" height="520" rx="16" fill="#ffffff" stroke="#c9d7e0" stroke-width="2"/>
+      <text x="20" y="36" font-size="16" font-weight="700">12 个波动工况预设</text>
+      <rect x="20" y="52" width="108" height="34" rx="17" fill="#0b6a8d"/>
+      <text x="34" y="74" font-size="10" fill="#f3fbff">静水单脉冲 ✓</text>
+      <rect x="136" y="52" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="150" y="74" font-size="10">双源干涉</text>
+      <rect x="252" y="52" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="266" y="74" font-size="10">平面波遇墙</text>
+      <rect x="368" y="52" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="382" y="74" font-size="10">狭缝衍射</text>
+      <rect x="20" y="96" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="34" y="118" font-size="10">腔体驻波</text>
+      <rect x="136" y="96" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="150" y="118" font-size="10">自由边界回弹</text>
+      <rect x="252" y="96" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="266" y="118" font-size="10">无反射吸收</text>
+      <rect x="368" y="96" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="382" y="118" font-size="10">四源阵列</text>
+      <rect x="20" y="140" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="34" y="162" font-size="10">高频涟漪</text>
+      <rect x="136" y="140" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="150" y="162" font-size="10">障碍回廊</text>
+      <rect x="252" y="140" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="266" y="162" font-size="10">强阻尼衰减</text>
+      <rect x="368" y="140" width="108" height="34" rx="17" fill="none" stroke="#c9d7e0"/>
+      <text x="382" y="162" font-size="10">双脉冲对撞</text>
+      <rect x="20" y="200" width="460" height="150" rx="12" fill="#e8eef4"/>
+      <text x="36" y="226" font-size="11" fill="#4f6472">边界：fixed 四边归零 · free 零梯度镜像 · absorbing Mur 吸收</text>
+      <text x="36" y="252" font-size="11" fill="#4f6472">波源：脉冲（仅 t=1）· 谐波点源 · 平面波（逐行）</text>
+      <text x="36" y="278" font-size="11" fill="#4f6472">障碍：矩形屏障，格点恒为 0</text>
+      <text x="36" y="304" font-size="11" fill="#4f6472">时间倍率：每帧累加，acc ≥ 1 推进一步（最多 4 步）</text>
+      <text x="36" y="330" font-size="11" fill="#4f6472">切换预设：恢复该预设 C / 阻尼 / 频率并重置波场</text>
+      <text x="20" y="390" font-size="12" font-weight="700">确定性差分公式</text>
+      <text x="20" y="416" font-size="11" fill="#4f6472">u_next = (2u − u_prev + C²(四邻和 − 4u)) × damping</text>
+      <text x="20" y="440" font-size="11" fill="#4f6472">总能量 = Σ u²；峰值 = max|u|；活跃格 = |u| ≥ 0.01</text>
+      <text x="20" y="464" font-size="11" fill="#4f6472">C ≤ 0.50（二维稳定上限约 0.707）</text>
+      <text x="20" y="488" font-size="11" fill="#4f6472">不使用随机数、系统时间或 eval 驱动仿真</text>
+      <text x="20" y="506" font-size="10" fill="#4f6472">步进顺序：源 → 内部 → 边界 → 交换 → 统计</text>
+    </g>
+
+    <g id="frame-c" transform="translate(40,640)">
+      <rect width="660" height="360" rx="16" fill="#ffffff" stroke="#c9d7e0" stroke-width="2"/>
+      <text x="24" y="38" font-size="16" font-weight="700">实时统计与帮助弹窗</text>
+      <rect x="24" y="56" width="122" height="72" rx="10" fill="#e8eef4"/>
+      <text x="36" y="82" font-size="10" fill="#4f6472">当前工况</text>
+      <text x="36" y="108" font-size="13">静水单脉冲</text>
+      <rect x="152" y="56" width="122" height="72" rx="10" fill="#e8eef4"/>
+      <text x="164" y="82" font-size="10" fill="#4f6472">时间步</text>
+      <text x="164" y="108" font-size="15" font-family="Consolas, monospace">120</text>
+      <rect x="280" y="56" width="122" height="72" rx="10" fill="#e8eef4"/>
+      <text x="292" y="82" font-size="10" fill="#4f6472">总能量</text>
+      <text x="292" y="108" font-size="15" font-family="Consolas, monospace">1.94</text>
+      <rect x="408" y="56" width="108" height="72" rx="10" fill="#e8eef4"/>
+      <text x="420" y="82" font-size="10" fill="#4f6472">峰值波高</text>
+      <text x="420" y="108" font-size="15" font-family="Consolas, monospace">1.36</text>
+      <rect x="522" y="56" width="114" height="72" rx="10" fill="#e8eef4"/>
+      <text x="534" y="82" font-size="10" fill="#4f6472">活跃格数</text>
+      <text x="534" y="108" font-size="15" font-family="Consolas, monospace">5</text>
+      <rect x="24" y="140" width="612" height="48" rx="10" fill="#e8eef4"/>
+      <text x="38" y="168" font-size="11" fill="#4f6472">FPS（最近 1 秒帧数）· 暂停或隐藏时 0 · 帧计数</text>
+      <rect x="24" y="202" width="612" height="130" rx="12" fill="#e8eef4"/>
+      <text x="38" y="228" font-size="11" font-weight="700">帮助弹窗（role=dialog · Esc / 遮罩 / 按钮关闭 · 焦点归还）</text>
+      <text x="38" y="254" font-size="10" fill="#4f6472">操作：点击预设 · 拖动滑块 · 点击/拖动波场注波</text>
+      <text x="38" y="276" font-size="10" fill="#4f6472">快捷键：空格暂停 · R 重置 · H 帮助 · Esc 关闭</text>
+      <text x="38" y="298" font-size="10" fill="#4f6472">减少动态效果：默认暂停载入，按空格开始</text>
+      <text x="38" y="320" font-size="10" fill="#4f6472">临界提示：波速 0.50 / 阻尼 0.96 / 最小激励 0.25</text>
+    </g>
+
+    <g id="frame-d" transform="translate(740,640)">
+      <rect width="660" height="360" rx="16" fill="#ffffff" stroke="#c9d7e0" stroke-width="2"/>
+      <text x="24" y="38" font-size="16" font-weight="700">手机竖屏（390 × 844）</text>
+      <rect x="24" y="58" width="150" height="280" rx="16" fill="#f4f7fa" stroke="#c9d7e0" stroke-width="2"/>
+      <text x="38" y="86" font-size="10">☰ 页头 + 主题/帮助</text>
+      <text x="38" y="112" font-size="10">标题 + 开始/重置</text>
+      <rect x="38" y="126" width="122" height="86" rx="10" fill="#e8eef4"/>
+      <text x="48" y="172" font-size="10">Canvas 满宽</text>
+      <text x="38" y="234" font-size="10">图例 7 档色带</text>
+      <text x="38" y="256" font-size="10">预设 2 列换行</text>
+      <text x="38" y="278" font-size="10">滑块单列（≥44px）</text>
+      <text x="38" y="300" font-size="10">统计 2 列</text>
+      <text x="38" y="322" font-size="10">无横向滚动</text>
+      <rect x="196" y="58" width="440" height="280" rx="16" fill="#e8eef4"/>
+      <text x="214" y="88" font-size="11">布局顺序：页头 → 波场 → 图例与说明 → 预设 → 调节 → 统计</text>
+      <text x="214" y="116" font-size="11" fill="#4f6472">≤1024px：波场与侧栏上下排列、侧栏两列</text>
+      <text x="214" y="142" font-size="11" fill="#4f6472">≤900px：侧栏单列</text>
+      <text x="214" y="168" font-size="11" fill="#4f6472">≤640px：预设 2 列、按钮整行、统计 2 列</text>
+      <text x="214" y="204" font-size="11" fill="#4f6472">Canvas 显示比例固定 3:2，最大宽度 720px</text>
+      <text x="214" y="230" font-size="11" fill="#4f6472">指针坐标按 canvas 缩放映射到 120 × 80 格点</text>
+      <text x="214" y="256" font-size="11" fill="#4f6472">触摸拖动同样注波</text>
+      <text x="214" y="282" font-size="11" fill="#4f6472">色带随深浅主题即时切换</text>
+      <text x="214" y="308" font-size="11" fill="#4f6472">页面隐藏时停步，恢复后继续</text>
+    </g>
+  </g>
+</svg>

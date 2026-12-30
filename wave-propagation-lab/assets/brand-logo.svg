@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 64" role="img" aria-label="澜图波动实验室标志：同心波纹与示波点">
+  <title>澜图波动实验室 LANTU WAVE LAB</title>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="#0b6a8d"/>
+  <circle cx="32" cy="34" r="22" fill="none" stroke="#f3fbff" stroke-width="2.4" opacity="0.55"></circle>
+  <circle cx="32" cy="34" r="14" fill="none" stroke="#f3fbff" stroke-width="2.6" opacity="0.8"></circle>
+  <circle cx="32" cy="34" r="6" fill="none" stroke="#ffb454" stroke-width="3"></circle>
+  <path d="M8 46 Q20 36 32 46 T56 46" fill="none" stroke="#f3fbff" stroke-width="2.4" stroke-linecap="round"></path>
+  <circle cx="32" cy="34" r="2.2" fill="#ffb454"></circle>
+  <text x="78" y="31" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#10212c">澜图波动实验室</text>
+  <text x="79" y="49" font-family="Consolas, monospace" font-size="10" letter-spacing="2" fill="#4f6472">LANTU WAVE LAB</text>
+</svg>

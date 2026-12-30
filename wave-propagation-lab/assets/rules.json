@@ -1,0 +1,106 @@
+{
+  "version": "1.0.0",
+  "note": "澜图波动实验室确定性差分规则：固定网格、固定差分公式、固定激励顺序，给定初始状态与参数即可手算复算。",
+  "grid": {
+    "cols": 120,
+    "rows": 80
+  },
+  "stability": {
+    "maxC": 0.7071,
+    "recommendedMax": 0.5,
+    "note": "二维显式差分稳定条件为 C ≤ 1/√2 ≈ 0.7071；界面滑块上限取 0.50，留出安全余量。"
+  },
+  "initialState": "全部格点 u_cur = 0、u_prev = 0；第 1 步先施加波源，再计算 u_next。",
+  "stepOrder": [
+    "1. 施加波源：单脉冲与谐波点源把激励叠加到当前场 u_cur；平面波驱动列在边界处理之后、交换之前写入 u_next；",
+    "2. 更新内部格点（y = 1..rows-2，x = 1..cols-2）：u_next = (2*u_cur - u_prev + C^2*(四邻和 - 4*u_cur)) * damping；障碍格 u_next = 0；",
+    "3. 处理边界：按工况边界条件 fixed / free / absorbing 写入 u_next；",
+    "4. 交换：u_prev <- u_cur，u_cur <- u_next，时间步 t 加 1；",
+    "5. 统计：对新的 u_cur 计算总能量、峰值波高、活跃格数。"
+  ],
+  "formulas": {
+    "interior": "u_next[y,x] = (2 * u_cur[y,x] - u_prev[y,x] + C^2 * (u_cur[y,x-1] + u_cur[y,x+1] + u_cur[y-1,x] + u_cur[y+1,x] - 4 * u_cur[y,x])) * damping",
+    "obstacle": "障碍格 u_next = 0（始终固定不动）",
+    "boundaryFixed": "四条边上的格点 u_next = 0",
+    "boundaryFree": "四条边上的格点用内部公式更新，越界邻居坐标钳制到格内（零梯度镜像）",
+    "boundaryAbsorbing": "边上非角格：u_next[b] = (u_cur[inner] + k * (u_next[inner] - u_cur[b])) * damping，其中 k = (C - 1) / (C + 1)；四个角 u_next = 0",
+    "sourceImpulse": "当 t == 1 时：u_cur[y,x] += amp * amplitudeMul",
+    "sourceHarmonic": "每个时间步：u_cur[y,x] += amp * amplitudeMul * sin(2 * pi * freq * t / 600)，t 从 1 开始；频率单位＝周期数 / 600 步（freq = 20 时每 600 步走完 20 个周期，C = 0.40 时波长约 240 / freq 格）",
+    "sourcePlane": "每个时间步对每一行 y（障碍格除外）在边界处理之后、交换之前写入驱动列：u_next[y,x] = amp * amplitudeMul * sin(2 * pi * freq * t / 600)，t 从 1 开始；频率单位＝周期数 / 600 步（freq = 20 时每 600 步走完 20 个周期，C = 0.40 时波长约 240 / freq 格）；平面波是驱动列 Dirichlet 驱动，振幅有界"
+  },
+  "display": {
+    "colorGain": "预设字段 colorGain 为色带显示增益：默认 1.0，纯脉冲类工况（w01 / w06 / w07 / w10 / w11 / w12）为 6.0；只影响色带着色，不改变 u_cur、能量、峰值、活跃格数与手算结果",
+    "bandIndex": "显示波高 v = clamp(u * colorGain, -1, 1)，色带档位 = round((v + 1) * 3)，取值 0..6（0 深蓝波谷，3 静水，5 琥珀，6 砖红波峰）",
+    "note": "谐波点源与平面波使用 / 600 的时间尺度，使滑块全范围（频率 8–60）都落在离散波动方程的通过频带内，波能够真实向外传播；平面波用驱动列（Dirichlet）写入，振幅有界；谐波点源为叠加式注入"
+  },
+  "stats": {
+    "energy": "总能量 = Σ u_cur[i]^2（全部格点，保留 2 位小数）",
+    "peak": "峰值波高 = max(|u_cur[i]|)（保留 2 位小数）",
+    "active": "活跃格数 = 满足 |u_cur[i]| ≥ 0.01 的格点数",
+    "step": "时间步 = 已执行的差分推进次数（暂停不计）",
+    "fps": "最近 1000ms 内完成的 requestAnimationFrame 帧数；暂停或页面隐藏时显示 0",
+    "frameCount": "帧计数 = 已渲染的动画帧数（暂停不计）"
+  },
+  "interaction": {
+    "injectAmp": 1,
+    "note": "点击或拖动波场时，在指针所在格点执行一次 u_cur[y,x] += 1.0（同样乘 amplitudeMul），随后继续按差分公式演化。"
+  },
+  "limits": {
+    "cMin": 0.1,
+    "cMax": 0.5,
+    "cStep": 0.05,
+    "dampingMin": 0.96,
+    "dampingMax": 1,
+    "dampingStep": 0.005,
+    "ampMulMin": 0.25,
+    "ampMulMax": 2,
+    "ampMulStep": 0.25,
+    "ampMulDefault": 1,
+    "freqMin": 8,
+    "freqMax": 60,
+    "freqStep": 2,
+    "timeScaleMin": 0.25,
+    "timeScaleMax": 2,
+    "timeScaleStep": 0.25,
+    "timeScaleDefault": 1
+  },
+  "frame": {
+    "maxStepsPerFrame": 4,
+    "note": "每帧按时间倍率累加步数：acc += timeScale，当 acc ≥ 1 时执行 1 次差分推进并 acc -= 1（单帧最多 4 步）。"
+  },
+  "lcg": {
+    "a": 1664525,
+    "c": 1013904223,
+    "m": 4294967296,
+    "seed": 20260101,
+    "note": "本仿真初值与激励均为解析公式，不使用随机数；若改写时加入随机扰动，须使用此 LCG 参数而非系统随机数。"
+  },
+  "handCalc": {
+    "presetId": "w01",
+    "title": "第 1 步演算示例（w01 静水单脉冲，固定边界）",
+    "given": {
+      "grid": "120 列 × 80 行",
+      "boundary": "fixed",
+      "C": 0.4,
+      "damping": 0.998,
+      "amplitudeMul": 1,
+      "source": "impulse，amp 1.0，中心格 x=60,y=40",
+      "initialState": "u_cur 与 u_prev 全部格点为 0，t=0"
+    },
+    "steps": [
+      "施加波源：u_cur[40,60] = 1.0，其余格点仍为 0。",
+      "内部：中心 u_next[40,60] = (2×1 − 0 + 0.16×(0 − 4×1)) × 0.998 = 1.36 × 0.998 = 1.35728。",
+      "内部：四邻 u_next[40,61] = u_next[40,59] = u_next[41,60] = u_next[39,60] = (0 − 0 + 0.16×(1 − 0)) × 0.998 = 0.15968。",
+      "其余内部格点自身与四邻均为 0，u_next = 0；固定边界四条边 u_next = 0。",
+      "统计（对交换后的新 u_cur）：总能量 = 1.35728² + 4 × 0.15968² = 1.9442 → 1.94；峰值波高 = 1.36；活跃格数 = 5（|u| ≥ 0.01）。"
+    ],
+    "expected": {
+      "step": 1,
+      "center": 1.35728,
+      "neighbor": 0.15968,
+      "energy": 1.94,
+      "peak": 1.36,
+      "active": 5
+    }
+  }
+}

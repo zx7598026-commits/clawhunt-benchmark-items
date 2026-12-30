@@ -1,6 +1,6 @@
 # ClawHunt Visual Coding 评测题库（原创）
 
-本仓库收录十道完全原创的「Visual Coding」评测题，一题一个目录。每题都是四部分齐全的完整评测题：**原始需求（两轮或三轮演进）+ 输入素材 + 可运行参考成品 + 14 条是/否 rubric**，并附素材来源、许可、验证记录与去重说明。
+本仓库收录十一道完全原创的「Visual Coding」评测题，一题一个目录。每题都是四部分齐全的完整评测题：**原始需求（两轮或三轮演进）+ 输入素材 + 可运行参考成品 + 14 条是/否 rubric**，并附素材来源、许可、验证记录与去重说明。
 
 ## 题目一览
 
@@ -16,8 +16,9 @@
 | [`tideshore-talent-port-jobsite/`](tideshore-talent-port-jobsite/) | 《汐岸人才港 · 澜港滨海文旅产业园区招聘平台》 | Visual Coding · 网站开发 · 招聘求职 · 专家 | 纯静态单页招聘平台：30 条虚构职位（5 类别 × 5 城市 × 3 性质 × 4 经验）+ 关键词与 5 组组合筛选 + 3 种排序（最新 / 薪资上限降序 / 匹配度）+ 6 条/页分页 + 列表↔详情联动 + 内存收藏与仅看收藏 + 2 张内联 SVG 柱状图 + 7 字段申请校验与 AP-YYYYMMDD-NNNN 回执编号 + 深浅主题与 390px 手机端 | `node verify.mjs` → **206 / 206** | `node tests/e2e_cdp.mjs` → **22 / 22** |
 | [`chenwu-soy-milk-shop-sim/`](chenwu-soy-milk-shop-sim/) | 《晨雾豆浆铺 · 街角早餐店经营模拟》 | Visual Coding · 网页游戏 · 经营模拟 · 中等 | 纯静态 30 天回合制经营模拟：每日「采购备货 → 定价上架 → 营业结算」三步 + 12 款早餐商品（按口碑解锁）+ 12 种固定种子街区事件 + 口碑与客流模型 + 180 分钟产能 + S / A / B / C / 破产评级 + 2 张内联 SVG 图表（资金走势、每日销量）+ 流水日志 + 深浅主题与 390px 手机端 | `node verify.mjs` → **227 / 227** | `node tests/e2e_cdp.mjs` → **26 / 26** |
 | [`stardust-theater-particles/`](stardust-theater-particles/) | 《星屑剧场 · SVG 粒子光影互动展台》 | Visual Coding · SVG 与动画 · 粒子效果 · 中等 | 纯静态内联 SVG 粒子展台：12 个场景预设（6 种行为）+ 固定种子 LCG 与 60Hz 固定步长物理 + 6 个实时调节滑块 + 点击 / 拖动 24 颗爆发粒子 + 6 项实时统计 + 深浅主题 + 帮助弹窗与焦点管理 + prefers-reduced-motion 暂停载入 + 390px 手机端 | `node verify.mjs` → **297 / 297** | `node tests/e2e_cdp.mjs` → **26 / 26** |
+| [`wave-propagation-lab/`](wave-propagation-lab/) | 《澜图波动实验室 · 波动传播交互仿真台》 | Visual Coding · 物理与工程仿真 · 波动传播 · 中等 | 纯静态二维波动传播仿真台：120 × 80 网格 Canvas 2D 七档色带 + 确定性显式差分引擎（fixed / free / absorbing 三种边界、矩形障碍、脉冲 / 谐波 / 平面波三类波源）+ 12 个工况预设 + 5 项实时滑块 + 点击 / 拖动注波 + 6 项实时统计与能量折线 + 色带显示增益 colorGain + 深浅主题与无障碍 | `node verify.mjs` → **570 / 570** | `node tests/e2e_cdp.mjs` → **29 / 29** |
 
-十题在题型（平台跳跃游戏 vs 企业官网 vs 物理教育仿真 vs 实时 3D 产品展示 vs 数据看板 vs 招聘求职平台 vs 回合制经营模拟 vs SVG 粒子动效展台）、交付物（Canvas 单页游戏 vs 静态多页站点 vs 交互式数值仿真台 vs 原生 WebGL 单页展示台 vs 纯 DOM + Canvas 2D 图表的分析看板 vs 纯 SVG 图元动效展台）、素材与验证方式上均不重叠；两题平台跳跃在题材（蒸汽机械齿轮工坊 vs 潮汐海岬奇幻）、核心机制（双阶段 Boss 战 vs 提灯滑翔 + 灯油管理 + 大潮追击）、角色与关卡上也不同，两题企业官网之间在行业（庭院景观 vs 工商业储能）、页面骨架、交互引擎（无计算引擎 vs 真算的纯函数引擎）与素材策略上均有实质差异，《「拾光」护眼台灯》则以手写 WebGL 渲染管线、3D 投影热点与爆炸装配为独有核心；《流量罗盘》是仓库首个数据分析看板题，以 6,300 格确定性数据的统一口径（0.5 进位、并列峰值遍历规则、派生指标先取整再算占比）、八区块联动、CSV 逐字节导出与全键盘 / 减少动效可访问性为独有核心，详见各自的 `DIFFERENTIATION.md`。《汐岸人才港》是仓库首个招聘求职题，以 30 条确定性职位数据、5 组组合筛选与匹配度排序、申请表单逐字段校验与回执编号、31 组对比度 ≥ 4.5:1 的深浅双主题为独有核心。《晨雾豆浆铺》是仓库首个经营模拟游戏题，与两道平台跳跃（动作手感、关卡与 Boss / 滑翔机制）不同，考的是 30 天回合制经营闭环：12 款商品按口碑解锁、12 种固定种子街区事件、180 分钟产能、口碑与客流模型、S / A / B / C / 破产评级，以及两张内联 SVG 图表与流水日志的逐日联动，详见 `chenwu-soy-milk-shop-sim/DIFFERENTIATION.md`。《星屑剧场》是仓库首个纯 SVG 图元粒子与动效展台题，与平台跳跃（动作手感 / 关卡）、经营模拟（回合决策）、3D 展示（WebGL 管线）和物理仿真（单抛体解析解与数值积分）都不同，以可手算的确定性粒子引擎（LCG + 六种行为 + 固定步长积分 + wrap / respawn 边界）、12 个场景预设、6 个滑块实时调参、点击 / 拖动爆发与 6 项实时统计为独有核心，详见 `stardust-theater-particles/DIFFERENTIATION.md`。
+十一题在题型（平台跳跃游戏 vs 企业官网 vs 物理教育仿真（单抛体） vs 实时 3D 产品展示 vs 数据看板 vs 招聘求职平台 vs 回合制经营模拟 vs SVG 粒子动效展台 vs 二维网格场仿真（波动传播））、交付物（Canvas 单页游戏 vs 静态多页站点 vs 交互式数值仿真台 vs 原生 WebGL 单页展示台 vs 纯 DOM + Canvas 2D 图表的分析看板 vs 纯 SVG 图元动效展台 vs Canvas 2D 逐格填色的波场仿真台）、素材与验证方式上均不重叠；两题平台跳跃在题材（蒸汽机械齿轮工坊 vs 潮汐海岬奇幻）、核心机制（双阶段 Boss 战 vs 提灯滑翔 + 灯油管理 + 大潮追击）、角色与关卡上也不同，两题企业官网之间在行业（庭院景观 vs 工商业储能）、页面骨架、交互引擎（无计算引擎 vs 真算的纯函数引擎）与素材策略上均有实质差异，《「拾光」护眼台灯》则以手写 WebGL 渲染管线、3D 投影热点与爆炸装配为独有核心；《流量罗盘》是仓库首个数据分析看板题，以 6,300 格确定性数据的统一口径（0.5 进位、并列峰值遍历规则、派生指标先取整再算占比）、八区块联动、CSV 逐字节导出与全键盘 / 减少动效可访问性为独有核心，详见各自的 `DIFFERENTIATION.md`。《汐岸人才港》是仓库首个招聘求职题，以 30 条确定性职位数据、5 组组合筛选与匹配度排序、申请表单逐字段校验与回执编号、31 组对比度 ≥ 4.5:1 的深浅双主题为独有核心。《晨雾豆浆铺》是仓库首个经营模拟游戏题，与两道平台跳跃（动作手感、关卡与 Boss / 滑翔机制）不同，考的是 30 天回合制经营闭环：12 款商品按口碑解锁、12 种固定种子街区事件、180 分钟产能、口碑与客流模型、S / A / B / C / 破产评级，以及两张内联 SVG 图表与流水日志的逐日联动，详见 `chenwu-soy-milk-shop-sim/DIFFERENTIATION.md`。《星屑剧场》是仓库首个纯 SVG 图元粒子与动效展台题，与平台跳跃（动作手感 / 关卡）、经营模拟（回合决策）、3D 展示（WebGL 管线）和物理仿真（单抛体解析解与数值积分）都不同，以可手算的确定性粒子引擎（LCG + 六种行为 + 固定步长积分 + wrap / respawn 边界）、12 个场景预设、6 个滑块实时调参、点击 / 拖动爆发与 6 项实时统计为独有核心，详见 `stardust-theater-particles/DIFFERENTIATION.md`。《澜图波动实验室》是仓库首个二维网格偏微分场仿真题，与单抛体物理仿真（解析解 + RK4）和 SVG 粒子展台（独立粒子互不耦合）不同，以 120 × 80 格点的显式差分波动引擎、三种边界（固定 / 自由 / Mur 吸收）、矩形障碍、脉冲 / 谐波 / 平面波三类波源、12 个工况预设、5 项实时调节、色带显示增益与 570 项自检 + 29 项无头浏览器验收为独有核心，详见 `wave-propagation-lab/DIFFERENTIATION.md`。
 
 
 ## 每题目录结构
@@ -27,19 +28,19 @@
 ├── README.md              四部分导航、30 秒上手、目录结构、授权
 ├── brief.md               原始需求（两轮演进 + R 编号 + R→实现→rubric 映射表）
 ├── assets/                输入素材（设计规范 / 数据 / 线框图 / 说明）
-├── game/、site/、showcase/ 或 dashboard/  可运行参考成品 + 自己的 README + 截图（dashboard/ 另含 css/、js/、screenshots/）
+├── game/、site/、showcase/、dashboard/ 或 wave/  可运行参考成品 + 自己的 README + 截图（dashboard/ 另含 css/、js/、screenshots/）
 ├── tests/
 │   ├── selfcheck.mjs      零依赖自检（只需 Node）
 │   ├── pilot.js           真实按键通关机器人 Node 入口（仅《潮汐提灯人》，调用 pilot_driver.py）
 │   ├── e2e_playwright.py  浏览器端到端验收（Playwright + 本机 Chrome/Edge）
-│   ├── e2e_cdp.mjs        浏览器端到端验收（Node 22+ 内置 WebSocket + 本机 Chrome 无头 CDP，零 npm 依赖；《汐岸人才港》《晨雾豆浆铺》《星屑剧场》）
-│   └── shots_cdp.mjs      归档截图（同一 CDP 方式，零依赖；《晨雾豆浆铺》《星屑剧场》）
+│   ├── e2e_cdp.mjs        浏览器端到端验收（Node 22+ 内置 WebSocket + 本机 Chrome 无头 CDP，零 npm 依赖；《汐岸人才港》《晨雾豆浆铺》《星屑剧场》《澜图波动实验室》）
+│   └── shots_cdp.mjs      归档截图（同一 CDP 方式，零依赖；《晨雾豆浆铺》《星屑剧场》《澜图波动实验室》）
 ├── rubric.md              14 条「是/否」rubric（视觉 4 / 功能 6 / 定量 4）
 ├── SOURCES.md             素材来源、授权与虚构声明
 ├── LICENSE                MIT（代码）+ CC-BY-4.0（非代码内容）
 ├── VERIFICATION.md        复跑方法、最近一次实测结果、未能自动验证项
 ├── DIFFERENTIATION.md     去重与差异化说明
-└── 截图                   齿轮小邮差与潮汐提灯人在 game/screenshots/（各 16 张）；青禾官网、弹道实验室与澄川储能在 screenshots/（各 11 张）；拾光台灯在 showcase/screenshots/（15 张）；流量罗盘在 dashboard/screenshots/（13 张）；晨雾豆浆铺、汐岸人才港与星屑剧场在各自 screenshots/（各 9 张）
+└── 截图                   齿轮小邮差与潮汐提灯人在 game/screenshots/（各 16 张）；青禾官网、弹道实验室与澄川储能在 screenshots/（各 11 张）；拾光台灯在 showcase/screenshots/（15 张）；流量罗盘在 dashboard/screenshots/（13 张）；晨雾豆浆铺、汐岸人才港、星屑剧场与澜图波动实验室在各自 screenshots/（各 9 张）
 ```
 
 ## 快速验证
@@ -103,10 +104,16 @@ cd stardust-theater-particles
 node verify.mjs                          # 297 / 297（仅需 Node，零依赖）
 node tests/e2e_cdp.mjs                   # 26 / 26（需 Node 22+ 与本机 Chrome，无需 Playwright；运行时截图 4 张）
 node tests/shots_cdp.mjs                 # 归档截图 5 张（screenshots/shot-01..05）
+
+# 《澜图波动实验室 · 波动传播交互仿真台》：参考成品可直接用浏览器打开 wave/index.html（file:// 即可，无需服务器），或：
+cd wave-propagation-lab
+node verify.mjs                          # 570 / 570（仅需 Node，零依赖）
+node tests/e2e_cdp.mjs                   # 29 / 29（需 Node 22+ 与本机 Chrome，无需 Playwright；运行时截图 4 张）
+node tests/shots_cdp.mjs                 # 归档截图 5 张（screenshots/shot-01..05）
 ```
 
 ## 授权与声明
 
 - **代码 MIT，非代码内容 CC-BY-4.0**：允许复制、修改、再分发、商用，并明确允许用于 AI 模型训练、评测与改写；再分发请保留各题 `LICENSE` 中的署名。
 - 全部内容为**原创**；工作室、人物、案例、评价、电话、地址等均为**虚构示例**，不含真实生产数据、有效凭证、个人隐私或第三方受限素材。
-- 十套参考成品均**零依赖、零外链、零位图**（插画/图标/音效全部程序生成，弹道实验室与澄川储能用内联 SVG 与 Canvas 2D 现场绘制，拾光台灯由原生 WebGL 1.0 实时渲染，流量罗盘的折线面积图与环形图由 Canvas 2D 按数据现场绘制），《汐岸人才港》《晨雾豆浆铺》与《星屑剧场》的图表、标志、插画与粒子均为内联 SVG / CSS（零位图、零外链）；按各自 README 直接打开或启动静态服务器即可运行。
+- 十一套参考成品均**零依赖、零外链、零位图**（插画/图标/音效全部程序生成，弹道实验室与澄川储能用内联 SVG 与 Canvas 2D 现场绘制，拾光台灯由原生 WebGL 1.0 实时渲染，流量罗盘的折线面积图与环形图由 Canvas 2D 按数据现场绘制），《汐岸人才港》《晨雾豆浆铺》《星屑剧场》与《澜图波动实验室》的图表、标志、插画、粒子与波场均为 Canvas 2D 或内联 SVG / CSS（零位图、零外链）；按各自 README 直接打开或启动静态服务器即可运行。

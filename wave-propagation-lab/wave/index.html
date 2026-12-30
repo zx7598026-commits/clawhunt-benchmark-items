@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="澜图波动实验室：120×80 网格上的波动传播交互仿真，支持脉冲、谐波点源、平面波、三种边界与矩形障碍。">
+  <title>澜图波动实验室 · 把一池水，变成看得见的声波</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0b6a8d"></rect>
+          <circle cx="32" cy="34" r="22" fill="none" stroke="#f3fbff" stroke-width="2.4" opacity="0.55"></circle>
+          <circle cx="32" cy="34" r="14" fill="none" stroke="#f3fbff" stroke-width="2.6" opacity="0.8"></circle>
+          <circle cx="32" cy="34" r="6" fill="none" stroke="#ffb454" stroke-width="3"></circle>
+          <path d="M8 46 Q20 36 32 46 T56 46" fill="none" stroke="#f3fbff" stroke-width="2.4" stroke-linecap="round"></path>
+          <circle cx="32" cy="34" r="2.2" fill="#ffb454"></circle>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">澜图波动实验室</span>
+          <span class="brand-en">LANTU WAVE LAB</span>
+        </div>
+      </div>
+      <nav class="header-actions" aria-label="页面操作">
+        <button class="btn btn-ghost" id="btn-theme" type="button" aria-pressed="false">深色</button>
+        <button class="btn btn-ghost" id="btn-help" type="button">玩法说明</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-label="介绍与主操作">
+      <div>
+        <h1>把一池水，变成看得见的声波</h1>
+        <p class="lede">在 120 × 80 的水面上投下脉冲、同频点源或平面波，切换固定、自由、吸收三种边界，摆上障碍，看波如何扩散、干涉、衍射、驻留与衰减。所有数值都由固定的差分公式一步步算出。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="btn-play" type="button" aria-pressed="false">开始</button>
+        <button class="btn btn-outline" id="btn-reset" type="button">重置</button>
+      </div>
+      <p class="status-line" id="status-line" aria-live="polite">当前工况：<strong id="status-preset">静水单脉冲</strong> · 状态：<span id="status-state">已暂停</span> · 快捷键：<span class="kbd">空格</span> 开始/暂停 · <span class="kbd">R</span> 重置 · <span class="kbd">H</span> 帮助</p>
+    </section>
+
+    <div class="layout">
+      <section class="stage" aria-label="波场舞台">
+        <div class="stage-head">
+          <div>
+            <h2 id="cur-name">静水单脉冲</h2>
+            <p id="cur-desc">在固定边界的水面投下一颗石子：单个脉冲向四周扩散，撞到边界后反弹回来。</p>
+          </div>
+          <span class="badge" id="pause-badge">已暂停 · 按空格继续</span>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="wave-canvas" width="720" height="480" tabindex="0" role="img" aria-label="波场：静水单脉冲，固定边界" aria-describedby="canvas-help"></canvas>
+          <span class="scan" aria-hidden="true"></span>
+        </div>
+        <p class="sr-only" id="canvas-help">波场是一张 120 列 80 行的网格，每格按显示波高（波高 × 预设的色带增益）从负到正染成七档颜色：深蓝表示波谷，浅灰蓝表示平静水面，琥珀到砖红表示波峰，深色块表示障碍，琥珀圆点表示波源。可在画面上点击或拖动注入一个脉冲。</p>
+        <div class="legend" aria-label="波面色带图例">
+          <span class="legend-title">波面色带</span>
+          <svg class="swatches" viewBox="0 0 7 1" preserveAspectRatio="none" aria-hidden="true">
+            <rect data-band="0" x="0" y="0" width="1" height="1"></rect>
+            <rect data-band="1" x="1" y="0" width="1" height="1"></rect>
+            <rect data-band="2" x="2" y="0" width="1" height="1"></rect>
+            <rect data-band="3" x="3" y="0" width="1" height="1"></rect>
+            <rect data-band="4" x="4" y="0" width="1" height="1"></rect>
+            <rect data-band="5" x="5" y="0" width="1" height="1"></rect>
+            <rect data-band="6" x="6" y="0" width="1" height="1"></rect>
+          </svg>
+          <span class="legend-scale">显示波高 −1 波谷 → 0 静水 → +1 波峰</span>
+          <span class="legend-key"><i class="key key-obstacle"></i>障碍</span>
+          <span class="legend-key"><i class="key key-source"></i>波源</span>
+        </div>
+        <p class="hint-line" id="hint-line" aria-live="polite"></p>
+      </section>
+
+      <aside class="panel" aria-label="控制与统计">
+        <section class="card" aria-labelledby="h-presets">
+          <h2 id="h-presets">工况预设 <span class="count" id="preset-count">12</span></h2>
+          <div class="preset-grid" id="preset-list" role="group" aria-label="12 个波动工况预设"></div>
+          <div class="preset-nav">
+            <button class="btn btn-outline" id="btn-prev-preset" type="button">← 上一个</button>
+            <button class="btn btn-outline" id="btn-next-preset" type="button">下一个 →</button>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-controls">
+          <h2 id="h-controls">实时调节</h2>
+          <div class="slider">
+            <div class="slider-top">
+              <label for="rng-c">波速系数 C</label>
+              <output id="out-c" for="rng-c">0.40</output>
+            </div>
+            <input id="rng-c" type="range" min="0.1" max="0.5" step="0.05" value="0.4">
+            <p class="slider-note">控制波前每步前进的格数比例；二维显式差分稳定上限约 0.707，滑块覆盖 0.10–0.50。</p>
+          </div>
+          <div class="slider">
+            <div class="slider-top">
+              <label for="rng-damping">阻尼系数</label>
+              <output id="out-damping" for="rng-damping">0.998</output>
+            </div>
+            <input id="rng-damping" type="range" min="0.96" max="1" step="0.005" value="0.998">
+            <p class="slider-note">每一步波高乘上该系数；越接近 1 衰减越慢，0.96 时几秒内就会平息。</p>
+          </div>
+          <div class="slider">
+            <div class="slider-top">
+              <label for="rng-amp">激励幅度</label>
+              <output id="out-amp" for="rng-amp">1.00×</output>
+            </div>
+            <input id="rng-amp" type="range" min="0.25" max="2" step="0.25" value="1">
+            <p class="slider-note">同时作用于波源与点击注波；范围 0.25×–2.00×。</p>
+          </div>
+          <div class="slider">
+            <div class="slider-top">
+              <label for="rng-freq">连续源频率</label>
+              <output id="out-freq" for="rng-freq">18</output>
+            </div>
+            <input id="rng-freq" type="range" min="8" max="60" step="2" value="18">
+            <p class="slider-note">谐波点源与平面波的相位 = sin(2π · 频率 · t / 600)（每 600 步走完「频率」个周期），范围 8–60；C = 0.40 时波长约 240 ÷ 频率 格，频率越高波纹越密。</p>
+          </div>
+          <div class="slider">
+            <div class="slider-top">
+              <label for="rng-timescale">时间倍率</label>
+              <output id="out-timescale" for="rng-timescale">1.00×</output>
+            </div>
+            <input id="rng-timescale" type="range" min="0.25" max="2" step="0.25" value="1">
+            <p class="slider-note">每帧累加推进步数，单帧最多 4 步；范围 0.25×–2.00×。</p>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-stats">
+          <h2 id="h-stats">实时统计</h2>
+          <dl class="stats" id="stats" aria-live="polite">
+            <div class="stat"><dt>时间步</dt><dd id="stat-step">0</dd></div>
+            <div class="stat is-accent"><dt>总能量 Σu²</dt><dd id="stat-energy">0.00</dd></div>
+            <div class="stat is-peak"><dt>峰值波高</dt><dd id="stat-peak">0.00</dd></div>
+            <div class="stat"><dt>活跃格数</dt><dd id="stat-active">0</dd></div>
+            <div class="stat"><dt>帧率 fps</dt><dd id="stat-fps">0</dd></div>
+            <div class="stat"><dt>帧计数</dt><dd id="stat-frames">0</dd></div>
+          </dl>
+          <div class="energy-head">
+            <h3>总能量曲线</h3>
+            <span id="energy-span">最近 0 步</span>
+          </div>
+          <svg class="energy-chart" viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="总能量随时间的折线">
+            <g class="energy-grid">
+              <line x1="0" y1="22" x2="300" y2="22"></line>
+              <line x1="0" y1="45" x2="300" y2="45"></line>
+              <line x1="0" y1="68" x2="300" y2="68"></line>
+              <line x1="0" y1="89" x2="300" y2="89"></line>
+            </g>
+            <path id="energy-area" d=""></path>
+            <polyline id="energy-line" points=""></polyline>
+          </svg>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>澜图波动实验室 · 澜图声学馆（虚构展馆）· 澄湾路 21 号声学展厅（虚构地址）</span>
+      <span>演示数据与数值均为虚构；单文件静态页面，无外部依赖。</span>
+    </div>
+  </footer>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-in">
+      <h2 id="help-title">玩法说明</h2>
+      <p>澜图波动实验室把二维波动方程放在 120 × 80 的网格上用显式差分逐步推进，每一步都按固定顺序计算：施加波源 → 更新内部格点 → 处理边界 → 交换数组 → 统计读数。平面波不用叠加，而是用左侧驱动列按正弦写入（在边界处理之后、交换之前）；谐波点源与平面波的频率按每 600 步走完「频率」个周期换算。</p>
+      <h3>操作</h3>
+      <ul>
+        <li><strong>工况预设</strong>：右侧 12 个按钮覆盖脉冲、双源、平面波、衍射、驻波、自由边界、吸收、四源、高频、障碍、强阻尼、对撞；切换时会恢复该工况的 C、阻尼与频率并清空波场。</li>
+        <li><strong>实时调节</strong>：拖动 5 个滑块即时改变波速系数、阻尼、激励幅度、连续源频率与时间倍率，无需暂停。</li>
+        <li><strong>注波</strong>：在波场上点击或按住拖动，于指针所在格点叠加一次振幅为 1.0 × 激励幅度的脉冲。</li>
+        <li><strong>快捷键</strong>：<span class="kbd">空格</span> 开始或暂停，<span class="kbd">R</span> 重置当前工况，<span class="kbd">H</span> 打开本说明，<span class="kbd">Esc</span> 关闭。</li>
+      </ul>
+      <h3>读数与规则</h3>
+      <ul>
+        <li>总能量 = 全部格点 u² 之和；峰值波高 = max|u|；活跃格数 = |u| ≥ 0.01 的格点数。</li>
+        <li>边界：固定边界四边归零；自由边界按零梯度镜像；吸收边界用一阶 Mur 条件吸收外行波，四角归零。</li>
+        <li>障碍格始终固定为 0；着色用的是「显示波高」= 波高 × 色带增益（平面波、驻波与谐波点源工况为 1×，纯脉冲工况为 6×，仅影响着色，不改变能量、峰值与活跃格数读数），再限制在 −1 到 +1 后映射到 7 档颜色。</li>
+        <li>若系统开启了「减少动态效果」，页面载入时默认暂停，按空格或「开始」即可运行。</li>
+      </ul>
+      <div class="dialog-actions">
+        <button class="btn btn-primary" id="btn-help-close" type="button">明白了</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
