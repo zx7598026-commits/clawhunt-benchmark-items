@@ -1,0 +1,27 @@
+{
+  "shop": {
+    "name": "晨雾豆浆铺",
+    "en": "CHENWU SOY MILK SHOP",
+    "tagline": "天没亮就磨好的第一碗豆浆",
+    "address": "榕巷街 7 号（虚构地址）",
+    "owner": "阿禾师傅（虚构人物）"
+  },
+  "meta": {
+    "version": "1.0.0",
+    "note": "所有商品、价格与成本均为虚构演示数据，用于经营模拟网页游戏题包。"
+  },
+  "products": [
+    { "id": "p01", "name": "现磨豆浆", "category": "豆饮", "unitCost": 1, "priceMin": 3, "priceMax": 6, "prepMin": 1, "weight": 5, "unlockRep": 0, "note": "店里的招牌，清晨现磨，出餐最快。" },
+    { "id": "p02", "name": "原味豆花", "category": "豆饮", "unitCost": 2, "priceMin": 4, "priceMax": 8, "prepMin": 2, "weight": 4, "unlockRep": 0, "note": "咸甜自选，街坊常点。" },
+    { "id": "p03", "name": "油条", "category": "面点", "unitCost": 2, "priceMin": 4, "priceMax": 8, "prepMin": 2, "weight": 4, "unlockRep": 0, "note": "现炸酥脆，配豆浆最受欢迎。" },
+    { "id": "p04", "name": "茶叶蛋", "category": "小食", "unitCost": 1, "priceMin": 2, "priceMax": 6, "prepMin": 1, "weight": 3, "unlockRep": 0, "note": "提前卤好，出餐不占灶台。" },
+    { "id": "p05", "name": "葱油拌面", "category": "面点", "unitCost": 4, "priceMin": 8, "priceMax": 14, "prepMin": 4, "weight": 3, "unlockRep": 50, "note": "口碑达到 50 后解锁，制作耗时较长。" },
+    { "id": "p06", "name": "鲜肉包", "category": "面点", "unitCost": 3, "priceMin": 6, "priceMax": 10, "prepMin": 3, "weight": 4, "unlockRep": 50, "note": "口碑达到 50 后解锁，早餐主力。" },
+    { "id": "p07", "name": "韭菜盒子", "category": "面点", "unitCost": 2, "priceMin": 5, "priceMax": 9, "prepMin": 3, "weight": 3, "unlockRep": 55, "note": "口碑达到 55 后解锁。" },
+    { "id": "p08", "name": "饭团", "category": "主食", "unitCost": 3, "priceMin": 6, "priceMax": 10, "prepMin": 2, "weight": 3, "unlockRep": 55, "note": "口碑达到 55 后解锁，适合赶时间的上班族。" },
+    { "id": "p09", "name": "米浆", "category": "豆饮", "unitCost": 1, "priceMin": 3, "priceMax": 7, "prepMin": 1, "weight": 3, "unlockRep": 60, "note": "口碑达到 60 后解锁。" },
+    { "id": "p10", "name": "豆腐脑", "category": "豆饮", "unitCost": 2, "priceMin": 4, "priceMax": 8, "prepMin": 2, "weight": 3, "unlockRep": 60, "note": "口碑达到 60 后解锁。" },
+    { "id": "p11", "name": "手抓饼", "category": "面点", "unitCost": 3, "priceMin": 6, "priceMax": 10, "prepMin": 3, "weight": 3, "unlockRep": 65, "note": "口碑达到 65 后解锁。" },
+    { "id": "p12", "name": "南瓜粥", "category": "主食", "unitCost": 2, "priceMin": 4, "priceMax": 8, "prepMin": 2, "weight": 3, "unlockRep": 70, "note": "口碑达到 70 后解锁。" }
+  ]
+}

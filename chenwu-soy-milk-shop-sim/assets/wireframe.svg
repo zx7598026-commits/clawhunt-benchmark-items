@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" width="1440" height="1040">
+  <title>晨雾豆浆铺线框：A 标题屏 / B 采购备货 / C 定价上架 / D 营业结算与图表 / E 手机竖屏</title>
+  <rect width="1440" height="1040" fill="#fbf6ec"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#2a2118">
+    <text x="40" y="44" font-size="22" font-weight="700">晨雾豆浆铺 · 网页游戏线框（1440 × 1040）</text>
+    <text x="40" y="70" font-size="13" fill="#63564a">A 标题屏 · B 采购备货 · C 定价上架 · D 营业结算 / 图表 / 日志 · E 手机竖屏</text>
+
+    <g id="frame-a" transform="translate(40,96)">
+      <rect width="660" height="340" rx="16" fill="#fffdf7" stroke="#ddcfb6" stroke-width="2"/>
+      <rect x="24" y="20" width="130" height="30" rx="8" fill="#9c4f14"/>
+      <text x="34" y="40" font-size="12" fill="#fff9f1">晨雾豆浆铺</text>
+      <text x="24" y="98" font-size="26" font-weight="700">天没亮就磨好的</text>
+      <text x="24" y="132" font-size="26" font-weight="700">第一碗豆浆</text>
+      <text x="24" y="164" font-size="12" fill="#63564a">30 天经营模拟 · 采购 → 定价 → 营业 · 目标：资金 ≥ 1500 元</text>
+      <rect x="24" y="196" width="150" height="40" rx="20" fill="#9c4f14"/>
+      <text x="56" y="221" font-size="12" fill="#fff9f1">开始新游戏</text>
+      <rect x="190" y="196" width="120" height="40" rx="20" fill="none" stroke="#9c4f14"/>
+      <text x="210" y="221" font-size="12" fill="#9c4f14">玩法说明</text>
+      <rect x="330" y="196" width="94" height="40" rx="10" fill="#f1e7d3"/>
+      <text x="342" y="221" font-size="11">难度：标准</text>
+      <text x="24" y="272" font-size="11" fill="#63564a">初始资金 200 元 · 口碑 50 · 租金 30 元/天 · 产能 180 分钟/天</text>
+      <text x="24" y="300" font-size="11" fill="#63564a">固定种子 20260101：同一种子每天事件可重放</text>
+    </g>
+
+    <g id="frame-b" transform="translate(740,96)">
+      <rect width="660" height="340" rx="16" fill="#fffdf7" stroke="#ddcfb6" stroke-width="2"/>
+      <text x="24" y="42" font-size="16" font-weight="700">状态栏与步骤条</text>
+      <text x="24" y="70" font-size="11" fill="#63564a">第 1 / 30 天 · 资金 ¥200 · 口碑 50 · ① 采购备货 → ② 定价上架 → ③ 营业结算</text>
+      <rect x="24" y="88" width="612" height="44" rx="10" fill="#f1e7d3"/>
+      <text x="38" y="115" font-size="11">今日事件：早高峰（客流 130% · 额外成本 ¥0）</text>
+      <rect x="24" y="146" width="612" height="140" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="172" font-size="12" font-weight="700">① 采购备货（预算 = 当前资金）</text>
+      <rect x="38" y="188" width="140" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="186" y="188" width="60" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="254" y="188" width="60" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="322" y="188" width="80" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="410" y="188" width="80" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="38" y="220" width="140" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="186" y="220" width="60" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="254" y="220" width="60" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="322" y="220" width="80" height="24" rx="6" fill="#fffdf7"/>
+      <rect x="410" y="220" width="80" height="24" rx="6" fill="#fffdf7"/>
+      <text x="510" y="204" font-size="10">合计 ¥123</text>
+      <text x="510" y="236" font-size="10">剩余 ¥77</text>
+      <rect x="24" y="298" width="140" height="30" rx="15" fill="#9c4f14"/>
+      <text x="42" y="318" font-size="11" fill="#fff9f1">下一步：定价</text>
+    </g>
+
+    <g id="frame-c" transform="translate(40,508)">
+      <rect width="660" height="480" rx="16" fill="#fffdf7" stroke="#ddcfb6" stroke-width="2"/>
+      <text x="24" y="40" font-size="16" font-weight="700">② 定价上架</text>
+      <rect x="24" y="58" width="612" height="200" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="84" font-size="11">商品名 · 单位成本 · 上架复选 · 价格滑块/数字（范围受限）</text>
+      <text x="38" y="110" font-size="11">现磨豆浆  成本 ¥1   价格 3–6 元   上架 ✓   定价 3 元   吸引力 120%</text>
+      <text x="38" y="136" font-size="11">原味豆花  成本 ¥2   价格 4–8 元   上架 ✓   定价 4 元   吸引力 120%</text>
+      <text x="38" y="162" font-size="11">油条      成本 ¥2   价格 4–8 元   上架 ✓   定价 4 元   吸引力 120%</text>
+      <text x="38" y="188" font-size="11">未解锁商品：显示「口碑达到 55 解锁」</text>
+      <rect x="24" y="272" width="612" height="150" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="300" font-size="11">提示区：至少上架 1 个商品才能营业；价格越接近上限吸引力越低</text>
+      <rect x="24" y="432" width="160" height="32" rx="16" fill="#9c4f14"/>
+      <text x="44" y="452" font-size="11" fill="#fff9f1">开始营业结算</text>
+    </g>
+
+    <g id="frame-d" transform="translate(740,508)">
+      <rect width="660" height="480" rx="16" fill="#fffdf7" stroke="#ddcfb6" stroke-width="2"/>
+      <text x="24" y="40" font-size="16" font-weight="700">③ 营业结算 · 图表 · 日志</text>
+      <rect x="24" y="56" width="612" height="140" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="82" font-size="11">结算明细：顾客 52 · 营收 ¥259 · 采购 ¥123 · 租金 ¥30 · 事件成本 ¥0 · 利润 ¥106</text>
+      <text x="38" y="108" font-size="11">销量表：商品 / 潜在需求 / 销量 / 营收 / 缺货提示</text>
+      <text x="38" y="134" font-size="11">口碑：+1 → 51（无缺货）</text>
+      <text x="38" y="160" font-size="11">资金：¥306</text>
+      <rect x="24" y="212" width="298" height="146" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="238" font-size="11">折线图：资金走势（SVG）</text>
+      <polyline points="40,330 90,310 140,300 190,296" fill="none" stroke="#9c4f14" stroke-width="3"/>
+      <rect x="338" y="212" width="298" height="146" rx="12" fill="#f1e7d3"/>
+      <text x="352" y="238" font-size="11">柱状图：每日销量（SVG）</text>
+      <rect x="360" y="310" width="26" height="30" fill="#2f6f5e"/>
+      <rect x="400" y="300" width="26" height="40" fill="#2f6f5e"/>
+      <rect x="440" y="316" width="26" height="24" fill="#2f6f5e"/>
+      <rect x="24" y="374" width="612" height="64" rx="12" fill="#f1e7d3"/>
+      <text x="38" y="400" font-size="11">经营流水日志：第 1 天 · 早高峰 · 客流 52 · 营收 ¥259 · 利润 ¥106 · 资金 ¥306</text>
+      <rect x="24" y="446" width="140" height="28" rx="14" fill="#9c4f14"/>
+      <text x="50" y="465" font-size="11" fill="#fff9f1">下一天 →</text>
+    </g>
+  </g>
+</svg>

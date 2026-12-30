@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "scheduleFormula": "eventIndex = (day * 5 + seed) % events.length",
+    "defaultSeed": 20260101,
+    "note": "事件按固定公式与固定种子排期，同一种子下每天的事件完全可重放。"
+  },
+  "events": [
+    { "id": "e01", "name": "晴天", "footfallPct": 110, "extraCost": 0, "repBonus": 0, "note": "天气晴好，出门吃早餐的人多一点。" },
+    { "id": "e02", "name": "小雨", "footfallPct": 85, "extraCost": 0, "repBonus": 0, "note": "小雨淅沥，街上的行人变少了。" },
+    { "id": "e03", "name": "早高峰", "footfallPct": 130, "extraCost": 0, "repBonus": 0, "note": "附近写字楼上班族集中出门，客流上涨 30%。" },
+    { "id": "e04", "name": "周末集市", "footfallPct": 125, "extraCost": 0, "repBonus": 0, "note": "街角有周末集市，客流上涨 25%。" },
+    { "id": "e05", "name": "学校放假", "footfallPct": 75, "extraCost": 0, "repBonus": 0, "note": "附近学校放假，学生客流减少。" },
+    { "id": "e06", "name": "网红探店", "footfallPct": 140, "extraCost": 0, "repBonus": 3, "note": "探店视频小火一把，客流上涨 40%，当日口碑额外 +3。" },
+    { "id": "e07", "name": "食安抽检", "footfallPct": 100, "extraCost": 15, "repBonus": 0, "note": "临时抽检，需要支付 15 元检测费。" },
+    { "id": "e08", "name": "原料涨价", "footfallPct": 100, "extraCost": 10, "repBonus": 0, "note": "豆子与面粉进价波动，当日额外成本 10 元。" },
+    { "id": "e09", "name": "台风预警", "footfallPct": 65, "extraCost": 0, "repBonus": 0, "note": "台风预警，街上行人稀少。" },
+    { "id": "e10", "name": "社区团购日", "footfallPct": 120, "extraCost": 5, "repBonus": 0, "note": "社区团购带来团客，客流转好，但需分摊 5 元物料。" },
+    { "id": "e11", "name": "设备维修", "footfallPct": 100, "extraCost": 20, "repBonus": 0, "note": "磨浆机临时维修，当日额外成本 20 元。" },
+    { "id": "e12", "name": "平常一天", "footfallPct": 100, "extraCost": 0, "repBonus": 0, "note": "没有特别的事，客流按常规计算。" }
+  ]
+}

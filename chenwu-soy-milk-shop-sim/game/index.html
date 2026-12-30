@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>晨雾豆浆铺 · 街角早餐店经营模拟（虚构演示）</title>
+  <meta name="description" content="晨雾豆浆铺 CHENWU SOY MILK SHOP：一款 30 天街角早餐店经营模拟网页游戏（虚构演示）。采购备货、定价上架、营业结算，应对随机事件，冲刺目标资金。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="44" height="44" rx="12" class="bm-bg"></rect>
+          <circle cx="34" cy="13" r="6" class="bm-sun"></circle>
+          <path d="M10 24 H38 Q36 38 24 40 Q12 38 10 24 Z" class="bm-bowl"></path>
+          <path d="M17 18 Q15 13 18 9 M24 18 Q22 12 25 8 M31 18 Q29 13 32 9" class="bm-steam"></path>
+        </svg>
+        <span class="brand-text">
+          <strong>晨雾豆浆铺</strong>
+          <small>CHENWU SOY MILK SHOP</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button id="btn-help" class="btn-quiet" type="button" aria-haspopup="dialog">玩法说明</button>
+        <button id="btn-theme" class="btn-quiet" type="button" aria-pressed="false" aria-label="切换深浅主题">深色</button>
+      </div>
+      <p id="phase-announce" class="sr-only" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 标题屏 -->
+    <section id="screen-title" class="screen wrap" aria-labelledby="game-title">
+      <div class="title-layout">
+        <div class="title-copy">
+          <p class="kicker">街角早餐店经营模拟 · 30 天挑战（虚构演示）</p>
+          <h1 id="game-title">晨雾豆浆铺：天没亮就磨好的第一碗豆浆</h1>
+          <p class="lead">你接手了榕巷街角的一间豆浆铺。每天按「采购备货 → 定价上架 → 营业结算」三步经营：备好原料、定好卖价、应对天气与街区事件，在 30 天内把资金做到目标线以上。</p>
+          <div class="title-controls">
+            <div class="field field-inline">
+              <label for="sel-difficulty">选择难度</label>
+              <select id="sel-difficulty"></select>
+            </div>
+            <button id="btn-start" class="btn btn-primary" type="button">开始新游戏</button>
+            <button id="btn-rules" class="btn btn-ghost" type="button">查看规则</button>
+          </div>
+          <p id="title-difficulty-note" class="muted small">标准模式：初始资金 ¥200 · 初始口碑 50 · 目标资金 ¥1500。</p>
+          <ul class="title-facts">
+            <li><strong>12</strong> 款早餐商品（随口碑解锁）</li>
+            <li><strong>12</strong> 种街区随机事件（固定种子可重放）</li>
+            <li><strong>3</strong> 个经营阶段 · 每阶段实时反馈</li>
+          </ul>
+          <div class="title-art">
+            <svg viewBox="0 0 460 200" role="img" aria-label="晨雾中的豆浆铺插画：蒸笼热气、街灯与第一缕晨光">
+              <rect x="10" y="10" width="440" height="180" rx="18" class="art-sky"></rect>
+              <circle cx="366" cy="58" r="30" class="art-sun"></circle>
+              <path d="M10 150 Q110 128 210 150 T410 150 L450 150 V190 H10 Z" class="art-street"></path>
+              <rect x="64" y="82" width="150" height="88" rx="10" class="art-shop"></rect>
+              <path d="M54 82 L139 52 L224 82 Z" class="art-awning"></path>
+              <rect x="86" y="112" width="106" height="28" rx="6" class="art-window"></rect>
+              <path d="M104 138 V166 M174 138 V166" class="art-post"></path>
+              <path d="M118 104 Q110 88 122 76 M142 104 Q134 86 146 74 M166 104 Q158 88 170 76" class="art-steam"></path>
+              <circle cx="260" cy="72" r="5" class="art-lantern"></circle>
+              <path d="M260 72 V166" class="art-lamp-post"></path>
+              <path d="M286 166 Q296 156 306 166 T326 166 T346 166" class="art-wave"></path>
+              <text x="264" y="150" class="art-caption">榕巷街 7 号 · 清晨 5:30</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 游戏主屏 -->
+    <section id="screen-game" class="screen wrap" aria-labelledby="game-hud-title" hidden>
+      <h2 id="game-hud-title" class="sr-only">经营主界面</h2>
+
+      <div class="hud" aria-label="经营状态">
+        <div class="hud-card">
+          <span class="hud-label">天数</span>
+          <strong id="day-label" class="hud-value">第 1 / 30 天</strong>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">资金</span>
+          <strong id="cash-label" class="hud-value">¥200</strong>
+        </div>
+        <div class="hud-card hud-rep">
+          <span class="hud-label">口碑</span>
+          <strong id="rep-label" class="hud-value">50 / 100</strong>
+          <progress id="rep-progress" class="rep-progress" max="100" value="50" aria-label="口碑进度"></progress>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">今日目标</span>
+          <strong id="goal-label" class="hud-value">¥1500</strong>
+        </div>
+      </div>
+
+      <ol class="stepper" aria-label="每日经营步骤">
+        <li id="step-purchase" class="step" aria-current="step">① 采购备货</li>
+        <li id="step-pricing" class="step">② 定价上架</li>
+        <li id="step-settle" class="step">③ 营业结算</li>
+      </ol>
+
+      <div id="event-banner" class="event-banner" aria-live="polite">
+        <span class="event-tag">今日事件</span>
+        <strong id="event-name">早高峰</strong>
+        <span id="event-effect">客流 130% · 额外成本 ¥0</span>
+        <p id="event-note" class="muted small"></p>
+      </div>
+
+      <!-- ① 采购 -->
+      <section id="phase-purchase" class="phase-panel" aria-labelledby="purchase-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="purchase-title">① 采购备货</h2>
+            <p class="muted small">按今天的预算采购备货，未卖完的备货会在当天结算后清零。</p>
+          </div>
+          <div class="panel-totals">
+            <span>采购合计 <strong id="purchase-total">¥0</strong></span>
+            <span>剩余资金 <strong id="purchase-remaining">¥200</strong></span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th scope="col">商品</th><th scope="col">单位成本</th><th scope="col">备货数量（0–30）</th><th scope="col">小计</th></tr>
+            </thead>
+            <tbody id="purchase-body"></tbody>
+          </table>
+        </div>
+        <p id="purchase-hint" class="phase-hint" aria-live="polite"></p>
+        <div class="phase-actions">
+          <button id="btn-to-price" class="btn btn-primary" type="button">确认采购，下一步：定价上架</button>
+        </div>
+      </section>
+
+      <!-- ② 定价 -->
+      <section id="phase-pricing" class="phase-panel" aria-labelledby="pricing-title" hidden>
+        <div class="panel-head">
+          <div>
+            <h2 id="pricing-title">② 定价上架</h2>
+            <p class="muted small">价格必须在允许区间内；定得越接近上限，价格吸引力越低。</p>
+          </div>
+          <div class="panel-totals">
+            <span>已上架 <strong id="onsale-count">0</strong> 款</span>
+            <span>总库存 <strong id="stock-count">0</strong> 份</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th scope="col">上架</th><th scope="col">商品</th><th scope="col">成本</th><th scope="col">售价（元）</th><th scope="col">价格吸引力</th><th scope="col">库存</th></tr>
+            </thead>
+            <tbody id="pricing-body"></tbody>
+          </table>
+        </div>
+        <p id="pricing-hint" class="phase-hint" aria-live="polite"></p>
+        <div class="phase-actions">
+          <button id="btn-to-settle" class="btn btn-primary" type="button">开始营业结算</button>
+        </div>
+      </section>
+
+      <!-- ③ 结算 -->
+      <section id="phase-settle" class="phase-panel" aria-labelledby="settle-title" hidden>
+        <div class="panel-head">
+          <div>
+            <h2 id="settle-title">③ 营业结算</h2>
+            <p class="muted small">按今天的客流、价格吸引力与 180 分钟产能计算销量与利润。</p>
+          </div>
+          <div class="panel-totals">
+            <span>今日利润 <strong id="settle-profit">¥0</strong></span>
+            <span>结算后资金 <strong id="settle-cash">¥200</strong></span>
+          </div>
+        </div>
+        <ul id="settle-summary" class="settle-summary" aria-live="polite"></ul>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th scope="col">商品</th><th scope="col">潜在需求</th><th scope="col">销量</th><th scope="col">营收</th><th scope="col">状态</th></tr>
+            </thead>
+            <tbody id="settle-body"></tbody>
+          </table>
+        </div>
+        <p id="settle-hint" class="phase-hint" aria-live="polite"></p>
+        <div class="phase-actions">
+          <button id="btn-next-day" class="btn btn-primary" type="button">下一天 →</button>
+        </div>
+      </section>
+
+      <div class="dash-grid">
+        <figure class="chart-card">
+          <figcaption><h3>资金走势</h3><span class="muted small">每日结算后的资金（元）</span></figcaption>
+          <div id="chart-cash" class="chart-box" role="img" aria-label="资金走势折线图"></div>
+        </figure>
+        <figure class="chart-card">
+          <figcaption><h3>每日销量</h3><span class="muted small">当天售出的总份数</span></figcaption>
+          <div id="chart-sales" class="chart-box" role="img" aria-label="每日销量柱状图"></div>
+        </figure>
+        <section class="log-card" aria-labelledby="log-title">
+          <h3 id="log-title">经营流水日志</h3>
+          <ul id="log-list" class="log-list"></ul>
+          <p id="log-empty" class="muted small">还没有经营记录，完成第 1 天营业后这里会出现流水。</p>
+        </section>
+      </div>
+    </section>
+
+    <!-- 结束屏 -->
+    <section id="screen-end" class="screen wrap" aria-labelledby="end-title" hidden>
+      <div class="end-card">
+        <p class="kicker">30 天经营总结</p>
+        <p id="end-grade" class="end-grade">A</p>
+        <h2 id="end-title">口碑名店</h2>
+        <p id="end-reason" class="lead"></p>
+        <dl id="end-stats" class="end-stats"></dl>
+        <div class="end-actions">
+          <button id="btn-restart" class="btn btn-primary" type="button">再来一局</button>
+          <button id="btn-end-rules" class="btn btn-ghost" type="button">查看规则</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>晨雾豆浆铺 · CHENWU SOY MILK SHOP</strong>
+        <p class="muted small">本页面为虚构品牌（晨雾豆浆铺）的演示经营游戏，店名、人物、商品、价格与事件均为虚构演示信息，不构成任何真实经营建议。</p>
+      </div>
+      <div class="footer-meta">
+        <p class="small">代码 MIT License · 文档与素材 CC-BY-4.0</p>
+        <p class="muted small">© 2026 Chenwu Soy Milk Shop Demo Item</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 帮助弹窗 -->
+  <div id="help-dialog" class="dialog-overlay" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <h2 id="help-title">玩法说明</h2>
+        <button id="btn-help-close" class="btn-quiet" type="button" aria-label="关闭玩法说明">关闭</button>
+      </div>
+      <div class="dialog-body">
+        <h3>目标</h3>
+        <p>在 30 天内把资金做到目标线以上（标准模式目标 ¥1500）。评级按「最终资金 ÷ 目标」判定：≥1.6 为 S，≥1.2 为 A，≥1.0 为 B，否则 C；第 30 天前资金为负则破产。</p>
+        <h3>每日三阶段</h3>
+        <ol>
+          <li><strong>采购备货</strong>：用当天资金购买各商品库存（单款最多 30 份）；未售出的备货当天清零。</li>
+          <li><strong>定价上架</strong>：勾选上架并把价格设在允许区间内；价格越接近上限，吸引力越低（最低价 120%，最高价 60%）。</li>
+          <li><strong>营业结算</strong>：系统按事件、口碑与价格计算客流、潜在需求、销量、营收、成本与利润。</li>
+        </ol>
+        <h3>公式（整数运算，可手算）</h3>
+        <ul>
+          <li>当天事件：事件序号 =（天数 × 5 + 种子）% 12；默认种子 20260101。</li>
+          <li>客流 = floor(40 × 事件客流% ÷ 100 × (50 + 口碑) ÷ 100)。</li>
+          <li>潜在需求 = floor(客流 × 商品权重 ÷ 上架总权重 × 吸引力% ÷ 100)。</li>
+          <li>产能 180 分钟：按商品编号顺序，每款可制作 = floor(剩余产能 ÷ 制作耗时)，销量 = min(库存, 潜在需求, 可制作)。</li>
+          <li>利润 = 营收 − 租金 ¥30 − 事件额外成本 − 当日采购成本。</li>
+          <li>口碑：无上架商品 −1；任一商品缺货（库存 &lt; 潜在需求）−2；否则有销量 +1；再叠加事件口碑奖励，钳制在 0–100。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

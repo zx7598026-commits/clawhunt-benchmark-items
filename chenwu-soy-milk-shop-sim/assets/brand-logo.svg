@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" role="img" aria-label="晨雾豆浆铺标志：一碗冒着热气的豆浆与晨雾太阳">
+  <title>晨雾豆浆铺 CHENWU SOY MILK SHOP</title>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="#9c4f14"/>
+  <circle cx="46" cy="18" r="8" fill="#fff9f1" opacity="0.9"/>
+  <path d="M14 32 H50 Q48 50 32 52 Q16 50 14 32 Z" fill="#fff9f1"/>
+  <path d="M20 32 Q32 38 44 32" fill="none" stroke="#9c4f14" stroke-width="2"/>
+  <path d="M23 24 Q21 18 25 13 M32 24 Q30 17 34 12 M41 24 Q39 18 43 13" fill="none" stroke="#fff9f1" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="78" y="31" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#2a2118">晨雾豆浆铺</text>
+  <text x="79" y="49" font-family="Consolas, monospace" font-size="10" letter-spacing="2" fill="#63564a">CHENWU SOY MILK SHOP</text>
+</svg>

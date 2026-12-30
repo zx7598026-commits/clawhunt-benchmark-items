@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "note": "晨雾豆浆铺数值规则（全部整数运算，结果可手算复现）。",
+  "dayCount": 30,
+  "baseCustomers": 40,
+  "rentPerDay": 30,
+  "capacityMinutes": 180,
+  "repMin": 0,
+  "repMax": 100,
+  "repStart": 50,
+  "repGoodDelta": 1,
+  "repStockoutDelta": -2,
+  "repIdleDelta": -1,
+  "appealMinPct": 120,
+  "appealMaxPct": 60,
+  "maxBuyPerProduct": 30,
+  "defaultSeed": 20260101,
+  "difficulties": {
+    "easy": { "name": "轻松模式", "startCash": 300, "goal": 1200, "startRep": 55 },
+    "standard": { "name": "标准模式", "startCash": 200, "goal": 1500, "startRep": 50 },
+    "hard": { "name": "挑战模式", "startCash": 150, "goal": 1800, "startRep": 45 }
+  },
+  "defaultDifficulty": "standard",
+  "ratings": [
+    { "grade": "S", "title": "街坊传奇", "ratioMin": 1.6 },
+    { "grade": "A", "title": "口碑名店", "ratioMin": 1.2 },
+    { "grade": "B", "title": "站稳脚跟", "ratioMin": 1.0 },
+    { "grade": "C", "title": "勉强糊口", "ratioMin": 0 }
+  ],
+  "formulas": {
+    "eventIndex": "(day * 5 + seed) % 12",
+    "customers": "floor(baseCustomers * event.footfallPct / 100 * (50 + rep) / 100)",
+    "appealPct": "round(120 - 60 * (price - priceMin) / (priceMax - priceMin))",
+    "potentialDemand": "floor(customers * weight / totalWeight * appealPct / 100)",
+    "production": "按商品 id 顺序，每款可制作份数 = floor(剩余产能分钟 / prepMin)，销量 = min(库存, 潜在需求, 可制作份数)",
+    "revenue": "sum(sold * price)",
+    "dayProfit": "revenue - rentPerDay - event.extraCost - 当日采购成本",
+    "cashEnd": "cashStart - 当日采购成本 + revenue - rentPerDay - event.extraCost",
+    "repChange": "无上架商品：-1；任一商品潜在需求 > 库存：-2；否则有销量：+1；再叠加事件 repBonus，并钳制在 [0,100]",
+    "rating": "比率 = 最终资金 / goal；比率 ≥ 1.6 为 S，≥ 1.2 为 A，≥ 1.0 为 B，否则 C；第 30 天前资金 < 0 立即破产（输）"
+  },
+  "spoilage": "当日未售出的备货在结算后清零（早餐讲究新鲜，不支持跨天库存）。"
+}
