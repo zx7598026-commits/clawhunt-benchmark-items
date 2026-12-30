@@ -1,0 +1,103 @@
+{
+  "brand": {
+    "name": "星屑剧场",
+    "en": "STARDUST THEATER",
+    "tagline": "把一束光，拆成会呼吸的星屑",
+    "studio": "微光粒子工作室（虚构团队）",
+    "note": "所有场景、预设与数值均为虚构演示数据，用于 SVG 粒子效果交互题包。"
+  },
+  "meta": {
+    "version": "1.0.0",
+    "defaultScene": "s01",
+    "defaultCount": 60,
+    "countMin": 20,
+    "countMax": 300,
+    "countStep": 10
+  },
+  "scenes": [
+    {
+      "id": "s01", "name": "萤火夜航", "behavior": "drift", "count": 60,
+      "speedMin": 0.4, "speedMax": 1.2, "gravity": 0, "wind": 0.004, "drag": 0.995, "life": 9999,
+      "sizeMin": 2.0, "sizeMax": 5.0, "colors": ["warm", "accent2", "accent"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "缓慢飘浮的萤火粒子，像夏夜里提着小灯散步。"
+    },
+    {
+      "id": "s02", "name": "流星坠落", "behavior": "fall", "count": 80,
+      "speedMin": 2.0, "speedMax": 5.0, "gravity": 0.05, "wind": 0.01, "drag": 0.995, "life": 9999,
+      "sizeMin": 1.5, "sizeMax": 3.5, "colors": ["warm", "accent", "cool"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "从顶部斜落的流星群，重力让它们越落越快。"
+    },
+    {
+      "id": "s03", "name": "节拍喷泉", "behavior": "fountain", "count": 100,
+      "speedMin": 3.0, "speedMax": 7.0, "gravity": 0.16, "wind": 0, "drag": 0.995, "life": 140,
+      "sizeMin": 2.0, "sizeMax": 4.5, "colors": ["accent2", "accent", "warm"], "boundary": "respawn",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "从舞台底部中央喷出的粒子泉，落回后重新出发。"
+    },
+    {
+      "id": "s04", "name": "星环轨道", "behavior": "orbit", "count": 90,
+      "speedMin": 1.0, "speedMax": 2.2, "gravity": 0, "wind": 0, "drag": 1.0, "life": 9999,
+      "sizeMin": 1.5, "sizeMax": 3.5, "colors": ["warm", "cool", "accent2"], "boundary": "wrap",
+      "orbitRadiusMin": 120, "orbitRadiusMax": 260,
+      "description": "沿同心圆切向奔跑的星环，没有重力也没有风。"
+    },
+    {
+      "id": "s05", "name": "涟漪回声", "behavior": "ripple", "count": 70,
+      "speedMin": 2.0, "speedMax": 6.0, "gravity": 0, "wind": 0, "drag": 0.97, "life": 150,
+      "sizeMin": 2.0, "sizeMax": 4.0, "colors": ["accent2", "cool"], "boundary": "respawn",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "从舞台中心向外扩散的涟漪，阻尼让它们逐渐停下。"
+    },
+    {
+      "id": "s06", "name": "极光绸带", "behavior": "drift", "count": 120,
+      "speedMin": 0.5, "speedMax": 1.5, "gravity": 0, "wind": 0.012, "drag": 0.998, "life": 9999,
+      "sizeMin": 2.0, "sizeMax": 5.0, "colors": ["accent2", "cool", "warm"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "被同一阵夜风托起的极光颗粒，整体向一侧流动。"
+    },
+    {
+      "id": "s07", "name": "樱花飘落", "behavior": "fall", "count": 70,
+      "speedMin": 0.8, "speedMax": 2.2, "gravity": 0.02, "wind": 0.02, "drag": 0.99, "life": 9999,
+      "sizeMin": 2.5, "sizeMax": 5.0, "colors": ["accent", "cool", "warm"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "被侧风吹斜的樱花瓣，慢慢飘过整座舞台。"
+    },
+    {
+      "id": "s08", "name": "金粉旋涡", "behavior": "orbit", "count": 80,
+      "speedMin": 1.4, "speedMax": 2.8, "gravity": 0, "wind": 0, "drag": 0.999, "life": 9999,
+      "sizeMin": 1.5, "sizeMax": 3.0, "colors": ["warm", "accent"], "boundary": "wrap",
+      "orbitRadiusMin": 80, "orbitRadiusMax": 200,
+      "description": "更靠近中心的快速金粉环，适合做倒计时背景。"
+    },
+    {
+      "id": "s09", "name": "霓虹爆点", "behavior": "burst", "count": 60,
+      "speedMin": 2.0, "speedMax": 5.0, "gravity": 0.01, "wind": 0, "drag": 0.985, "life": 120,
+      "sizeMin": 2.0, "sizeMax": 4.5, "colors": ["accent", "cool", "accent2"], "boundary": "respawn",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "从舞台中心不断绽开的霓虹火花，寿命结束后重开。"
+    },
+    {
+      "id": "s10", "name": "深海气泡", "behavior": "drift", "count": 50,
+      "speedMin": 0.3, "speedMax": 0.9, "gravity": -0.02, "wind": 0.002, "drag": 0.995, "life": 9999,
+      "sizeMin": 2.0, "sizeMax": 5.0, "colors": ["accent2", "cool"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "负重力让粒子缓缓上浮，像深海里的气泡。"
+    },
+    {
+      "id": "s11", "name": "纸屑庆典", "behavior": "burst", "count": 90,
+      "speedMin": 1.5, "speedMax": 4.0, "gravity": 0.08, "wind": 0.015, "drag": 0.99, "life": 180,
+      "sizeMin": 1.5, "sizeMax": 3.5, "colors": ["warm", "accent", "accent2"], "boundary": "respawn",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "带重力和侧风的彩色纸屑，从中心爆开再落下。"
+    },
+    {
+      "id": "s12", "name": "星尘微风", "behavior": "drift", "count": 140,
+      "speedMin": 0.2, "speedMax": 0.8, "gravity": 0, "wind": 0.006, "drag": 0.997, "life": 9999,
+      "sizeMin": 1.0, "sizeMax": 2.5, "colors": ["cool", "accent2", "warm"], "boundary": "wrap",
+      "orbitRadiusMin": 0, "orbitRadiusMax": 0,
+      "description": "细小的星尘在微风里慢慢游动，粒子数量最多。"
+    }
+  ]
+}

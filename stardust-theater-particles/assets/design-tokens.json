@@ -1,0 +1,47 @@
+{
+  "name": "星屑剧场 · 设计变量",
+  "version": "1.0.0",
+  "description": "浅色 / 深色各 14 个语义色、字体栈、圆角、版心、断点与触控尺寸；stage/styles.css 的变量逐项与它对应。",
+  "light": {
+    "bg": "#f7f4fb",
+    "surface": "#ffffff",
+    "surface2": "#ece7f7",
+    "ink": "#1a1830",
+    "muted": "#55527a",
+    "line": "#d5cfe8",
+    "accent": "#c13b20",
+    "accentInk": "#fff7f4",
+    "accent2": "#0e7d6d",
+    "accent2Ink": "#f2fffb",
+    "warm": "#9a6300",
+    "cool": "#6a4bd1",
+    "ok": "#1f7a4d",
+    "warn": "#b3333f"
+  },
+  "dark": {
+    "bg": "#070b1c",
+    "surface": "#0e142c",
+    "surface2": "#161f3e",
+    "ink": "#f2f5ff",
+    "muted": "#a4b0d0",
+    "line": "#2a3760",
+    "accent": "#ff7a59",
+    "accentInk": "#1e0a05",
+    "accent2": "#57e3c6",
+    "accent2Ink": "#04241e",
+    "warm": "#ffd166",
+    "cool": "#b28dff",
+    "ok": "#66e08f",
+    "warn": "#ff7a8a"
+  },
+  "font": {
+    "sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "radius": 18,
+  "radiusSm": 10,
+  "wrap": 1240,
+  "breakpoints": [1024, 900, 640],
+  "tap": 44,
+  "shadow": "0 16px 40px rgba(7, 11, 28, 0.35)"
+}

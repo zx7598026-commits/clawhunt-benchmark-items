@@ -1,0 +1,75 @@
+{
+  "version": "1.0.0",
+  "note": "星屑剧场确定性粒子规则：固定种子 LCG 生成初值，固定公式逐帧更新，所有数值可复算。",
+  "world": { "width": 1000, "height": 600, "centerX": 500, "centerY": 300 },
+  "lcg": {
+    "a": 1664525,
+    "c": 1013904223,
+    "m": 4294967296,
+    "seed": 20260101,
+    "drawsPerParticle": 6,
+    "formula": "next = (a * state + c) mod m；u = next / m；每颗粒子按顺序消费 6 个 u：u1 x、u2 y、u3 角度、u4 速度、u5 大小、u6 颜色索引"
+  },
+  "frame": {
+    "tickHz": 60,
+    "maxStepsPerFrame": 3,
+    "note": "动画用 requestAnimationFrame 驱动，按固定 60Hz 步长累计；每个 tick 执行一次物理更新并让帧计数 +1。"
+  },
+  "integration": {
+    "vx": "(vx + wind) * drag",
+    "vy": "(vy + gravity) * drag",
+    "x": "x + vx * speedMul",
+    "y": "y + vy * speedMul",
+    "age": "age + 1",
+    "wrap": "boundary=wrap 时：x = ((x % 1000) + 1000) % 1000；y = ((y % 600) + 600) % 600",
+    "respawn": "boundary=respawn 且 age >= life 时：按该场景 behavior 的出生点重新生成角度、速度、大小与颜色，age 归零；这 6 个随机数继续从当前 LCG 状态取"
+  },
+  "behaviors": {
+    "drift": "x = u1 * 1000，y = u2 * 600；角度 = u3 * 2π；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "fall": "x = u1 * 1000，y = u2 * 600；角度 = π/2 + (u3 - 0.5) * 0.6；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "burst": "起点 = 舞台中心 (500, 300)；角度 = u3 * 2π；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "ripple": "起点 = 舞台中心 (500, 300)；角度 = u3 * 2π；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "orbit": "位置角 = u3 * 2π；半径 = orbitRadiusMin + u1 * (orbitRadiusMax - orbitRadiusMin)；x = 500 + cos(位置角) * 半径，y = 300 + sin(位置角) * 半径；速度方向 = 位置角 + π/2；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "fountain": "起点 x = 500 + (u1 - 0.5) * 80，y = 560；角度 = -π/2 + (u3 - 0.5) * 0.6；速度 = speedMin + u4 * (speedMax - speedMin)",
+    "size": "半径 r = sizeMin + u5 * (sizeMax - sizeMin)",
+    "color": "colors[floor(u6 * colors.length)]",
+    "velocity": "vx = cos(角度) * 速度；vy = sin(角度) * 速度"
+  },
+  "interaction": {
+    "burstCount": 24,
+    "burstSpeedMin": 1.5,
+    "burstSpeedMax": 4.5,
+    "burstLife": 80,
+    "note": "在舞台上点击或拖动时，以指针位置为中心追加 24 颗临时爆发粒子，寿命 80 tick 后移除；临时粒子同样遵守风、重力与阻尼。"
+  },
+  "stats": {
+    "count": "当前粒子总数 = 常驻粒子数 + 尚未消散的爆发粒子数",
+    "averageSpeed": "mean(hypot(vx, vy))，保留 2 位小数，单位 px/tick",
+    "kinetic": "Σ 0.5 * (r * sizeMul / 10) * (vx² + vy²)，保留 2 位小数",
+    "fps": "最近 1000ms 内完成的 requestAnimationFrame 帧数；暂停或页面隐藏时显示 0",
+    "frameCount": "已执行的物理 tick 数（暂停不计）",
+    "unit": "动能单位为「动能单位」，速度单位为「px/tick」"
+  },
+  "limits": {
+    "countMin": 20,
+    "countMax": 300,
+    "countStep": 10,
+    "speedMulMin": 0.25,
+    "speedMulMax": 2.5,
+    "speedMulStep": 0.25,
+    "speedMulDefault": 1,
+    "windMin": -0.3,
+    "windMax": 0.3,
+    "windStep": 0.05,
+    "gravityMin": -0.4,
+    "gravityMax": 0.6,
+    "gravityStep": 0.05,
+    "dragMin": 0.9,
+    "dragMax": 1.0,
+    "dragStep": 0.01,
+    "sizeMulMin": 0.5,
+    "sizeMulMax": 2.0,
+    "sizeMulStep": 0.1,
+    "sizeMulDefault": 1
+  }
+}

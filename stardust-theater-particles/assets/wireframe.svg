@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" width="1440" height="1040">
+  <title>星屑剧场线框图：A 桌面舞台与侧栏 / B 预设与调节 / C 统计与帮助 / D 手机竖屏</title>
+  <rect width="1440" height="1040" fill="#070b1c"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#f2f5ff">
+    <text x="40" y="44" font-size="22" font-weight="700">星屑剧场 · SVG 粒子舞台线框（1440 × 1040）</text>
+    <text x="40" y="70" font-size="13" fill="#a4b0d0">A 桌面舞台与侧栏 · B 预设与调节 · C 统计与帮助弹窗 · D 手机竖屏</text>
+
+    <g id="frame-a" transform="translate(40,96)">
+      <rect width="840" height="520" rx="18" fill="#0e142c" stroke="#2a3760" stroke-width="2"/>
+      <text x="24" y="38" font-size="12" fill="#a4b0d0">页头：星屑剧场 · 主题切换 · 玩法说明</text>
+      <text x="24" y="72" font-size="18" font-weight="700">把一束光，拆成会呼吸的星屑</text>
+      <rect x="24" y="92" width="560" height="390" rx="14" fill="#070b1c" stroke="#2a3760" stroke-width="2"/>
+      <circle cx="180" cy="210" r="4" fill="#ffd166"/>
+      <circle cx="260" cy="280" r="3" fill="#57e3c6"/>
+      <circle cx="360" cy="180" r="5" fill="#ff7a59"/>
+      <circle cx="440" cy="330" r="3.5" fill="#b28dff"/>
+      <circle cx="320" cy="390" r="2.6" fill="#ffd166"/>
+      <circle cx="480" cy="240" r="3" fill="#57e3c6"/>
+      <circle cx="130" cy="340" r="2.4" fill="#b28dff"/>
+      <circle cx="400" cy="430" r="2.8" fill="#ff7a59"/>
+      <circle cx="540" cy="160" r="2.2" fill="#ffd166"></circle>
+      <circle cx="500" cy="420" r="3" fill="#57e3c6"></circle>
+      <circle cx="220" cy="440" r="2.4" fill="#ff7a59"></circle>
+      <text x="34" y="118" font-size="10" fill="#a4b0d0">SVG viewBox 0 0 1000 600 · 每颗粒子一个 &lt;circle&gt;</text>
+      <text x="200" y="468" font-size="10" fill="#a4b0d0">点击 / 拖动舞台触发 24 颗爆发粒子</text>
+      <rect x="600" y="92" width="216" height="390" rx="14" fill="#161f3e"/>
+      <text x="614" y="120" font-size="12" font-weight="700">控制面板</text>
+      <text x="614" y="150" font-size="10">预设：萤火夜航（上一个 / 下一个）</text>
+      <text x="614" y="180" font-size="10">粒子数滑块 20–300 步长 10</text>
+      <text x="614" y="206" font-size="10">速度倍率 0.25–2.50 步长 0.25</text>
+      <text x="614" y="232" font-size="10">风力 −0.30–0.30 步长 0.05</text>
+      <text x="614" y="258" font-size="10">重力 −0.40–0.60 步长 0.05</text>
+      <text x="614" y="284" font-size="10">阻尼 0.90–1.00 步长 0.01</text>
+      <text x="614" y="310" font-size="10">大小倍率 0.5–2.0 步长 0.1</text>
+      <rect x="614" y="330" width="90" height="34" rx="17" fill="#ff7a59"/>
+      <text x="634" y="352" font-size="10" fill="#1e0a05">暂停 / 继续</text>
+      <rect x="714" y="330" width="86" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="738" y="352" font-size="10">重置</text>
+      <text x="614" y="396" font-size="10" fill="#a4b0d0">当前预设说明文字</text>
+      <text x="614" y="420" font-size="10" fill="#a4b0d0">快捷键：空格暂停 · R 重置 · H 帮助</text>
+    </g>
+
+    <g id="frame-b" transform="translate(900,96)">
+      <rect width="500" height="520" rx="18" fill="#0e142c" stroke="#2a3760" stroke-width="2"/>
+      <text x="20" y="36" font-size="16" font-weight="700">12 个场景预设</text>
+      <rect x="20" y="52" width="104" height="34" rx="17" fill="#ff7a59"/>
+      <text x="34" y="74" font-size="10" fill="#1e0a05">萤火夜航 ✓</text>
+      <rect x="132" y="52" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="146" y="74" font-size="10">流星坠落</text>
+      <rect x="244" y="52" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="258" y="74" font-size="10">节拍喷泉</text>
+      <rect x="356" y="52" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="370" y="74" font-size="10">星环轨道</text>
+      <rect x="20" y="96" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="34" y="118" font-size="10">涟漪回声</text>
+      <rect x="132" y="96" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="146" y="118" font-size="10">极光绸带</text>
+      <rect x="244" y="96" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="258" y="118" font-size="10">樱花飘落</text>
+      <rect x="356" y="96" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="370" y="118" font-size="10">金粉旋涡</text>
+      <rect x="20" y="140" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="34" y="162" font-size="10">霓虹爆点</text>
+      <rect x="132" y="140" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="146" y="162" font-size="10">深海气泡</text>
+      <rect x="244" y="140" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="258" y="162" font-size="10">纸屑庆典</text>
+      <rect x="356" y="140" width="104" height="34" rx="17" fill="none" stroke="#2a3760"/>
+      <text x="370" y="162" font-size="10">星尘微风</text>
+      <rect x="20" y="200" width="460" height="150" rx="12" fill="#161f3e"/>
+      <text x="36" y="226" font-size="11" fill="#a4b0d0">调节项：拖动任意滑块，粒子立即按新参数继续演算</text>
+      <text x="36" y="252" font-size="11" fill="#a4b0d0">粒子数变化 → 用固定种子重新初始化并重置帧计数</text>
+      <text x="36" y="278" font-size="11" fill="#a4b0d0">其他参数变化 → 不重置粒子，只改变后续物理更新</text>
+      <text x="36" y="304" font-size="11" fill="#a4b0d0">重置（R）→ 回到默认种子初态、默认参数与第 1 帧</text>
+      <text x="36" y="330" font-size="11" fill="#a4b0d0">预设切换 → 读取该预设默认参数并重生</text>
+      <text x="20" y="390" font-size="12" font-weight="700">确定性公式</text>
+      <text x="20" y="416" font-size="11" fill="#a4b0d0">LCG：next = (1664525 × state + 1013904223) mod 2^32</text>
+      <text x="20" y="440" font-size="11" fill="#a4b0d0">vx = (vx + wind) × drag；vy = (vy + gravity) × drag</text>
+      <text x="20" y="464" font-size="11" fill="#a4b0d0">x += vx × speedMul；y += vy × speedMul；age += 1</text>
+      <text x="20" y="488" font-size="11" fill="#a4b0d0">平均速度 = mean(hypot(vx, vy))</text>
+      <text x="20" y="506" font-size="11" fill="#a4b0d0">总动能 = Σ 0.5 × (r × sizeMul / 10) × (vx² + vy²)</text>
+    </g>
+
+    <g id="frame-c" transform="translate(40,640)">
+      <rect width="660" height="360" rx="18" fill="#0e142c" stroke="#2a3760" stroke-width="2"/>
+      <text x="24" y="38" font-size="16" font-weight="700">实时统计与帮助弹窗</text>
+      <rect x="24" y="56" width="140" height="76" rx="12" fill="#161f3e"/>
+      <text x="38" y="84" font-size="10" fill="#a4b0d0">当前粒子数</text>
+      <text x="38" y="112" font-size="18" font-family="Consolas, monospace" font-weight="700">60</text>
+      <rect x="174" y="56" width="140" height="76" rx="12" fill="#161f3e"/>
+      <text x="188" y="84" font-size="10" fill="#a4b0d0">当前预设</text>
+      <text x="188" y="112" font-size="14">萤火夜航</text>
+      <rect x="324" y="56" width="140" height="76" rx="12" fill="#161f3e"/>
+      <text x="338" y="84" font-size="10" fill="#a4b0d0">平均速度</text>
+      <text x="338" y="112" font-size="16" font-family="Consolas, monospace">0.80</text>
+      <rect x="474" y="56" width="162" height="76" rx="12" fill="#161f3e"/>
+      <text x="488" y="84" font-size="10" fill="#a4b0d0">总动能</text>
+      <text x="488" y="112" font-size="16" font-family="Consolas, monospace">12.30</text>
+      <rect x="24" y="146" width="612" height="60" rx="12" fill="#161f3e"/>
+      <text x="38" y="172" font-size="11" fill="#a4b0d0">FPS（最近 1 秒帧数）与帧计数（物理 tick 数）</text>
+      <text x="38" y="194" font-size="11" fill="#a4b0d0">暂停时 FPS 显示 0；页面隐藏时停步，恢复后继续</text>
+      <rect x="24" y="222" width="612" height="110" rx="12" fill="#161f3e"/>
+      <text x="38" y="248" font-size="11" font-weight="700">帮助弹窗（role=dialog · Esc 关闭 · 焦点归还）</text>
+      <text x="38" y="274" font-size="10" fill="#a4b0d0">操作：点击预设切换 · 拖动滑块调参 · 点击/拖动舞台触发爆发</text>
+      <text x="38" y="296" font-size="10" fill="#a4b0d0">快捷键：空格暂停/继续 · R 重置 · H 帮助 · Esc 关闭</text>
+      <text x="38" y="318" font-size="10" fill="#a4b0d0">减少动态效果：默认暂停载入，按空格开始</text>
+    </g>
+
+    <g id="frame-d" transform="translate(740,640)">
+      <rect width="660" height="360" rx="18" fill="#0e142c" stroke="#2a3760" stroke-width="2"/>
+      <text x="24" y="38" font-size="16" font-weight="700">手机竖屏（390 × 844）</text>
+      <rect x="24" y="58" width="150" height="280" rx="16" fill="#070b1c" stroke="#2a3760" stroke-width="2"/>
+      <text x="38" y="86" font-size="10">☰ 页头 + 主题/帮助</text>
+      <text x="38" y="112" font-size="10">标题与开始按钮</text>
+      <rect x="38" y="126" width="122" height="90" rx="10" fill="#161f3e"/>
+      <text x="48" y="176" font-size="10">SVG 舞台满宽</text>
+      <text x="38" y="242" font-size="10">12 预设按钮换行</text>
+      <text x="38" y="264" font-size="10">调节滑块单列</text>
+      <text x="38" y="286" font-size="10">统计卡 2 列</text>
+      <text x="38" y="308" font-size="10">无横向滚动</text>
+      <text x="38" y="328" font-size="10">触控 ≥ 44px</text>
+      <rect x="196" y="58" width="440" height="280" rx="16" fill="#161f3e"/>
+      <text x="214" y="88" font-size="11">布局顺序：页头 → 舞台 → 预设 → 调节 → 统计</text>
+      <text x="214" y="116" font-size="11" fill="#a4b0d0">≤1024px：舞台与侧栏上下排列、预设 3 列</text>
+      <text x="214" y="142" font-size="11" fill="#a4b0d0">≤900px：统计 2 列、预设换行</text>
+      <text x="214" y="168" font-size="11" fill="#a4b0d0">≤640px：单列、按钮整行、滑块全宽</text>
+      <text x="214" y="204" font-size="11" fill="#a4b0d0">舞台比例固定 1000:600，无横向滚动</text>
+      <text x="214" y="230" font-size="11" fill="#a4b0d0">指针坐标按舞台缩放映射到 1000×600 世界坐标</text>
+      <text x="214" y="256" font-size="11" fill="#a4b0d0">触摸拖动同样触发爆发</text>
+      <text x="214" y="282" font-size="11" fill="#a4b0d0">所有装饰光晕用 CSS 动画与 SMIL 缓慢呼吸</text>
+      <text x="214" y="308" font-size="11" fill="#a4b0d0">减少动态效果时默认暂停，装饰动画关闭</text>
+    </g>
+  </g>
+</svg>
