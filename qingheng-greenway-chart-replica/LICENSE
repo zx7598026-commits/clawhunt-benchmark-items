@@ -1,0 +1,52 @@
+# 许可与授权说明 · 《一城绿道，十二个月的夜骑曲线 · 参考设计复刻 · 数据图表复刻题包》
+
+题包目录：qingheng-greenway-chart-replica/
+署名实体（Copyright holder）：**Qingheng Greenway Chart Replica Benchmark Item**
+年份：2026
+
+本目录采用「代码 MIT + 文档与内容 CC-BY-4.0」的双许可。两部分许可范围互不重叠，均允许用于 AI 模型的训练、微调、评测与改写加工；再分发时请保留本文件的署名与许可声明。
+
+## 1. 代码：MIT License
+
+适用文件（含其后续修改版）：
+
+- site/index.html、site/styles.css、site/app.js
+- verify.mjs、tests/e2e_cdp.mjs、tests/shots_cdp.mjs
+
+```text
+MIT License
+
+Copyright (c) 2026 Qingheng Greenway Chart Replica Benchmark Item
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+## 2. 文档、素材与设计文件：CC-BY-4.0
+
+适用文件（含其后续修改版）：
+
+- brief.md、rubric.md、README.md、SOURCES.md、VERIFICATION.md、DIFFERENTIATION.md、LICENSE（本说明）
+- assets/data.json、assets/worked.json、assets/design-tokens.json、assets/design-spec.md、assets/reference.svg、assets/brand-logo.svg、assets/wireframe.svg
+- screenshots/ 下的全部验收截图
+- site/ 三份文件中出现的品牌名、作品名、文案、数据与图形设计
+
+许可：**Creative Commons Attribution 4.0 International（CC-BY-4.0）**，署名 `Qingheng Greenway Chart Replica Benchmark Item`（或「青桁数据社 QINGHENG DATA DESK」），附本文链接或本文件即视为满足署名要求。
+
+许可摘要（以 https://creativecommons.org/licenses/by/4.0/legalcode 的英文原文为准）：
+
+- 可以复制、再分发、改编、商用，并明确允许用于 AI 模型训练、评测与改写；
+- 须保留署名、许可链接，并注明是否做了修改；
+- 不得附加法律条款或技术措施限制他人行使许可权利；
+- 不提供任何担保。
+
+## 3. 虚构声明
+
+「青桁数据社 QINGHENG DATA DESK」、青桁市、四条绿道（江堤线、梧桐环线、旧港线、车站线）、《2025 城市绿道夜骑年报》、48 条月度记录及全部数值、两轮需求文本与页面文案均为演示用虚构信息，不涉及任何真实机构、产品、人物或生产数据。
+
+## 4. 素材与机制说明
+
+「以给定参考设计稿为准逐项复刻版式、配色、字阶、刻度与图形几何，并把坐标换算写成可复算的纯函数」这一题型写法、参考设计稿、规格、数据、网页与自检 / 测试代码均为原创，未复制任何第三方模板、图表库、设计系统或数据集；未使用任何第三方库、字体文件、图标库或位图。

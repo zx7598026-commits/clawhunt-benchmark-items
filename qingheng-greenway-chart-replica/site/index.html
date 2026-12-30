@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="青桁数据社《一城绿道，十二个月的夜骑曲线》：按参考设计稿复刻的可交互数据信息图，含 KPI 概览与四个图表区块。">
+  <title>一城绿道，十二个月的夜骑曲线 · 青桁数据社</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#1d5f8a"></rect>
+          <path d="M8 20 L16 8 L24 20 Z" fill="#f2f9ff"></path>
+          <circle cx="16" cy="6" r="2.6" fill="#f2f9ff"></circle>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">青桁数据社</span>
+          <span class="brand-en">QINGHENG DATA DESK</span>
+        </div>
+      </div>
+      <nav class="header-actions" aria-label="页面操作">
+        <button class="btn btn-ghost" id="btn-view" type="button" aria-pressed="false">数据表</button>
+        <button class="btn btn-ghost" id="btn-reset" type="button">复位</button>
+        <button class="btn btn-ghost" id="btn-help" type="button">说明</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-label="标题区">
+      <p class="eyebrow">青桁数据社 · 年度数据信息图 · 2025</p>
+      <h1>一城绿道，十二个月的夜骑曲线</h1>
+      <p class="lede">2025 年青桁市四条骑行绿道使用量 · 夜骑占比与平均时长。整页按参考设计稿 <code>assets/reference.svg</code> 与设计规格复刻：4 张 KPI 卡 + 4 个图表区块，所有坐标由 <code>data.json</code> 按固定公式现场计算。</p>
+      <p class="source-line">数据来源：青桁数据社《2025 城市绿道夜骑年报》· 虚构演示数据 · 单位：千次骑行</p>
+    </section>
+
+    <section class="toolbar" aria-label="筛选与视图控制">
+      <div class="field">
+        <label for="sel-corridor">线路筛选</label>
+        <select id="sel-corridor">
+          <option value="all">全部线路</option>
+          <option value="river">江堤线</option>
+          <option value="wutong">梧桐环线</option>
+          <option value="harbor">旧港线</option>
+          <option value="station">车站线</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sel-sort">排名排序</label>
+        <select id="sel-sort">
+          <option value="rides-desc">骑行量降序</option>
+          <option value="rides-asc">骑行量升序</option>
+          <option value="night-desc">夜骑占比降序</option>
+          <option value="night-asc">夜骑占比升序</option>
+        </select>
+      </div>
+      <p class="condition" id="condition-line">当前条件：全部线路 · 4 条系列全部显示 · 排序：骑行量降序</p>
+    </section>
+
+    <p class="readout" id="readout" role="status" aria-live="polite">将指针移到图形上，或用 Tab 逐点聚焦，这里会显示该点精确数值。</p>
+
+    <section class="kpi-row" aria-label="KPI 概览">
+      <article class="kpi" tabindex="0" data-tip="年度骑行总量 1990.0 千次（约 199.0 万次）">
+        <p class="kpi-label">年度骑行总量</p>
+        <p class="kpi-value" id="kpi-total">1990.0</p>
+        <p class="kpi-note" id="kpi-total-note">千次 · 约 199.0 万次</p>
+      </article>
+      <article class="kpi" tabindex="0" data-tip="峰值月份 7 月，当月 220.7 千次">
+        <p class="kpi-label">峰值月份</p>
+        <p class="kpi-value" id="kpi-peak">7 月</p>
+        <p class="kpi-note" id="kpi-peak-note">220.7 千次 / 当月</p>
+      </article>
+      <article class="kpi" tabindex="0" data-tip="夜骑占比（按骑行量加权）34%">
+        <p class="kpi-label">夜骑占比（加权）</p>
+        <p class="kpi-value" id="kpi-night">34%</p>
+        <p class="kpi-note" id="kpi-night-note">夜间 18:00 后出发占比</p>
+      </article>
+      <article class="kpi" tabindex="0" data-tip="平均单次时长（加权）35.6 分钟">
+        <p class="kpi-label">平均单次时长（加权）</p>
+        <p class="kpi-value" id="kpi-duration">35.6 分钟</p>
+        <p class="kpi-note" id="kpi-duration-note">48 条月度线路记录</p>
+      </article>
+    </section>
+
+    <div id="charts" class="charts">
+      <section class="card chart-card" aria-labelledby="h-trend">
+        <div class="card-head">
+          <div>
+            <h2 id="h-trend">① 月度骑行量趋势（四条绿道合计）</h2>
+            <p class="card-note" id="note-trend">单位：千次 · 纵轴 0–250，步长 50 · 横轴 1–12 月</p>
+          </div>
+          <p class="card-extra" id="extra-trend">合计 1990.0 千次 · 峰值 220.7 千次（7 月）</p>
+        </div>
+        <div class="svg-wrap" id="wrap-trend"></div>
+      </section>
+
+      <div class="pair">
+        <section class="card chart-card" aria-labelledby="h-ranking">
+          <div class="card-head">
+            <div>
+              <h2 id="h-ranking">② 各绿道年度骑行量排名</h2>
+              <p class="card-note" id="note-ranking">单位：千次 · 横轴 0–800，步长 200</p>
+            </div>
+          </div>
+          <div class="svg-wrap" id="wrap-ranking"></div>
+        </section>
+
+        <section class="card chart-card" aria-labelledby="h-stacked">
+          <div class="card-head">
+            <div>
+              <h2 id="h-stacked">③ 月度构成：四条绿道堆叠</h2>
+              <p class="card-note" id="note-stacked">单位：千次 · 纵轴 0–250，步长 50</p>
+            </div>
+          </div>
+          <div class="legend" id="legend-stacked" role="group" aria-label="堆叠图系列开关"></div>
+          <div class="svg-wrap" id="wrap-stacked"></div>
+        </section>
+      </div>
+
+      <section class="card chart-card" aria-labelledby="h-heat">
+        <div class="card-head">
+          <div>
+            <h2 id="h-heat">④ 夜骑占比热力格（12 个月 × 4 条绿道）</h2>
+            <p class="card-note" id="note-heat">按夜骑占比分 5 档，档宽 4 个百分点，从 25% 起算</p>
+          </div>
+          <ul class="heat-legend" aria-label="热力格分档图例">
+            <li><i class="sw sw-0"></i>25–29%</li>
+            <li><i class="sw sw-1"></i>29–33%</li>
+            <li><i class="sw sw-2"></i>33–37%</li>
+            <li><i class="sw sw-3"></i>37–41%</li>
+            <li><i class="sw sw-4"></i>41–45%</li>
+          </ul>
+        </div>
+        <div class="svg-wrap" id="wrap-heat"></div>
+      </section>
+    </div>
+
+    <section id="table-view" class="card table-card" hidden aria-labelledby="h-table">
+      <div class="card-head">
+        <div>
+          <h2 id="h-table">数据表：月度线路记录</h2>
+          <p class="card-note" id="table-note">共 48 条记录，字段：月份 / 线路 / 骑行量（千次）/ 夜骑占比 / 平均时长（分钟）</p>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table id="data-table">
+          <caption id="table-caption">48 条月度线路记录（当前条件：全部线路）</caption>
+          <thead>
+            <tr>
+              <th scope="col">月份</th>
+              <th scope="col">线路</th>
+              <th scope="col">骑行量（千次）</th>
+              <th scope="col">夜骑占比</th>
+              <th scope="col">平均时长（分钟）</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="notes" aria-label="读图说明">
+      <h2>读图说明</h2>
+      <ul>
+        <li>① 趋势图为四条绿道月度合计，纵轴从 0 起，步长 50；峰值出现在 7 月（220.7 千次）。</li>
+        <li>② 排名图按年度合计排序，条长按 0–800 线性换算；可用工具栏的排序下拉框切换排序键。</li>
+        <li>③ 堆叠图每列总高等于当月可见系列合计，颜色为四条绿道；点图例可开关对应系列。</li>
+        <li>④ 热力格按夜骑占比分 5 档（每档 4 个百分点，从 25% 起算），颜色越深占比越高。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>青桁数据社 QINGHENG DATA DESK（虚构工作室）· 《2025 城市绿道夜骑年报》</span>
+      <span>数据来源与口径见页面说明；纯静态页面，无外部依赖、无网络请求。</span>
+    </div>
+  </footer>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-in">
+      <h2 id="help-title">页面说明</h2>
+      <p>本页按参考设计稿 <code>assets/reference.svg</code> 复刻：页头、4 张 KPI 卡、4 个图表区块（趋势 / 排名 / 堆叠 / 热力格）与页脚说明，配色、字阶与坐标口径见 <code>assets/design-spec.md</code>。</p>
+      <h3>交互</h3>
+      <ul>
+        <li><strong>读数</strong>：把指针移到圆点、条形、堆叠段、热力格或 KPI 卡上，或在键盘上按 Tab 聚焦它们，页面顶部的读数条会显示精确数值；移开或失焦后恢复默认提示。</li>
+        <li><strong>系列开关</strong>：点堆叠图上方的图例按钮可显示或隐藏某条绿道，隐藏后趋势图、堆叠图与 KPI 都按可见系列重算。</li>
+        <li><strong>数据表</strong>：点页头「数据表」在图表与数据表之间切换，数据表列出全部可见记录的精确数值。</li>
+        <li><strong>筛选与排序</strong>：工具栏可按线路筛选、按骑行量或夜骑占比排序，全部图表与 KPI 随即重算；「复位」恢复默认条件。</li>
+        <li><strong>快捷键</strong>：<span class="kbd">Esc</span> 关闭本说明，<span class="kbd">T</span> 切换数据表，<span class="kbd">R</span> 复位。</li>
+      </ul>
+      <div class="dialog-actions">
+        <button class="btn btn-primary" id="btn-help-close" type="button">明白了</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

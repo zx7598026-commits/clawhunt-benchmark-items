@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" width="1440" height="980">
+  <title>青桁数据社 · 页面线框图：桌面 1440 与手机 390 的区块顺序</title>
+  <rect width="1440" height="980" fill="#f7f5ef"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#1b2330">
+    <text x="40" y="42" font-size="22" font-weight="700">青桁数据社《一城绿道，十二个月的夜骑曲线》· 页面线框（1440 × 980）</text>
+    <text x="40" y="66" font-size="13" fill="#5a6472">A 桌面 1440 版式（与参考稿 1200 宽网格同序：页头 → KPI → 趋势 → 排名 / 堆叠 → 热力格 → 数据表 → 说明 → 页脚）· B 手机 390 单列</text>
+
+    <g id="desktop">
+      <rect x="40" y="92" width="980" height="840" rx="16" fill="#ffffff" stroke="#d8d4c6" stroke-width="2"/>
+      <text x="64" y="122" font-size="11" fill="#5a6472">吸顶页头：品牌标志 + 青桁数据社 · 数据表 / 复位 / 说明</text>
+      <text x="64" y="152" font-size="20" font-weight="700">一城绿道，十二个月的夜骑曲线</text>
+      <text x="64" y="174" font-size="11" fill="#5a6472">副标题 + 数据来源行</text>
+      <rect x="64" y="190" width="932" height="44" rx="12" fill="#efece2"/>
+      <text x="78" y="217" font-size="10" fill="#5a6472">工具栏：线路筛选 ▾ ／ 排名排序 ▾ ／ 当前条件文字</text>
+      <rect x="64" y="246" width="932" height="34" rx="8" fill="#ffffff" stroke="#1d5f8a"/>
+      <text x="78" y="268" font-size="10" fill="#1d5f8a">读数条 aria-live=polite：悬停或聚焦图形后显示精确数值，离开后复位</text>
+      <rect x="64" y="292" width="224" height="76" rx="12" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="78" y="322" font-size="10" fill="#5a6472">KPI 1 年度骑行总量</text><text x="78" y="346" font-size="15" font-family="Consolas, monospace">1990.0</text>
+      <rect x="300" y="292" width="224" height="76" rx="12" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="314" y="322" font-size="10" fill="#5a6472">KPI 2 峰值月份</text><text x="314" y="346" font-size="15" font-family="Consolas, monospace">7 月</text>
+      <rect x="536" y="292" width="224" height="76" rx="12" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="550" y="322" font-size="10" fill="#5a6472">KPI 3 夜骑占比</text><text x="550" y="346" font-size="15" font-family="Consolas, monospace">34%</text>
+      <rect x="772" y="292" width="224" height="76" rx="12" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="786" y="322" font-size="10" fill="#5a6472">KPI 4 平均时长</text><text x="786" y="346" font-size="15" font-family="Consolas, monospace">35.6 分钟</text>
+      <rect x="64" y="384" width="932" height="176" rx="14" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="82" y="412" font-size="12" font-weight="700">① 月度骑行量趋势（折线 + 面积，viewBox 1120 × 340）</text>
+      <path d="M90 500 L170 486 L250 466 L330 440 L410 420 L490 406 L570 398 L650 404 L730 420 L810 440 L890 468 L966 486" fill="none" stroke="#1d5f8a" stroke-width="2.5"/>
+      <text x="82" y="544" font-size="9" fill="#5a6472">纵轴 0–250，步长 50；横轴 1–12 月；圆点可聚焦读数</text>
+      <rect x="64" y="572" width="452" height="176" rx="14" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="82" y="600" font-size="12" font-weight="700">② 排名条形（viewBox 548 × 340）</text>
+      <rect x="150" y="616" width="230" height="18" rx="4" fill="#2f6fb5"/>
+      <rect x="150" y="644" width="182" height="18" rx="4" fill="#2f8f5b"/>
+      <rect x="150" y="672" width="158" height="18" rx="4" fill="#7a52c7"/>
+      <rect x="150" y="700" width="134" height="18" rx="4" fill="#c4681f"/>
+      <rect x="544" y="572" width="452" height="176" rx="14" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="562" y="600" font-size="12" font-weight="700">③ 堆叠柱（viewBox 548 × 340）+ 图例开关</text>
+      <rect x="570" y="616" width="410" height="24" rx="8" fill="#efece2"/>
+      <text x="580" y="632" font-size="9" fill="#5a6472">图例：江堤线 / 梧桐环线 / 旧港线 / 车站线（aria-pressed 按钮）</text>
+      <rect x="570" y="650" width="410" height="86" rx="8" fill="#efece2"/>
+      <text x="580" y="698" font-size="9" fill="#5a6472">每列 12 月，四条绿道自下而上堆叠</text>
+      <rect x="64" y="760" width="932" height="96" rx="14" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="82" y="788" font-size="12" font-weight="700">④ 夜骑占比热力格（viewBox 1120 × 300）</text>
+      <rect x="82" y="800" width="860" height="40" rx="6" fill="#b9d6ea"/>
+      <text x="90" y="826" font-size="9" fill="#1b2330">12 列（月）× 4 行（绿道）= 48 格 · 5 档着色 · 格内整数百分比</text>
+      <rect x="64" y="868" width="932" height="48" rx="12" fill="#efece2"/>
+      <text x="78" y="898" font-size="10" fill="#5a6472">数据表视图（切换后替换 4 个图表卡片）：caption + th + 48 行 tbody</text>
+    </g>
+
+    <g id="mobile" transform="translate(1060,92)">
+      <rect width="340" height="840" rx="16" fill="#ffffff" stroke="#d8d4c6" stroke-width="2"/>
+      <text x="20" y="30" font-size="12" font-weight="700">手机 390 单列</text>
+      <rect x="20" y="44" width="300" height="32" rx="10" fill="#efece2"/>
+      <text x="32" y="65" font-size="9">页头：标志 + 数据表 / 复位 / 说明</text>
+      <text x="20" y="100" font-size="11" font-weight="700">标题 + 副标题 + 来源</text>
+      <rect x="20" y="112" width="300" height="44" rx="10" fill="#efece2"/>
+      <text x="32" y="132" font-size="9">筛选 / 排序 下拉框（各 ≥ 44px）</text>
+      <text x="32" y="148" font-size="9">当前条件文字换行</text>
+      <rect x="20" y="166" width="300" height="30" rx="8" fill="#ffffff" stroke="#1d5f8a"/>
+      <text x="32" y="186" font-size="9" fill="#1d5f8a">读数条</text>
+      <rect x="20" y="206" width="144" height="60" rx="10" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="30" y="240" font-size="9">KPI 1</text>
+      <rect x="176" y="206" width="144" height="60" rx="10" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="186" y="240" font-size="9">KPI 2</text>
+      <rect x="20" y="276" width="144" height="60" rx="10" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="30" y="310" font-size="9">KPI 3</text>
+      <rect x="176" y="276" width="144" height="60" rx="10" fill="#ffffff" stroke="#d8d4c6"/>
+      <text x="186" y="310" font-size="9">KPI 4</text>
+      <rect x="20" y="346" width="300" height="130" rx="10" fill="#efece2"/>
+      <text x="32" y="416" font-size="9">① 趋势图 SVG 等比缩放</text>
+      <rect x="20" y="486" width="300" height="120" rx="10" fill="#efece2"/>
+      <text x="32" y="550" font-size="9">② 排名条形</text>
+      <rect x="20" y="616" width="300" height="120" rx="10" fill="#efece2"/>
+      <text x="32" y="680" font-size="9">③ 堆叠 + 图例按钮（≥ 44px）</text>
+      <rect x="20" y="746" width="300" height="74" rx="10" fill="#efece2"/>
+      <text x="32" y="788" font-size="9">④ 热力格</text>
+      <text x="20" y="838" font-size="9" fill="#5a6472">无横向滚动 · 单列堆叠</text>
+    </g>
+  </g>
+</svg>

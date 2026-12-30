@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="青桁数据社标志：折线桁架与圆点">
+  <title>青桁数据社 QINGHENG DATA DESK</title>
+  <rect x="0" y="0" width="64" height="64" rx="18" fill="#1d5f8a"/>
+  <path d="M14 46 L26 30 L38 38 L50 18" fill="none" stroke="#f2f9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="46" r="3.4" fill="#f2f9ff"/>
+  <circle cx="26" cy="30" r="3.4" fill="#f2f9ff"/>
+  <circle cx="38" cy="38" r="3.4" fill="#f2f9ff"/>
+  <circle cx="50" cy="18" r="3.4" fill="#a94a12"/>
+  <path d="M14 52 L50 52" stroke="#f2f9ff" stroke-width="1.6" opacity="0.5"/>
+  <text x="78" y="31" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#1b2330">青桁数据社</text>
+  <text x="79" y="49" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#5a6472">QINGHENG DATA DESK</text>
+</svg>

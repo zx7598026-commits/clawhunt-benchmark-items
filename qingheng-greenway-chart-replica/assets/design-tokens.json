@@ -1,0 +1,137 @@
+{
+  "name": "青桁数据社 · 城市绿道夜骑年报 · 设计变量",
+  "version": "1.0.0",
+  "description": "浅色 13 个语义色、4 个系列色、5 档热力格配色与对比度记录；字体栈、圆角、版心、断点与触控尺寸。site/styles.css 与 assets/reference.svg 的取值逐项对应。",
+  "light": {
+    "bg": "#f7f5ef",
+    "surface": "#ffffff",
+    "surface2": "#efece2",
+    "ink": "#1b2330",
+    "muted": "#5a6472",
+    "line": "#d8d4c6",
+    "accent": "#1d5f8a",
+    "accentInk": "#f2f9ff",
+    "accent2": "#a94a12",
+    "accent2Ink": "#fff8f1",
+    "ok": "#23704a",
+    "warn": "#a8332b",
+    "cool": "#5a51c4"
+  },
+  "series": [
+    {
+      "id": "river",
+      "name": "江堤线",
+      "color": "#2f6fb5"
+    },
+    {
+      "id": "wutong",
+      "name": "梧桐环线",
+      "color": "#2f8f5b"
+    },
+    {
+      "id": "harbor",
+      "name": "旧港线",
+      "color": "#c4681f"
+    },
+    {
+      "id": "station",
+      "name": "车站线",
+      "color": "#7a52c7"
+    }
+  ],
+  "heatBins": [
+    {
+      "bin": 0,
+      "from": 0.25,
+      "to": 0.29,
+      "color": "#e8f1f8",
+      "text": "#1b2330"
+    },
+    {
+      "bin": 1,
+      "from": 0.29,
+      "to": 0.33,
+      "color": "#b9d6ea",
+      "text": "#1b2330"
+    },
+    {
+      "bin": 2,
+      "from": 0.33,
+      "to": 0.37,
+      "color": "#7fb0d2",
+      "text": "#1b2330"
+    },
+    {
+      "bin": 3,
+      "from": 0.37,
+      "to": 0.41,
+      "color": "#36719f",
+      "text": "#ffffff"
+    },
+    {
+      "bin": 4,
+      "from": 0.41,
+      "to": 0.45,
+      "color": "#1d4e79",
+      "text": "#ffffff"
+    }
+  ],
+  "contrast": {
+    "ink/bg": 14.49,
+    "ink/surface": 15.79,
+    "ink/surface2": 13.36,
+    "muted/bg": 5.5,
+    "muted/surface": 6,
+    "muted/surface2": 5.08,
+    "accentInk/accent": 6.47,
+    "accent2Ink/accent2": 5.43,
+    "accent/surface": 6.87,
+    "accent/surface2": 5.81,
+    "accent2/surface": 5.71,
+    "accent2/surface2": 4.83,
+    "cool/surface": 6.16,
+    "cool/surface2": 5.21,
+    "ok/surface": 6.02,
+    "ok/surface2": 5.09,
+    "warn/surface": 6.62,
+    "warn/surface2": 5.6
+  },
+  "seriesContrast": [
+    {
+      "pair": "river on surface",
+      "ratio": 5.17
+    },
+    {
+      "pair": "wutong on surface",
+      "ratio": 4.04
+    },
+    {
+      "pair": "harbor on surface",
+      "ratio": 3.93
+    },
+    {
+      "pair": "station on surface",
+      "ratio": 5.44
+    }
+  ],
+  "font": {
+    "sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "radius": 16,
+  "radiusSm": 10,
+  "wrap": 1240,
+  "breakpoints": [
+    1024,
+    900,
+    640
+  ],
+  "tap": 44,
+  "poster": {
+    "width": 1200,
+    "height": 1600,
+    "pad": 40,
+    "gutter": 16
+  },
+  "shadow": "0 12px 28px rgba(27, 35, 48, 0.10)"
+}

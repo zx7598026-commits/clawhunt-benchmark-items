@@ -1,0 +1,309 @@
+{
+  "title": "worked 手算样例（与 design-spec.md 第 8 节同一内容）",
+  "spec": {
+    "trend": {
+      "view": [
+        1120,
+        340
+      ],
+      "x0": 72,
+      "x1": 1096,
+      "y0": 36,
+      "y1": 284,
+      "targetTicks": 5
+    },
+    "ranking": {
+      "view": [
+        548,
+        340
+      ],
+      "x0": 104,
+      "x1": 520,
+      "barY0": 64,
+      "rowPitch": 60,
+      "barH": 30,
+      "targetTicks": 4
+    },
+    "stacked": {
+      "view": [
+        548,
+        340
+      ],
+      "x0": 56,
+      "x1": 530,
+      "y0": 48,
+      "y1": 272,
+      "barW": 24,
+      "targetTicks": 5
+    },
+    "heat": {
+      "view": [
+        1120,
+        300
+      ],
+      "x0": 72,
+      "x1": 1096,
+      "y0": 56,
+      "cellH": 44,
+      "gap": 4,
+      "binMin": 0.25,
+      "binStep": 0.04,
+      "bins": 5
+    }
+  },
+  "constants": {
+    "trendMax": 250,
+    "trendStep": 50,
+    "rankingMax": 800,
+    "rankingStep": 200,
+    "stackedMax": 250,
+    "stackedStep": 50,
+    "plotHeightTrend": 248,
+    "plotWidthTrend": 1024,
+    "plotHeightStacked": 224,
+    "bandWidthStacked": 39.5,
+    "heatColWidth": 85.33
+  },
+  "kpiExpected": {
+    "total": 1990,
+    "peakMonth": 7,
+    "peakValue": 220.7,
+    "nightShare": 0.341,
+    "duration": 35.6,
+    "recordCount": 48
+  },
+  "aggregates": {
+    "monthlyTotals": [
+      {
+        "month": 1,
+        "value": 110.4
+      },
+      {
+        "month": 2,
+        "value": 117.5
+      },
+      {
+        "month": 3,
+        "value": 146
+      },
+      {
+        "month": 4,
+        "value": 169.1
+      },
+      {
+        "month": 5,
+        "value": 192.2
+      },
+      {
+        "month": 6,
+        "value": 210
+      },
+      {
+        "month": 7,
+        "value": 220.7
+      },
+      {
+        "month": 8,
+        "value": 213.6
+      },
+      {
+        "month": 9,
+        "value": 188.7
+      },
+      {
+        "month": 10,
+        "value": 169.1
+      },
+      {
+        "month": 11,
+        "value": 138.8
+      },
+      {
+        "month": 12,
+        "value": 113.9
+      }
+    ],
+    "corridorTotals": {
+      "river": 648.4,
+      "wutong": 514.3,
+      "harbor": 380.1,
+      "station": 447.2
+    }
+  },
+  "tickExamples": [
+    {
+      "maxValue": 220.7,
+      "targetTicks": 5,
+      "expected": {
+        "max": 250,
+        "step": 50,
+        "ticks": [
+          0,
+          50,
+          100,
+          150,
+          200,
+          250
+        ]
+      }
+    },
+    {
+      "maxValue": 648.4,
+      "targetTicks": 4,
+      "expected": {
+        "max": 800,
+        "step": 200,
+        "ticks": [
+          0,
+          200,
+          400,
+          600,
+          800
+        ]
+      }
+    },
+    {
+      "maxValue": 42.2,
+      "targetTicks": 5,
+      "expected": {
+        "max": 50,
+        "step": 10,
+        "ticks": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      }
+    }
+  ],
+  "samples": [
+    {
+      "name": "趋势图 3 月合计点",
+      "chart": "trend",
+      "input": {
+        "month": 3
+      },
+      "expected": {
+        "month": 3,
+        "value": 146,
+        "x": 258.18,
+        "y": 139.17
+      }
+    },
+    {
+      "name": "趋势图 7 月峰值点",
+      "chart": "trend",
+      "input": {
+        "month": 7
+      },
+      "expected": {
+        "month": 7,
+        "value": 220.7,
+        "x": 630.55,
+        "y": 65.07
+      }
+    },
+    {
+      "name": "排名图 江堤线柱",
+      "chart": "ranking",
+      "input": {
+        "corridor": "river"
+      },
+      "expected": {
+        "id": "river",
+        "name": "江堤线",
+        "value": 648.4,
+        "nightShare": 0.278,
+        "x": 104,
+        "y": 64,
+        "width": 337.17,
+        "labelX": 449.17,
+        "rowIndex": 0
+      }
+    },
+    {
+      "name": "堆叠图 7 月第 1 段（江堤线）",
+      "chart": "stacked",
+      "input": {
+        "month": 7,
+        "corridor": "river"
+      },
+      "expected": {
+        "month": 7,
+        "corridor": "river",
+        "value": 71.9,
+        "x": 300.75,
+        "y": 207.58,
+        "width": 24,
+        "height": 64.42,
+        "order": 0
+      }
+    },
+    {
+      "name": "热力格 7 月江堤线",
+      "chart": "heat",
+      "input": {
+        "month": 7,
+        "corridor": "river"
+      },
+      "expected": {
+        "month": 7,
+        "corridor": "river",
+        "row": 0,
+        "col": 6,
+        "value": 0.29,
+        "bin": 1,
+        "x": 586,
+        "y": 58,
+        "width": 81.33,
+        "height": 40,
+        "cx": 626.67,
+        "cy": 78
+      }
+    }
+  ],
+  "filterSortAgg": {
+    "filterHarbor": {
+      "total": 380.1,
+      "peakMonth": 7,
+      "peakValue": 42.2,
+      "nightShare": 0.418,
+      "duration": 28,
+      "recordCount": 12
+    },
+    "hideHarbor": {
+      "total": 1609.9,
+      "peakMonth": 7,
+      "peakValue": 178.5,
+      "nightShare": 0.322,
+      "duration": 37.4,
+      "recordCount": 36
+    },
+    "sortNightDesc": [
+      "harbor",
+      "station",
+      "wutong",
+      "river"
+    ],
+    "sortRidesAsc": [
+      "harbor",
+      "station",
+      "wutong",
+      "river"
+    ],
+    "tableRowCount": 48,
+    "firstTableRow": {
+      "month": 1,
+      "monthLabel": "1月",
+      "corridor": "river",
+      "corridorName": "江堤线",
+      "rides": 36,
+      "nightShare": 0.26,
+      "nightLabel": "26%",
+      "durationMin": 41.2
+    }
+  }
+}

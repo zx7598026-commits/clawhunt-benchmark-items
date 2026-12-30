@@ -1,0 +1,425 @@
+{
+  "brand": {
+    "name": "青桁数据社",
+    "en": "QINGHENG DATA DESK",
+    "report": "城市绿道夜骑年报",
+    "note": "虚构数据新闻工作室的演示数据集，全部数值自编。"
+  },
+  "meta": {
+    "title": "一城绿道，十二个月的夜骑曲线",
+    "subtitle": "2025 年青桁市四条骑行绿道使用量 · 夜骑占比与平均时长",
+    "source": "青桁数据社《2025 城市绿道夜骑年报》· 虚构演示数据",
+    "unitRides": "千次",
+    "year": 2025
+  },
+  "corridors": [
+    {
+      "id": "river",
+      "name": "江堤线",
+      "short": "江堤"
+    },
+    {
+      "id": "wutong",
+      "name": "梧桐环线",
+      "short": "梧桐"
+    },
+    {
+      "id": "harbor",
+      "name": "旧港线",
+      "short": "旧港"
+    },
+    {
+      "id": "station",
+      "name": "车站线",
+      "short": "车站"
+    }
+  ],
+  "months": [
+    {
+      "index": 1,
+      "label": "1月"
+    },
+    {
+      "index": 2,
+      "label": "2月"
+    },
+    {
+      "index": 3,
+      "label": "3月"
+    },
+    {
+      "index": 4,
+      "label": "4月"
+    },
+    {
+      "index": 5,
+      "label": "5月"
+    },
+    {
+      "index": 6,
+      "label": "6月"
+    },
+    {
+      "index": 7,
+      "label": "7月"
+    },
+    {
+      "index": 8,
+      "label": "8月"
+    },
+    {
+      "index": 9,
+      "label": "9月"
+    },
+    {
+      "index": 10,
+      "label": "10月"
+    },
+    {
+      "index": 11,
+      "label": "11月"
+    },
+    {
+      "index": 12,
+      "label": "12月"
+    }
+  ],
+  "records": [
+    {
+      "month": 1,
+      "corridor": "river",
+      "rides": 36,
+      "nightShare": 0.26,
+      "durationMin": 41.2
+    },
+    {
+      "month": 1,
+      "corridor": "wutong",
+      "rides": 28.5,
+      "nightShare": 0.31,
+      "durationMin": 32.2
+    },
+    {
+      "month": 1,
+      "corridor": "harbor",
+      "rides": 21.1,
+      "nightShare": 0.4,
+      "durationMin": 27.2
+    },
+    {
+      "month": 1,
+      "corridor": "station",
+      "rides": 24.8,
+      "nightShare": 0.36,
+      "durationMin": 35.2
+    },
+    {
+      "month": 2,
+      "corridor": "river",
+      "rides": 38.3,
+      "nightShare": 0.26,
+      "durationMin": 41.3
+    },
+    {
+      "month": 2,
+      "corridor": "wutong",
+      "rides": 30.4,
+      "nightShare": 0.31,
+      "durationMin": 32.3
+    },
+    {
+      "month": 2,
+      "corridor": "harbor",
+      "rides": 22.4,
+      "nightShare": 0.4,
+      "durationMin": 27.3
+    },
+    {
+      "month": 2,
+      "corridor": "station",
+      "rides": 26.4,
+      "nightShare": 0.36,
+      "durationMin": 35.3
+    },
+    {
+      "month": 3,
+      "corridor": "river",
+      "rides": 47.6,
+      "nightShare": 0.27,
+      "durationMin": 41.6
+    },
+    {
+      "month": 3,
+      "corridor": "wutong",
+      "rides": 37.7,
+      "nightShare": 0.32,
+      "durationMin": 32.6
+    },
+    {
+      "month": 3,
+      "corridor": "harbor",
+      "rides": 27.9,
+      "nightShare": 0.41,
+      "durationMin": 27.6
+    },
+    {
+      "month": 3,
+      "corridor": "station",
+      "rides": 32.8,
+      "nightShare": 0.37,
+      "durationMin": 35.6
+    },
+    {
+      "month": 4,
+      "corridor": "river",
+      "rides": 55.1,
+      "nightShare": 0.28,
+      "durationMin": 41.9
+    },
+    {
+      "month": 4,
+      "corridor": "wutong",
+      "rides": 43.7,
+      "nightShare": 0.33,
+      "durationMin": 32.9
+    },
+    {
+      "month": 4,
+      "corridor": "harbor",
+      "rides": 32.3,
+      "nightShare": 0.42,
+      "durationMin": 27.9
+    },
+    {
+      "month": 4,
+      "corridor": "station",
+      "rides": 38,
+      "nightShare": 0.38,
+      "durationMin": 35.9
+    },
+    {
+      "month": 5,
+      "corridor": "river",
+      "rides": 62.6,
+      "nightShare": 0.28,
+      "durationMin": 42.2
+    },
+    {
+      "month": 5,
+      "corridor": "wutong",
+      "rides": 49.7,
+      "nightShare": 0.33,
+      "durationMin": 33.2
+    },
+    {
+      "month": 5,
+      "corridor": "harbor",
+      "rides": 36.7,
+      "nightShare": 0.42,
+      "durationMin": 28.2
+    },
+    {
+      "month": 5,
+      "corridor": "station",
+      "rides": 43.2,
+      "nightShare": 0.38,
+      "durationMin": 36.2
+    },
+    {
+      "month": 6,
+      "corridor": "river",
+      "rides": 68.4,
+      "nightShare": 0.29,
+      "durationMin": 42.4
+    },
+    {
+      "month": 6,
+      "corridor": "wutong",
+      "rides": 54.3,
+      "nightShare": 0.34,
+      "durationMin": 33.4
+    },
+    {
+      "month": 6,
+      "corridor": "harbor",
+      "rides": 40.1,
+      "nightShare": 0.43,
+      "durationMin": 28.4
+    },
+    {
+      "month": 6,
+      "corridor": "station",
+      "rides": 47.2,
+      "nightShare": 0.39,
+      "durationMin": 36.4
+    },
+    {
+      "month": 7,
+      "corridor": "river",
+      "rides": 71.9,
+      "nightShare": 0.29,
+      "durationMin": 42.5
+    },
+    {
+      "month": 7,
+      "corridor": "wutong",
+      "rides": 57,
+      "nightShare": 0.34,
+      "durationMin": 33.5
+    },
+    {
+      "month": 7,
+      "corridor": "harbor",
+      "rides": 42.2,
+      "nightShare": 0.43,
+      "durationMin": 28.5
+    },
+    {
+      "month": 7,
+      "corridor": "station",
+      "rides": 49.6,
+      "nightShare": 0.39,
+      "durationMin": 36.5
+    },
+    {
+      "month": 8,
+      "corridor": "river",
+      "rides": 69.6,
+      "nightShare": 0.29,
+      "durationMin": 42.4
+    },
+    {
+      "month": 8,
+      "corridor": "wutong",
+      "rides": 55.2,
+      "nightShare": 0.34,
+      "durationMin": 33.4
+    },
+    {
+      "month": 8,
+      "corridor": "harbor",
+      "rides": 40.8,
+      "nightShare": 0.43,
+      "durationMin": 28.4
+    },
+    {
+      "month": 8,
+      "corridor": "station",
+      "rides": 48,
+      "nightShare": 0.39,
+      "durationMin": 36.4
+    },
+    {
+      "month": 9,
+      "corridor": "river",
+      "rides": 61.5,
+      "nightShare": 0.28,
+      "durationMin": 42.1
+    },
+    {
+      "month": 9,
+      "corridor": "wutong",
+      "rides": 48.8,
+      "nightShare": 0.33,
+      "durationMin": 33.1
+    },
+    {
+      "month": 9,
+      "corridor": "harbor",
+      "rides": 36,
+      "nightShare": 0.42,
+      "durationMin": 28.1
+    },
+    {
+      "month": 9,
+      "corridor": "station",
+      "rides": 42.4,
+      "nightShare": 0.38,
+      "durationMin": 36.1
+    },
+    {
+      "month": 10,
+      "corridor": "river",
+      "rides": 55.1,
+      "nightShare": 0.28,
+      "durationMin": 41.9
+    },
+    {
+      "month": 10,
+      "corridor": "wutong",
+      "rides": 43.7,
+      "nightShare": 0.33,
+      "durationMin": 32.9
+    },
+    {
+      "month": 10,
+      "corridor": "harbor",
+      "rides": 32.3,
+      "nightShare": 0.42,
+      "durationMin": 27.9
+    },
+    {
+      "month": 10,
+      "corridor": "station",
+      "rides": 38,
+      "nightShare": 0.38,
+      "durationMin": 35.9
+    },
+    {
+      "month": 11,
+      "corridor": "river",
+      "rides": 45.2,
+      "nightShare": 0.27,
+      "durationMin": 41.5
+    },
+    {
+      "month": 11,
+      "corridor": "wutong",
+      "rides": 35.9,
+      "nightShare": 0.32,
+      "durationMin": 32.5
+    },
+    {
+      "month": 11,
+      "corridor": "harbor",
+      "rides": 26.5,
+      "nightShare": 0.41,
+      "durationMin": 27.5
+    },
+    {
+      "month": 11,
+      "corridor": "station",
+      "rides": 31.2,
+      "nightShare": 0.37,
+      "durationMin": 35.5
+    },
+    {
+      "month": 12,
+      "corridor": "river",
+      "rides": 37.1,
+      "nightShare": 0.26,
+      "durationMin": 41.2
+    },
+    {
+      "month": 12,
+      "corridor": "wutong",
+      "rides": 29.4,
+      "nightShare": 0.31,
+      "durationMin": 32.2
+    },
+    {
+      "month": 12,
+      "corridor": "harbor",
+      "rides": 21.8,
+      "nightShare": 0.4,
+      "durationMin": 27.2
+    },
+    {
+      "month": 12,
+      "corridor": "station",
+      "rides": 25.6,
+      "nightShare": 0.36,
+      "durationMin": 35.2
+    }
+  ]
+}
