@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" role="img" aria-label="雾港夜话栏目台标：提灯与渡轮水波">
+  <title>雾港夜话 · 萤火放映社（虚构栏目与出品方）</title>
+  <rect x="0" y="0" width="64" height="64" rx="18" fill="#0B1026"></rect>
+  <path d="M10 50 Q20 44 30 50 T54 50" fill="none" stroke="#3FB8B0" stroke-width="2.4" stroke-linecap="round"></path>
+  <path d="M12 57 Q22 52 32 57 T54 57" fill="none" stroke="#3FB8B0" stroke-width="1.8" stroke-linecap="round" opacity="0.6"></path>
+  <path d="M20 44 L24 36 L40 36 L44 44 Z" fill="#131A38" stroke="#9AA6BF" stroke-width="1.4"></path>
+  <path d="M36 20 L44 20 L46 28 L34 28 Z" fill="#FFD27A"></path>
+  <path d="M40 12 L40 20" stroke="#FFD27A" stroke-width="2" stroke-linecap="round"></path>
+  <circle cx="40" cy="24" r="9" fill="#FFD27A" opacity="0.28"></circle>
+  <text x="78" y="31" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#0B1026">雾港夜话</text>
+  <text x="79" y="50" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#5A6472">WUGANG NIGHT TALKS · EP.07</text>
+</svg>

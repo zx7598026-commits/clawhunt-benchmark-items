@@ -1,0 +1,131 @@
+{
+  "version": "1.0.0",
+  "canvas": {
+    "w": 960,
+    "h": 540,
+    "safe": 48
+  },
+  "styles": {
+    "nameplate": {
+      "label": "名牌条",
+      "anchor": {
+        "x": 48,
+        "y": 398,
+        "w": 440,
+        "h": 92
+      },
+      "colors": {
+        "bg": "#131A38",
+        "fg": "#FFF7E6",
+        "accent": "#FFD27A",
+        "sub": "#9AA6BF"
+      },
+      "fontSize": 30,
+      "subSize": 18,
+      "radius": 14,
+      "maxChars": 26,
+      "bgOpacity": 0.9,
+      "enter": {
+        "type": "slide",
+        "from": -40,
+        "duration": 0.45,
+        "easing": "easeOutCubic"
+      },
+      "exit": {
+        "type": "slide",
+        "to": -40,
+        "duration": 0.3,
+        "easing": "easeInCubic"
+      }
+    },
+    "quote": {
+      "label": "引语条",
+      "anchor": {
+        "x": 96,
+        "y": 64,
+        "w": 768,
+        "h": 172
+      },
+      "colors": {
+        "bg": "#131A38",
+        "fg": "#FFF7E6",
+        "accent": "#3FB8B0",
+        "mark": "#3FB8B0"
+      },
+      "fontSize": 28,
+      "radius": 18,
+      "maxChars": 46,
+      "bgOpacity": 0.88,
+      "enter": {
+        "type": "wipe",
+        "duration": 0.6,
+        "easing": "easeInOutQuad"
+      },
+      "exit": {
+        "type": "wipe",
+        "duration": 0.35,
+        "easing": "easeInOutQuad"
+      }
+    },
+    "dialogue": {
+      "label": "对话条",
+      "anchor": {
+        "x": 180,
+        "y": 444,
+        "w": 600,
+        "h": 84
+      },
+      "colors": {
+        "bg": "#131A38",
+        "fg": "#FFF7E6",
+        "accent": "#FF6B5A"
+      },
+      "fontSize": 26,
+      "radius": 42,
+      "maxChars": 34,
+      "bgOpacity": 0.9,
+      "enter": {
+        "type": "rise",
+        "from": 16,
+        "duration": 0.35,
+        "easing": "easeOutQuad"
+      },
+      "exit": {
+        "type": "rise",
+        "to": -12,
+        "duration": 0.25,
+        "easing": "easeInQuad"
+      }
+    },
+    "chapter": {
+      "label": "章节角标",
+      "anchor": {
+        "x": 48,
+        "y": 48,
+        "w": 300,
+        "h": 56
+      },
+      "colors": {
+        "bg": "#3FB8B0",
+        "fg": "#0B1026",
+        "accent": "#0B1026"
+      },
+      "fontSize": 20,
+      "radius": 10,
+      "maxChars": 18,
+      "bgOpacity": 1,
+      "enter": {
+        "type": "scale",
+        "from": 0.92,
+        "duration": 0.4,
+        "easing": "easeOutCubic"
+      },
+      "exit": {
+        "type": "scale",
+        "to": 0.94,
+        "duration": 0.25,
+        "easing": "easeInQuad"
+      }
+    }
+  }
+}

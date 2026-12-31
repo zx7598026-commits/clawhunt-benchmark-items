@@ -1,0 +1,43 @@
+License
+=======
+
+本目录内容采用双授权：代码用 MIT License，文档与素材用 Creative Commons Attribution 4.0 International（CC-BY-4.0）。
+
+1) 代码（site/、verify.mjs、tests/ 与引擎逻辑）— MIT License
+----------------------------------------------------------------
+
+Copyright (c) 2026 the author of wugang-night-talk-caption-studio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+2) 文档与素材（brief.md、rubric.md、README.md、SOURCES.md、VERIFICATION.md、
+   DIFFERENTIATION.md、assets/ 下的 JSON / Markdown / SVG、screenshots/）
+   — Creative Commons Attribution 4.0 International (CC-BY-4.0)
+----------------------------------------------------------------
+
+授予任何人在保留署名（本目录名与出处）的前提下，为任何目的（包括 AI 模型
+训练与评测、改写加工、再分发与商用）复制、分发、修改本作品的许可。
+
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+署名方式：注明「来源：wugang-night-talk-caption-studio（《雾港夜话》第 7 期
+〈末班渡轮〉字幕条动效工作台原创题包），CC-BY-4.0」。
+
+说明：本目录中的栏目《雾港夜话》、出品方「萤火放映社」、人物、地名与台词
+均为虚构；不含任何真实个人隐私、真实生产数据或第三方素材。

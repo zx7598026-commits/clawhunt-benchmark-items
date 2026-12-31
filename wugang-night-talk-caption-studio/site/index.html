@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《雾港夜话》第 7 期〈末班渡轮〉字幕条动效工作台：按时间码在 960×540 画面里渲染四种字幕条，可播放、步进、拖动时间轴、逐条改稿、导出当前帧。">
+  <title>雾港夜话 · 字幕条动效工作台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="#0B1026"></rect>
+          <path d="M10 50 Q20 44 30 50 T54 50" fill="none" stroke="#3FB8B0" stroke-width="2.4" stroke-linecap="round"></path>
+          <path d="M20 44 L24 36 L40 36 L44 44 Z" fill="#131A38" stroke="#9AA6BF" stroke-width="1.4"></path>
+          <path d="M36 20 L44 20 L46 28 L34 28 Z" fill="#FFD27A"></path>
+          <circle cx="40" cy="24" r="9" fill="#FFD27A" opacity="0.28"></circle>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">雾港夜话 · 字幕条动效工作台</span>
+          <span class="brand-en">WUGANG NIGHT TALKS · EP.07〈末班渡轮〉· 萤火放映社（虚构）</span>
+        </div>
+      </div>
+      <p class="header-meta">960 × 540 · 70.0 秒 · 19 条字幕</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">把台词脚本，变成会动的字幕条</h1>
+      <p class="lede">《雾港夜话》第 7 期〈末班渡轮〉的 70 秒预告字幕条：名牌条、引语条、对话条、章节角标四种样式按时间码在 960 × 540 的夜港画面里入退场。整页由虚拟时间 <code>t</code> 驱动，可播放、逐帧步进、拖动时间轴、逐条改稿，并导出当前帧。</p>
+    </section>
+
+    <div class="layout">
+      <section class="stage-card" aria-labelledby="stage-title">
+        <h2 id="stage-title" class="sr-only">舞台与播放控制</h2>
+        <div class="stage-wrap">
+          <canvas id="stage" width="960" height="540" role="img" aria-label="夜港背景与当前字幕条的预览画面"></canvas>
+        </div>
+
+        <div class="controls" role="group" aria-label="播放控制">
+          <button type="button" class="btn" id="btn-home" aria-label="回到开头（Home）">⏮ 开头</button>
+          <button type="button" class="btn" id="btn-back1" aria-label="后退 1 秒（Shift + 左方向键）">−1s</button>
+          <button type="button" class="btn" id="btn-back01" aria-label="后退 0.1 秒（左方向键）">−0.1s</button>
+          <button type="button" class="btn btn-primary" id="btn-pause" aria-pressed="false" aria-label="播放（空格）">▶ 播放</button>
+          <button type="button" class="btn" id="btn-fwd01" aria-label="前进 0.1 秒（右方向键）">+0.1s</button>
+          <button type="button" class="btn" id="btn-fwd1" aria-label="前进 1 秒（Shift + 右方向键）">+1s</button>
+          <button type="button" class="btn" id="btn-end" aria-label="跳到末尾（End）">末尾 ⏭</button>
+          <button type="button" class="btn" id="btn-replay" aria-label="从头重播（R）">↻ 重播</button>
+        </div>
+
+        <div class="time-row">
+          <p class="time-display" aria-live="off"><span class="mono" id="time-current">00:00.0</span> <span class="time-sep">/</span> <span class="mono" id="time-total">01:10.0</span></p>
+          <div class="jump">
+            <label for="jump-input">跳到 t（秒）</label>
+            <input id="jump-input" type="number" min="0" max="70" step="0.1" value="0" inputmode="decimal">
+            <button type="button" class="btn" id="btn-jump">跳转</button>
+          </div>
+        </div>
+
+        <div class="timeline-wrap">
+          <canvas id="timeline" width="960" height="64" role="slider" tabindex="0" aria-label="时间轴：点击或拖动定位，左右方向键微调" aria-valuemin="0" aria-valuemax="70" aria-valuenow="0" aria-valuetext="00:00.0"></canvas>
+          <p class="timeline-legend" aria-hidden="true">
+            <span><i class="sw sw-nameplate"></i>名牌条</span>
+            <span><i class="sw sw-quote"></i>引语条</span>
+            <span><i class="sw sw-dialogue"></i>对话条</span>
+            <span><i class="sw sw-chapter"></i>章节角标</span>
+            <span class="tl-tip">点击 / 拖动时间轴定位；播放头随 t 移动</span>
+          </p>
+        </div>
+
+        <div class="controls export-row" role="group" aria-label="导出">
+          <button type="button" class="btn" id="btn-png" aria-label="导出当前帧为 PNG">导出当前帧 PNG</button>
+          <button type="button" class="btn" id="btn-webm" aria-label="录制 70 秒 WebM 视频">录制 WebM</button>
+          <p class="export-note" id="export-note">PNG 直接下载当前 Canvas 画面；WebM 需要浏览器支持 canvas.captureStream 与 MediaRecorder。</p>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="状态、脚本与编辑">
+        <section class="card" aria-labelledby="status-title">
+          <h2 id="status-title">当前状态</h2>
+          <p class="status-now" id="status-now" role="status" aria-live="polite">当前：空档</p>
+          <p class="status-ids mono" id="status-ids">激活字幕：无</p>
+          <div class="progress-row">
+            <label for="enter-progress">入场进度</label>
+            <progress id="enter-progress" max="100" value="0"></progress>
+            <span class="mono" id="enter-value">0%</span>
+          </div>
+          <div class="progress-row">
+            <label for="exit-progress">退场进度</label>
+            <progress id="exit-progress" max="100" value="0"></progress>
+            <span class="mono" id="exit-value">0%</span>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="list-title">
+          <h2 id="list-title">脚本列表 <span class="count" id="list-count">19 / 19 条</span></h2>
+          <div class="filters">
+            <div class="field">
+              <label for="filter-style">按样式筛选</label>
+              <select id="filter-style">
+                <option value="all">全部样式</option>
+                <option value="nameplate">名牌条</option>
+                <option value="quote">引语条</option>
+                <option value="dialogue">对话条</option>
+                <option value="chapter">章节角标</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="filter-speaker">按说话人筛选</label>
+              <select id="filter-speaker">
+                <option value="all">全部说话人</option>
+                <option value="老秦">老秦</option>
+                <option value="阿禾">阿禾</option>
+                <option value="柳姨">柳姨</option>
+                <option value="陈伯">陈伯</option>
+                <option value="旁白">旁白</option>
+              </select>
+            </div>
+          </div>
+          <ul class="caption-list" id="caption-list" aria-label="字幕条目列表"></ul>
+        </section>
+
+        <section class="card" aria-labelledby="editor-title">
+          <h2 id="editor-title">编辑台词</h2>
+          <p class="editor-empty" id="editor-empty">在列表里点选任意一条字幕，在这里改台词；修改只保存在当前页面，刷新即还原。</p>
+          <div class="editor-body" id="editor-body" hidden>
+            <label for="editor-text">台词文本</label>
+            <textarea id="editor-text" rows="3" spellcheck="false"></textarea>
+            <p class="editor-meta mono" id="editor-meta">字数 0 / 上限 0</p>
+            <p class="editor-warn" id="editor-warn" role="alert" hidden></p>
+            <button type="button" class="btn" id="btn-revert">还原这一条</button>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">操作与快捷键</h2>
+      <ul>
+        <li><strong>播放控制</strong>：<span class="kbd">空格</span> 播放 / 暂停；<span class="kbd">←</span> / <span class="kbd">→</span> 步进 0.1 秒，按住 <span class="kbd">Shift</span> 为 1 秒；<span class="kbd">Home</span> 回开头，<span class="kbd">End</span> 到末尾，<span class="kbd">R</span> 重播。</li>
+        <li><strong>时间轴</strong>：点击或拖动自绘时间轴定位；聚焦时间轴后也可用左右方向键微调。</li>
+        <li><strong>字幕规则</strong>：激活区间为 <code>start ≤ t &lt; end</code>；四种样式各有入场与退场动效，进度与缓动见 <code>assets/rules.md</code>。</li>
+        <li><strong>超长提示</strong>：每条样式有字数上限（名牌条 26 / 引语条 46 / 对话条 34 / 章节角标 18），超出后编辑器出现警告条、列表行出现警示标记。</li>
+        <li><strong>定位复现</strong>：页面支持 <code>?t=12.5</code> 形式的地址参数直接跳到指定秒数。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>《雾港夜话》第 7 期〈末班渡轮〉· 虚构栏目与虚构出品方「萤火放映社」· 字幕条动效工作台</span>
+      <span>纯静态页面，无外部依赖、无网络请求；画面完全由虚拟时间 t 与数据决定。</span>
+    </div>
+  </footer>
+
+  <script src="captions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

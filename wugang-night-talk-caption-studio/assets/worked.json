@@ -1,0 +1,318 @@
+{
+  "title": "手算样例（与 rules.md 第 5 节同一内容）",
+  "duration": 70,
+  "points": [
+    {
+      "t": 0.2,
+      "state": {
+        "t": 0.2,
+        "active": [
+          {
+            "id": "c01",
+            "style": "chapter",
+            "speaker": "旁白",
+            "text": "第一章 · 末班渡轮",
+            "enterRaw": 0.5,
+            "enterEased": 0.875,
+            "exitRaw": 0,
+            "exitEased": 0,
+            "x": 48,
+            "y": 48,
+            "w": 300,
+            "h": 56,
+            "offsetX": 0,
+            "offsetY": 0,
+            "scale": 0.99,
+            "wipe": 1,
+            "opacity": 0.875
+          }
+        ]
+      }
+    },
+    {
+      "t": 2.9,
+      "state": {
+        "t": 2.9,
+        "active": [
+          {
+            "id": "c01",
+            "style": "chapter",
+            "speaker": "旁白",
+            "text": "第一章 · 末班渡轮",
+            "enterRaw": 1,
+            "enterEased": 1,
+            "exitRaw": 0.6,
+            "exitEased": 0.36,
+            "x": 48,
+            "y": 48,
+            "w": 300,
+            "h": 56,
+            "offsetX": 0,
+            "offsetY": 0,
+            "scale": 0.9784,
+            "wipe": 1,
+            "opacity": 0.64
+          }
+        ]
+      }
+    },
+    {
+      "t": 6.5,
+      "state": {
+        "t": 6.5,
+        "active": []
+      }
+    },
+    {
+      "t": 6.9,
+      "state": {
+        "t": 6.9,
+        "active": [
+          {
+            "id": "c03",
+            "style": "dialogue",
+            "speaker": "老秦",
+            "text": "末班船十一点半开，风大就再晚一刻。",
+            "enterRaw": 0.2857,
+            "enterEased": 0.4898,
+            "exitRaw": 0,
+            "exitEased": 0,
+            "x": 180,
+            "y": 444,
+            "w": 600,
+            "h": 84,
+            "offsetX": 0,
+            "offsetY": 8.1632,
+            "scale": 1,
+            "wipe": 1,
+            "opacity": 0.4898
+          }
+        ]
+      }
+    },
+    {
+      "t": 12.6,
+      "state": {
+        "t": 12.6,
+        "active": [
+          {
+            "id": "c04",
+            "style": "quote",
+            "speaker": "老秦",
+            "text": "这条水路我摇了二十六年，闭着眼也知道哪块礁石会响。",
+            "enterRaw": 1,
+            "enterEased": 1,
+            "exitRaw": 0,
+            "exitEased": 0,
+            "x": 96,
+            "y": 64,
+            "w": 768,
+            "h": 172,
+            "offsetX": 0,
+            "offsetY": 0,
+            "scale": 1,
+            "wipe": 1,
+            "opacity": 1
+          }
+        ]
+      }
+    },
+    {
+      "t": 14.95,
+      "state": {
+        "t": 14.95,
+        "active": [
+          {
+            "id": "c05",
+            "style": "nameplate",
+            "speaker": "阿禾",
+            "text": "阿禾｜随船录音师",
+            "enterRaw": 0.3333,
+            "enterEased": 0.7037,
+            "exitRaw": 0,
+            "exitEased": 0,
+            "x": 48,
+            "y": 398,
+            "w": 440,
+            "h": 92,
+            "offsetX": -11.852,
+            "offsetY": 0,
+            "scale": 1,
+            "wipe": 1,
+            "opacity": 1
+          }
+        ]
+      }
+    },
+    {
+      "t": 17.45,
+      "state": {
+        "t": 17.45,
+        "active": [
+          {
+            "id": "c05",
+            "style": "nameplate",
+            "speaker": "阿禾",
+            "text": "阿禾｜随船录音师",
+            "enterRaw": 1,
+            "enterEased": 1,
+            "exitRaw": 0.5,
+            "exitEased": 0.125,
+            "x": 48,
+            "y": 398,
+            "w": 440,
+            "h": 92,
+            "offsetX": -5,
+            "offsetY": 0,
+            "scale": 1,
+            "wipe": 1,
+            "opacity": 0.875
+          }
+        ]
+      }
+    },
+    {
+      "t": 21.4,
+      "state": {
+        "t": 21.4,
+        "active": []
+      }
+    },
+    {
+      "t": 27,
+      "state": {
+        "t": 27,
+        "active": [
+          {
+            "id": "c08",
+            "style": "chapter",
+            "speaker": "旁白",
+            "text": "第二章 · 雾起",
+            "enterRaw": 1,
+            "enterEased": 1,
+            "exitRaw": 0,
+            "exitEased": 0,
+            "x": 48,
+            "y": 48,
+            "w": 300,
+            "h": 56,
+            "offsetX": 0,
+            "offsetY": 0,
+            "scale": 1,
+            "wipe": 1,
+            "opacity": 1
+          }
+        ]
+      }
+    },
+    {
+      "t": 65.4,
+      "state": {
+        "t": 65.4,
+        "active": []
+      }
+    },
+    {
+      "t": 69.9,
+      "state": {
+        "t": 69.9,
+        "active": [
+          {
+            "id": "c19",
+            "style": "quote",
+            "speaker": "旁白",
+            "text": "雾港夜话，今晚就聊到这里。",
+            "enterRaw": 1,
+            "enterEased": 1,
+            "exitRaw": 0.7143,
+            "exitEased": 0.8367,
+            "x": 96,
+            "y": 64,
+            "w": 768,
+            "h": 172,
+            "offsetX": 0,
+            "offsetY": 0,
+            "scale": 1,
+            "wipe": 0.1633,
+            "opacity": 1
+          }
+        ]
+      }
+    },
+    {
+      "t": 70,
+      "state": {
+        "t": 70,
+        "active": []
+      }
+    }
+  ],
+  "overflowCases": [
+    {
+      "style": "quote",
+      "text": "雾一起来，灯就成了唯一的坐标，船跟着灯走，人跟着船走，谁也不肯先回家，谁也不肯先说再见，直到雾散。",
+      "note": "引语条上限 46，超出 3 字",
+      "expected": {
+        "count": 49,
+        "limit": 46,
+        "overflow": true,
+        "excess": 3
+      }
+    },
+    {
+      "style": "dialogue",
+      "text": "末班船十一点半开，风大就再晚一刻，雨大就再等等，等不到人也要开船回家。",
+      "note": "对话条上限 34，超出 1 字",
+      "expected": {
+        "count": 35,
+        "limit": 34,
+        "overflow": true,
+        "excess": 1
+      }
+    }
+  ],
+  "inLimit": [
+    {
+      "style": "quote",
+      "text": "雾港夜话，今晚就聊到这里。",
+      "expected": {
+        "count": 13,
+        "limit": 46,
+        "overflow": false,
+        "excess": 0
+      }
+    },
+    {
+      "style": "chapter",
+      "text": "第一章 · 末班渡轮",
+      "expected": {
+        "count": 10,
+        "limit": 18,
+        "overflow": false,
+        "excess": 0
+      }
+    }
+  ],
+  "timeSamples": [
+    {
+      "t": 0,
+      "text": "00:00.0"
+    },
+    {
+      "t": 12.5,
+      "text": "00:12.5"
+    },
+    {
+      "t": 6.5,
+      "text": "00:06.5"
+    },
+    {
+      "t": 59.96,
+      "text": "01:00.0"
+    },
+    {
+      "t": 70,
+      "text": "01:10.0"
+    }
+  ]
+}

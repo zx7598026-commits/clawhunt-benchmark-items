@@ -1,0 +1,96 @@
+{
+  "name": "雾港夜话 · 字幕条工作台 · 设计变量",
+  "version": "1.0.0",
+  "description": "夜港场景与字幕条的色板、字阶、间距、圆角与安全边距。site/styles.css 与 site/app.js 的取值逐项对应。",
+  "colors": {
+    "night": "#0B1026",
+    "night2": "#131A38",
+    "night3": "#1B2140",
+    "mist": "#9AA6BF",
+    "fog": "#2A3358",
+    "lamp": "#FFD27A",
+    "lampInk": "#2A1D05",
+    "teal": "#3FB8B0",
+    "tealInk": "#04211F",
+    "coral": "#FF6B5A",
+    "paper": "#FFF7E6",
+    "muted": "#8590AD",
+    "line": "#2C3560",
+    "ok": "#7FD8A0",
+    "warn": "#FF8A70",
+    "water": "#12305A"
+  },
+  "type": {
+    "title": 30,
+    "quote": 28,
+    "dialogue": 26,
+    "chapter": 20,
+    "panel": 14,
+    "small": 12,
+    "mono": 13
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "radius": {
+    "card": 18,
+    "chip": 12,
+    "pill": 999,
+    "stage": 16
+  },
+  "stage": {
+    "w": 960,
+    "h": 540,
+    "safe": 48
+  },
+  "contrast": [
+    {
+      "fg": "paper",
+      "bg": "night2",
+      "ratio": 15.98,
+      "need": 4.5
+    },
+    {
+      "fg": "mist",
+      "bg": "night2",
+      "ratio": 6.96,
+      "need": 4.5
+    },
+    {
+      "fg": "night",
+      "bg": "teal",
+      "ratio": 7.79,
+      "need": 4.5
+    },
+    {
+      "fg": "lamp",
+      "bg": "night2",
+      "ratio": 11.97,
+      "need": 4.5
+    },
+    {
+      "fg": "coral",
+      "bg": "night2",
+      "ratio": 6.09,
+      "need": 3
+    },
+    {
+      "fg": "paper",
+      "bg": "night",
+      "ratio": 17.65,
+      "need": 4.5
+    },
+    {
+      "fg": "muted",
+      "bg": "night",
+      "ratio": 5.9,
+      "need": 4.5
+    }
+  ]
+}
