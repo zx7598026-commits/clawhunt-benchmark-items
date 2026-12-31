@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" role="img" aria-label="弦月唱片行标志：一弯月牙与唱片音轨">
+  <title>弦月唱片行 XIANYUE RECORDS</title>
+  <rect x="0" y="0" width="64" height="64" rx="18" fill="#101014"></rect>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#F3EBDD" stroke-width="1.6" opacity="0.35"></circle>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#F3EBDD" stroke-width="1.6" opacity="0.5"></circle>
+  <circle cx="32" cy="32" r="8" fill="none" stroke="#FF5A3C" stroke-width="2.6"></circle>
+  <circle cx="32" cy="32" r="2.4" fill="#FF5A3C"></circle>
+  <path d="M44 18 A17 17 0 1 0 44 46 A13 13 0 1 1 44 18 Z" fill="#E8FF59"></path>
+  <text x="78" y="32" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#101014">弦月唱片行</text>
+  <text x="79" y="50" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1.8" fill="#5C5446">XIANYUE RECORDS · 黑胶夜市 2027</text>
+</svg>

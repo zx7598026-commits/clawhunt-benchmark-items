@@ -1,0 +1,370 @@
+{
+  "brand": {
+    "name": "弦月唱片行",
+    "en": "XIANYUE RECORDS",
+    "studio": "折线事务所（虚构设计工作室）",
+    "note": "全套活动、阵容、摊位、票务与场地均为虚构演示数据。"
+  },
+  "meta": {
+    "event": "黑胶夜市 2027",
+    "en": "VINYL NIGHT MARKET 2027",
+    "dates": "2027.05.15 — 05.16",
+    "daysLabel": "周六 · 周日",
+    "venue": "滨江旧纱厂 3 号仓",
+    "venueNote": "虚构场地 · 江边旧厂房改造",
+    "hours": "每日 13:00 – 22:00",
+    "slogan": "把唱针放下去，让夜市转起来",
+    "ticker": [
+      "黑胶夜市 2027",
+      "8 组现场演出",
+      "12 个摊位",
+      "两日通票",
+      "滨江旧纱厂 3 号仓",
+      "每日 13:00–22:00",
+      "弦月唱片行 主办"
+    ],
+    "pinned": "扫码入场 · 现场领取手环",
+    "year": 2027
+  },
+  "stages": [
+    {
+      "id": "main",
+      "name": "主舞台",
+      "en": "MAIN STAGE",
+      "colorKey": "coral"
+    },
+    {
+      "id": "terrace",
+      "name": "露台舞台",
+      "en": "TERRACE STAGE",
+      "colorKey": "mint"
+    }
+  ],
+  "days": [
+    {
+      "id": "sat",
+      "label": "周六",
+      "date": "2027-05-15",
+      "short": "SAT"
+    },
+    {
+      "id": "sun",
+      "label": "周日",
+      "date": "2027-05-16",
+      "short": "SUN"
+    }
+  ],
+  "lineup": [
+    {
+      "id": "a01",
+      "name": "雾岛电台",
+      "genre": "氛围电子",
+      "stage": "main",
+      "day": "sat",
+      "start": "13:30",
+      "end": "15:00",
+      "origin": "雾岛",
+      "blurb": "用老式收音机的噪声铺出一片海雾。",
+      "colorKey": "coral"
+    },
+    {
+      "id": "a02",
+      "name": "蓝盐三重奏",
+      "genre": "爵士三重奏",
+      "stage": "main",
+      "day": "sat",
+      "start": "16:00",
+      "end": "17:30",
+      "origin": "盐湾",
+      "blurb": "钢琴、贝斯与鼓刷的三重对话。",
+      "colorKey": "yellow"
+    },
+    {
+      "id": "a03",
+      "name": "月台十四",
+      "genre": "合成器流行",
+      "stage": "main",
+      "day": "sat",
+      "start": "19:00",
+      "end": "20:30",
+      "origin": "旧港",
+      "blurb": "站台广播长大的少年，把末班车写成了副歌。",
+      "colorKey": "violet"
+    },
+    {
+      "id": "a04",
+      "name": "慢车司机",
+      "genre": "慢摇民谣",
+      "stage": "terrace",
+      "day": "sat",
+      "start": "20:30",
+      "end": "21:30",
+      "origin": "雪岭",
+      "blurb": "一把木吉他，车速永远不超过四十。",
+      "colorKey": "mint"
+    },
+    {
+      "id": "a05",
+      "name": "北纬三十度",
+      "genre": "后摇",
+      "stage": "main",
+      "day": "sun",
+      "start": "14:00",
+      "end": "15:30",
+      "origin": "北纬镇",
+      "blurb": "没有主唱，只有越走越远的吉他。",
+      "colorKey": "violet"
+    },
+    {
+      "id": "a06",
+      "name": "猫眼石小组",
+      "genre": "城市放克",
+      "stage": "terrace",
+      "day": "sun",
+      "start": "15:30",
+      "end": "16:30",
+      "origin": "猫眼巷",
+      "blurb": "贝斯线像猫一样在巷子里绕来绕去。",
+      "colorKey": "yellow"
+    },
+    {
+      "id": "a07",
+      "name": "珊瑚噪点",
+      "genre": "噪音实验",
+      "stage": "terrace",
+      "day": "sun",
+      "start": "17:00",
+      "end": "18:00",
+      "origin": "珊瑚湾",
+      "blurb": "把海边的电流声接进合成器。",
+      "colorKey": "mint"
+    },
+    {
+      "id": "a08",
+      "name": "夜航船",
+      "genre": "梦幻流行",
+      "stage": "main",
+      "day": "sun",
+      "start": "18:30",
+      "end": "20:00",
+      "origin": "夜航码头",
+      "blurb": "压缩过的海浪声与一整面颤音墙。",
+      "colorKey": "coral"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "v01",
+      "stall": "A01",
+      "name": "月纹黑胶社",
+      "category": "黑胶",
+      "specialty": "日版七寸单曲与试听台"
+    },
+    {
+      "id": "v02",
+      "stall": "A02",
+      "name": "沟槽档案",
+      "category": "黑胶",
+      "specialty": "二手爵士原版与清洗服务"
+    },
+    {
+      "id": "v03",
+      "stall": "A03",
+      "name": "转速三十三",
+      "category": "黑胶",
+      "specialty": "独立厂牌现货与定制封套"
+    },
+    {
+      "id": "v04",
+      "stall": "B01",
+      "name": "深烘夜车",
+      "category": "咖啡",
+      "specialty": "手冲单品与冷萃罐"
+    },
+    {
+      "id": "v05",
+      "stall": "B02",
+      "name": "唱片与拿铁",
+      "category": "咖啡",
+      "specialty": "唱片主题特调拿铁"
+    },
+    {
+      "id": "v06",
+      "stall": "B03",
+      "name": "盐汽水吧",
+      "category": "咖啡",
+      "specialty": "气泡美式与海盐苏打"
+    },
+    {
+      "id": "v07",
+      "stall": "C01",
+      "name": "折页印刷所",
+      "category": "印刷",
+      "specialty": "孔版印刷海报与现场小志"
+    },
+    {
+      "id": "v08",
+      "stall": "C02",
+      "name": "铅字回响",
+      "category": "印刷",
+      "specialty": "活版字母与布面印章"
+    },
+    {
+      "id": "v09",
+      "stall": "C03",
+      "name": "墨迹地图",
+      "category": "印刷",
+      "specialty": "丝网印刷帆布袋"
+    },
+    {
+      "id": "v10",
+      "stall": "D01",
+      "name": "蜡线与针",
+      "category": "手作",
+      "specialty": "黑胶周边布袋与唱片垫"
+    },
+    {
+      "id": "v11",
+      "stall": "D02",
+      "name": "月相陶作",
+      "category": "手作",
+      "specialty": "月相杯垫与陶制唱片镇"
+    },
+    {
+      "id": "v12",
+      "stall": "D03",
+      "name": "针脚唱片柜",
+      "category": "手作",
+      "specialty": "十二寸唱片收纳箱"
+    }
+  ],
+  "vendorCategories": [
+    "黑胶",
+    "咖啡",
+    "印刷",
+    "手作"
+  ],
+  "tickets": [
+    {
+      "id": "t1",
+      "name": "早鸟单日票",
+      "price": 128,
+      "perTier": 4,
+      "perks": [
+        "单日入场手环 ×1",
+        "夜市导览折页 ×1",
+        "全场摊位通用"
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "双日通票",
+      "price": 228,
+      "perTier": 4,
+      "perks": [
+        "双日入场手环 ×1",
+        "主舞台前排区优先入场",
+        "两日时间表折页 ×1"
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "黑胶收藏套票",
+      "price": 388,
+      "perTier": 4,
+      "perks": [
+        "双日入场手环 ×1",
+        "限量黑胶合辑 12 寸 ×1",
+        "纪念月相唱片垫 ×1",
+        "主舞台前排区优先入场"
+      ]
+    }
+  ],
+  "orderRules": {
+    "minPerTier": 0,
+    "maxPerTier": 4,
+    "discountThreshold": 500,
+    "discountAmount": 40,
+    "currency": "¥"
+  },
+  "schedule": {
+    "sat": [
+      {
+        "start": "13:30",
+        "end": "15:00",
+        "stage": "main",
+        "act": "a01"
+      },
+      {
+        "start": "16:00",
+        "end": "17:30",
+        "stage": "main",
+        "act": "a02"
+      },
+      {
+        "start": "19:00",
+        "end": "20:30",
+        "stage": "main",
+        "act": "a03"
+      },
+      {
+        "start": "20:30",
+        "end": "21:30",
+        "stage": "terrace",
+        "act": "a04"
+      }
+    ],
+    "sun": [
+      {
+        "start": "14:00",
+        "end": "15:30",
+        "stage": "main",
+        "act": "a05"
+      },
+      {
+        "start": "15:30",
+        "end": "16:30",
+        "stage": "terrace",
+        "act": "a06"
+      },
+      {
+        "start": "17:00",
+        "end": "18:00",
+        "stage": "terrace",
+        "act": "a07"
+      },
+      {
+        "start": "18:30",
+        "end": "20:00",
+        "stage": "main",
+        "act": "a08"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "门票包含什么？",
+      "a": "三档票均为入场手环：早鸟单日票限单日；双日通票可两日入场并优先进入主舞台前排区；黑胶收藏套票另含限量黑胶合辑与纪念唱片垫，需在入口处凭票根领取。"
+    },
+    {
+      "q": "现场可以用现金吗？",
+      "a": "摊位与票务处均支持虚构的「弦月券」与扫码支付；现金仅在三号仓入口的兑换亭可用。"
+    },
+    {
+      "q": "可以带孩子来吗？",
+      "a": "可以。每日 18:00 前为全年龄时段，之后主舞台音量会调高，建议少年观众在露台舞台一侧活动。"
+    },
+    {
+      "q": "下雨会取消吗？",
+      "a": "活动在室内三号仓举行，露台舞台遇雨会移到仓内东侧副舞台，演出时间不变，以现场公告与官方账号为准。"
+    },
+    {
+      "q": "买的唱片可以寄存吗？",
+      "a": "入口处设有寄存处，每日 13:00–22:00 开放，凭手环免费寄存三件以内；贵重唱片建议自行携带。"
+    },
+    {
+      "q": "如何转票？",
+      "a": "未激活的手环可在票务处由持票人换取新的凭条一次，已激活或已领取权益的票不予更换。"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "name": "弦月唱片行 · 黑胶夜市 2027 · 设计变量",
+  "version": "1.0.0",
+  "description": "18 个语义色（含 8 个指定品牌色与两个浅底文字强调色）、4 个强调色、字阶表、间距刻度、圆角刻度与 20 组对比度记录。site/styles.css 与 assets/reference.svg 的取值逐项对应。",
+  "colors": {
+    "ink": "#101014",
+    "ink2": "#1B1B22",
+    "ink3": "#24242D",
+    "paper": "#F3EBDD",
+    "paper2": "#E9DFCC",
+    "paper3": "#D9CDB6",
+    "mutedDark": "#A7A29A",
+    "mutedLight": "#5C5446",
+    "coral": "#FF5A3C",
+    "coralInk": "#1A0A06",
+    "yellow": "#E8FF59",
+    "yellowInk": "#141800",
+    "violet": "#6C4CE0",
+    "violetInk": "#F1ECFF",
+    "mint": "#58D6B0",
+    "mintInk": "#06231B",
+    "coralText": "#B93A20",
+    "violetText": "#5B3AC4"
+  },
+  "accents": {
+    "coral": "#FF5A3C",
+    "yellow": "#E8FF59",
+    "violet": "#6C4CE0",
+    "mint": "#58D6B0"
+  },
+  "type": {
+    "display": {
+      "size": 176,
+      "lineHeight": 168,
+      "weight": 900,
+      "tracking": -4,
+      "use": "hero 叠排标题"
+    },
+    "h2": {
+      "size": 56,
+      "lineHeight": 64,
+      "weight": 800,
+      "tracking": -1,
+      "use": "区块标题"
+    },
+    "h3": {
+      "size": 24,
+      "lineHeight": 32,
+      "weight": 800,
+      "tracking": 0,
+      "use": "卡片标题"
+    },
+    "lead": {
+      "size": 20,
+      "lineHeight": 32,
+      "weight": 500,
+      "tracking": 0,
+      "use": "区块导语"
+    },
+    "body": {
+      "size": 16,
+      "lineHeight": 26,
+      "weight": 400,
+      "tracking": 0,
+      "use": "正文"
+    },
+    "small": {
+      "size": 13,
+      "lineHeight": 20,
+      "weight": 500,
+      "tracking": 0,
+      "use": "注释与标签"
+    },
+    "eyebrow": {
+      "size": 12,
+      "lineHeight": 16,
+      "weight": 700,
+      "tracking": 3.2,
+      "use": "眉题（全大写）"
+    },
+    "mono": {
+      "size": 14,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": 0,
+      "use": "编号 / 价格 / 时间"
+    }
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    72,
+    96
+  ],
+  "radius": {
+    "pill": 999,
+    "card": 20,
+    "panel": 28,
+    "chip": 12,
+    "ticket": 24
+  },
+  "grid": {
+    "canvas": 1440,
+    "margin": 96,
+    "content": 1248,
+    "cols": 12,
+    "col": 82,
+    "gutter": 24,
+    "pitch": 106
+  },
+  "font": {
+    "sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif",
+    "mono": "\"Cascadia Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "contrast": [
+    {
+      "fg": "paper",
+      "bg": "ink",
+      "ratio": 16.03,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "paper2",
+      "bg": "ink",
+      "ratio": 14.37,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "mutedDark",
+      "bg": "ink",
+      "ratio": 7.48,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "paper",
+      "bg": "ink2",
+      "ratio": 14.46,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "mutedDark",
+      "bg": "ink2",
+      "ratio": 6.75,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "paper",
+      "ratio": 16.03,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "ink",
+      "bg": "paper2",
+      "ratio": 14.37,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "mutedLight",
+      "bg": "paper",
+      "ratio": 6.31,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "coralInk",
+      "bg": "coral",
+      "ratio": 6.22,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "yellowInk",
+      "bg": "yellow",
+      "ratio": 16.27,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "violetInk",
+      "bg": "violet",
+      "ratio": 4.85,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "mintInk",
+      "bg": "mint",
+      "ratio": 9.23,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "coral",
+      "bg": "ink",
+      "ratio": 6.13,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "yellow",
+      "bg": "ink",
+      "ratio": 17.07,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "violet",
+      "bg": "ink",
+      "ratio": 3.39,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "mint",
+      "bg": "ink",
+      "ratio": 10.54,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "coral",
+      "bg": "ink2",
+      "ratio": 5.53,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "yellow",
+      "bg": "ink2",
+      "ratio": 15.39,
+      "need": 3,
+      "pass": true
+    },
+    {
+      "fg": "coralText",
+      "bg": "paper",
+      "ratio": 4.81,
+      "need": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "violetText",
+      "bg": "paper2",
+      "ratio": 5.58,
+      "need": 4.5,
+      "pass": true
+    }
+  ],
+  "tap": 44
+}

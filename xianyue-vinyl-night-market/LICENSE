@@ -1,0 +1,46 @@
+# 许可与授权说明 · 《弦月唱片行「黑胶夜市 2027」· 参考设计复刻 · 设计稿像素级复刻题包》
+
+题包目录：xianyue-vinyl-night-market/
+署名实体（Copyright holder）：**Xianyue Vinyl Night Market Benchmark Item**
+年份：2026
+
+本目录采用「代码 MIT + 文档与内容 CC-BY-4.0」的双许可。两部分许可范围互不重叠，均允许用于 AI 模型的训练、微调、评测与改写加工；再分发时请保留本文件的署名与许可声明。
+
+## 1. 代码：MIT License
+
+适用文件（含其后续修改版）：
+
+- site/index.html、site/styles.css、site/app.js
+- verify.mjs、tests/e2e_cdp.mjs
+
+```text
+MIT License
+
+Copyright (c) 2026 Xianyue Vinyl Night Market Benchmark Item
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+## 2. 文档与内容：CC-BY-4.0
+
+适用文件（含其后续修改版）：
+
+- brief.md、rubric.md、README.md、SOURCES.md、LICENSE、VERIFICATION.md、DIFFERENTIATION.md
+- assets/ 下全部文件：reference.svg、design-spec.md、data.json、worked.json、design-tokens.json、brand-logo.svg
+- screenshots/ 下全部归档截图
+
+许可要点（完整条款以 https://creativecommons.org/licenses/by/4.0/legalcode 为准）：
+
+- 你可以复制、再分发、改编、加工上述内容，包括用于商业目的与 AI 模型训练、微调、评测，无需另行取得许可。
+- 再分发或改编时须保留署名：**Xianyue Vinyl Night Market Benchmark Item（《弦月唱片行「黑胶夜市 2027」· 设计稿像素级复刻题包》）**，注明是否修改，并保留本许可声明或指向它的链接。
+- 不得使用「弦月唱片行 XIANYUE RECORDS」「折线事务所」等虚构名称暗示原作者为你背书。
+
+## 3. 原创与虚构声明
+
+- 本目录全部内容为原创自编；「弦月唱片行」「黑胶夜市 2027」「滨江旧纱厂 3 号仓」「折线事务所」、8 组阵容、12 个摊位、票档、FAQ 与全部文案均为虚构，不含真实品牌、真实音乐人、真实机构、真实地址、真实生产数据、有效凭证或个人隐私；如与现实中任何名称相同纯属巧合。
+- 未包含任何第三方素材、字体文件、图标库、图片或数据集；字体仅用系统字体栈。
+- 参考设计稿 `assets/reference.svg`、品牌标志 `assets/brand-logo.svg`、数据、文档与网页代码均为本题包作者原创，可追溯至本目录内的源文件。

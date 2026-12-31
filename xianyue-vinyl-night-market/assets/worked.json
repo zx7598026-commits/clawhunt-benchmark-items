@@ -1,0 +1,407 @@
+{
+  "title": "手算样例（与 design-spec.md 第 9 节同一内容）",
+  "grid": [
+    {
+      "expr": "colX(0)",
+      "value": 96,
+      "note": "第 1 列左边界"
+    },
+    {
+      "expr": "colX(3)",
+      "value": 414,
+      "note": "第 4 列左边界"
+    },
+    {
+      "expr": "colX(11)",
+      "value": 1262,
+      "note": "第 12 列左边界，右边 +82 = 1344 = 96 + 1248"
+    },
+    {
+      "expr": "spanW(4)",
+      "value": 400,
+      "note": "跨 4 列（票档卡片）"
+    },
+    {
+      "expr": "spanW(6)",
+      "value": 612,
+      "note": "跨 6 列（hero 艺术区）"
+    },
+    {
+      "expr": "spanW(12)",
+      "value": 1248,
+      "note": "跨 12 列（内容宽）"
+    }
+  ],
+  "lineupFilters": [
+    {
+      "stage": "all",
+      "day": "all",
+      "count": 8,
+      "ids": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a06",
+        "a07",
+        "a08"
+      ]
+    },
+    {
+      "stage": "main",
+      "day": "all",
+      "count": 5,
+      "ids": [
+        "a01",
+        "a02",
+        "a03",
+        "a05",
+        "a08"
+      ]
+    },
+    {
+      "stage": "terrace",
+      "day": "all",
+      "count": 3,
+      "ids": [
+        "a04",
+        "a06",
+        "a07"
+      ]
+    },
+    {
+      "stage": "all",
+      "day": "sat",
+      "count": 4,
+      "ids": [
+        "a01",
+        "a02",
+        "a03",
+        "a04"
+      ]
+    },
+    {
+      "stage": "all",
+      "day": "sun",
+      "count": 4,
+      "ids": [
+        "a05",
+        "a06",
+        "a07",
+        "a08"
+      ]
+    },
+    {
+      "stage": "main",
+      "day": "sat",
+      "count": 3,
+      "ids": [
+        "a01",
+        "a02",
+        "a03"
+      ]
+    }
+  ],
+  "vendorFilters": [
+    {
+      "category": "all",
+      "count": 12,
+      "stalls": [
+        "A01",
+        "A02",
+        "A03",
+        "B01",
+        "B02",
+        "B03",
+        "C01",
+        "C02",
+        "C03",
+        "D01",
+        "D02",
+        "D03"
+      ]
+    },
+    {
+      "category": "黑胶",
+      "count": 3,
+      "stalls": [
+        "A01",
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "category": "咖啡",
+      "count": 3,
+      "stalls": [
+        "B01",
+        "B02",
+        "B03"
+      ]
+    },
+    {
+      "category": "印刷",
+      "count": 3,
+      "stalls": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "category": "手作",
+      "count": 3,
+      "stalls": [
+        "D01",
+        "D02",
+        "D03"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "quantities": [
+        1,
+        0,
+        0
+      ],
+      "expected": {
+        "count": 1,
+        "subtotal": 128,
+        "discount": 0,
+        "total": 128
+      },
+      "money": {
+        "subtotal": "¥128",
+        "discount": "¥0",
+        "total": "¥128"
+      },
+      "lines": [
+        {
+          "id": "t1",
+          "qty": 1,
+          "subtotal": 128
+        },
+        {
+          "id": "t2",
+          "qty": 0,
+          "subtotal": 0
+        },
+        {
+          "id": "t3",
+          "qty": 0,
+          "subtotal": 0
+        }
+      ]
+    },
+    {
+      "quantities": [
+        1,
+        2,
+        0
+      ],
+      "expected": {
+        "count": 3,
+        "subtotal": 584,
+        "discount": 40,
+        "total": 544
+      },
+      "money": {
+        "subtotal": "¥584",
+        "discount": "¥40",
+        "total": "¥544"
+      },
+      "lines": [
+        {
+          "id": "t1",
+          "qty": 1,
+          "subtotal": 128
+        },
+        {
+          "id": "t2",
+          "qty": 2,
+          "subtotal": 456
+        },
+        {
+          "id": "t3",
+          "qty": 0,
+          "subtotal": 0
+        }
+      ]
+    },
+    {
+      "quantities": [
+        0,
+        1,
+        1
+      ],
+      "expected": {
+        "count": 2,
+        "subtotal": 616,
+        "discount": 40,
+        "total": 576
+      },
+      "money": {
+        "subtotal": "¥616",
+        "discount": "¥40",
+        "total": "¥576"
+      },
+      "lines": [
+        {
+          "id": "t1",
+          "qty": 0,
+          "subtotal": 0
+        },
+        {
+          "id": "t2",
+          "qty": 1,
+          "subtotal": 228
+        },
+        {
+          "id": "t3",
+          "qty": 1,
+          "subtotal": 388
+        }
+      ]
+    },
+    {
+      "quantities": [
+        1,
+        1,
+        1
+      ],
+      "expected": {
+        "count": 3,
+        "subtotal": 744,
+        "discount": 40,
+        "total": 704
+      },
+      "money": {
+        "subtotal": "¥744",
+        "discount": "¥40",
+        "total": "¥704"
+      },
+      "lines": [
+        {
+          "id": "t1",
+          "qty": 1,
+          "subtotal": 128
+        },
+        {
+          "id": "t2",
+          "qty": 1,
+          "subtotal": 228
+        },
+        {
+          "id": "t3",
+          "qty": 1,
+          "subtotal": 388
+        }
+      ]
+    }
+  ],
+  "heroGeometry": [
+    {
+      "name": "黑胶外圆",
+      "expected": {
+        "cx": 248,
+        "cy": 320,
+        "r": 232,
+        "left": 16,
+        "top": 88,
+        "right": 480,
+        "bottom": 552
+      }
+    },
+    {
+      "name": "轨道点（24°）",
+      "expected": {
+        "x": 518.41,
+        "y": 199.61
+      }
+    },
+    {
+      "name": "月相掩膜圆",
+      "expected": {
+        "cx": 504,
+        "cy": 132,
+        "r": 46
+      }
+    },
+    {
+      "name": "月相圆",
+      "expected": {
+        "cx": 486,
+        "cy": 142,
+        "r": 58
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "day": "sat",
+      "count": 4,
+      "main": 3,
+      "terrace": 1,
+      "rows": [
+        {
+          "start": "13:30",
+          "end": "15:00",
+          "stage": "main",
+          "act": "a01"
+        },
+        {
+          "start": "16:00",
+          "end": "17:30",
+          "stage": "main",
+          "act": "a02"
+        },
+        {
+          "start": "19:00",
+          "end": "20:30",
+          "stage": "main",
+          "act": "a03"
+        },
+        {
+          "start": "20:30",
+          "end": "21:30",
+          "stage": "terrace",
+          "act": "a04"
+        }
+      ]
+    },
+    {
+      "day": "sun",
+      "count": 4,
+      "main": 2,
+      "terrace": 2,
+      "rows": [
+        {
+          "start": "14:00",
+          "end": "15:30",
+          "stage": "main",
+          "act": "a05"
+        },
+        {
+          "start": "15:30",
+          "end": "16:30",
+          "stage": "terrace",
+          "act": "a06"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "stage": "terrace",
+          "act": "a07"
+        },
+        {
+          "start": "18:30",
+          "end": "20:00",
+          "stage": "main",
+          "act": "a08"
+        }
+      ]
+    }
+  ]
+}
