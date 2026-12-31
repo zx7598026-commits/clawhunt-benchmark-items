@@ -1,0 +1,406 @@
+{
+  "venue": "云岭矿物馆",
+  "version": "1.0.0",
+  "canvas": {
+    "width": 1440,
+    "height": 900,
+    "aspect": 1.6
+  },
+  "wallHeight": 4.5,
+  "eyeHeight": 1.65,
+  "halls": [
+    {
+      "id": "h1",
+      "name": "序厅「石之问」",
+      "shortName": "序厅",
+      "bounds": {
+        "xMin": -13,
+        "xMax": -3,
+        "zMin": -6,
+        "zMax": 6
+      },
+      "floor": "#2C3350",
+      "wall": "#3A4368",
+      "ceiling": "#1A2038",
+      "accent": "#FFD27A",
+      "pedestals": [
+        {
+          "exhibit": "e01",
+          "x": -9.5,
+          "z": -4.2,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e02",
+          "x": -9.5,
+          "z": 4.2,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e03",
+          "x": -5.5,
+          "z": -4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e04",
+          "x": -5.5,
+          "z": 4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "晶洞厅「晶体之美」",
+      "shortName": "晶洞厅",
+      "bounds": {
+        "xMin": 3,
+        "xMax": 13,
+        "zMin": -6,
+        "zMax": 6
+      },
+      "floor": "#262A4A",
+      "wall": "#443A72",
+      "ceiling": "#171A33",
+      "accent": "#C9B8FF",
+      "pedestals": [
+        {
+          "exhibit": "e05",
+          "x": 5.5,
+          "z": -4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e06",
+          "x": 5.5,
+          "z": 4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e07",
+          "x": 9.5,
+          "z": -4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e08",
+          "x": 9.5,
+          "z": 4.4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "name": "岩层厅「大地之书」",
+      "shortName": "岩层厅",
+      "bounds": {
+        "xMin": 17,
+        "xMax": 27,
+        "zMin": -6,
+        "zMax": 6
+      },
+      "floor": "#33302C",
+      "wall": "#4E463C",
+      "ceiling": "#1E1B18",
+      "accent": "#D9A066",
+      "pedestals": [
+        {
+          "exhibit": "e09",
+          "x": 20,
+          "z": -4,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        },
+        {
+          "exhibit": "e10",
+          "x": 23.5,
+          "z": 3.8,
+          "w": 1.4,
+          "h": 1,
+          "d": 1.4
+        }
+      ]
+    }
+  ],
+  "corridors": [
+    {
+      "id": "c12",
+      "connect": [
+        "h1",
+        "h2"
+      ],
+      "bounds": {
+        "xMin": -3,
+        "xMax": 3,
+        "zMin": -1.5,
+        "zMax": 1.5
+      },
+      "floor": "#333B5A",
+      "wall": "#3F486D",
+      "ceiling": "#1B2036",
+      "walkBounds": {
+        "xMin": -3.45,
+        "xMax": 3.45,
+        "zMin": -1.5,
+        "zMax": 1.5
+      },
+      "openX": true
+    },
+    {
+      "id": "c23",
+      "connect": [
+        "h2",
+        "h3"
+      ],
+      "bounds": {
+        "xMin": 13,
+        "xMax": 17,
+        "zMin": -1.5,
+        "zMax": 1.5
+      },
+      "floor": "#383630",
+      "wall": "#4A443B",
+      "ceiling": "#1C1A16",
+      "walkBounds": {
+        "xMin": 12.55,
+        "xMax": 17.45,
+        "zMin": -1.5,
+        "zMax": 1.5
+      },
+      "openX": true
+    }
+  ],
+  "doors": [
+    {
+      "id": "d12a",
+      "hall": "h1",
+      "wall": "xMax",
+      "at": -3,
+      "zCenter": 0,
+      "width": 3,
+      "height": 3.2
+    },
+    {
+      "id": "d12b",
+      "hall": "h2",
+      "wall": "xMin",
+      "at": 3,
+      "zCenter": 0,
+      "width": 3,
+      "height": 3.2
+    },
+    {
+      "id": "d23a",
+      "hall": "h2",
+      "wall": "xMax",
+      "at": 13,
+      "zCenter": 0,
+      "width": 3,
+      "height": 3.2
+    },
+    {
+      "id": "d23b",
+      "hall": "h3",
+      "wall": "xMin",
+      "at": 17,
+      "zCenter": 0,
+      "width": 3,
+      "height": 3.2
+    }
+  ],
+  "camera": {
+    "pos": [
+      -10,
+      1.65,
+      0
+    ],
+    "yaw": 90,
+    "pitch": 0,
+    "fov": 60,
+    "near": 0.1,
+    "far": 80
+  },
+  "movement": {
+    "speed": 3.6,
+    "dt": 0.1,
+    "margin": 0.45,
+    "turnSpeed": 90,
+    "pitchMin": -32,
+    "pitchMax": 32
+  },
+  "pick": {
+    "threshold": 44
+  },
+  "tour": {
+    "duration": 28,
+    "easing": "smoothstep",
+    "waypoints": [
+      {
+        "t": 0,
+        "pos": [
+          -10.5,
+          1.65,
+          0
+        ],
+        "yaw": 90,
+        "pitch": -4,
+        "label": "序厅入口"
+      },
+      {
+        "t": 4,
+        "pos": [
+          -6.5,
+          1.65,
+          -1.2
+        ],
+        "yaw": 72,
+        "pitch": -6,
+        "label": "序厅展台"
+      },
+      {
+        "t": 8,
+        "pos": [
+          -2,
+          1.65,
+          0
+        ],
+        "yaw": 90,
+        "pitch": -2,
+        "label": "门洞 1"
+      },
+      {
+        "t": 12,
+        "pos": [
+          4,
+          1.65,
+          0.6
+        ],
+        "yaw": 96,
+        "pitch": 0,
+        "label": "晶洞厅入口"
+      },
+      {
+        "t": 16,
+        "pos": [
+          7.5,
+          1.65,
+          -1.6
+        ],
+        "yaw": 128,
+        "pitch": -4,
+        "label": "星柱晶簇"
+      },
+      {
+        "t": 20,
+        "pos": [
+          11,
+          1.65,
+          0.2
+        ],
+        "yaw": 90,
+        "pitch": -3,
+        "label": "晶洞厅出口"
+      },
+      {
+        "t": 24,
+        "pos": [
+          15,
+          1.65,
+          0
+        ],
+        "yaw": 90,
+        "pitch": -2,
+        "label": "门洞 2"
+      },
+      {
+        "t": 28,
+        "pos": [
+          20.5,
+          1.65,
+          1.2
+        ],
+        "yaw": 118,
+        "pitch": -5,
+        "label": "岩层厅收尾"
+      }
+    ]
+  },
+  "lights": {
+    "day": {
+      "label": "日光",
+      "ambient": [
+        0.62,
+        0.65,
+        0.72
+      ],
+      "ambientK": 0.55,
+      "dir": [
+        0.35,
+        0.9,
+        0.25
+      ],
+      "dirColor": [
+        1,
+        0.96,
+        0.86
+      ],
+      "dirK": 0.85,
+      "specK": 0.45,
+      "specPower": 24,
+      "lampK": 0,
+      "bg": [
+        0.07,
+        0.09,
+        0.14
+      ]
+    },
+    "night": {
+      "label": "夜展",
+      "ambient": [
+        0.3,
+        0.34,
+        0.54
+      ],
+      "ambientK": 0.5,
+      "dir": [
+        -0.25,
+        0.85,
+        0.35
+      ],
+      "dirColor": [
+        0.95,
+        0.72,
+        0.42
+      ],
+      "dirK": 0.55,
+      "specK": 0.85,
+      "specPower": 48,
+      "lampK": 0.95,
+      "bg": [
+        0.03,
+        0.04,
+        0.09
+      ]
+    }
+  },
+  "walkableNote": "可行走区域 = 三个展厅 bounds（四边内缩 margin=0.45）+ 两条走廊 walkBounds（x 方向不内缩，便于穿过门洞）"
+}

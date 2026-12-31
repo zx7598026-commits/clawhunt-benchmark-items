@@ -1,0 +1,47 @@
+{
+  "name": "云岭矿物馆 · 设计代币",
+  "version": "1.0.0",
+  "colors": {
+    "ink": "#0E1220",
+    "night": "#141A2E",
+    "stone": "#2C3350",
+    "wall": "#3A4368",
+    "stoneLight": "#C9CCD8",
+    "paper": "#F5F1E6",
+    "mist": "#A6AEC4",
+    "warm": "#FFD27A",
+    "crystal": "#8E7CE0",
+    "crystalLight": "#C9B8FF",
+    "azure": "#3FB8B0",
+    "copper": "#2F9E8F",
+    "moss": "#7FA35A",
+    "rock": "#B08A5A",
+    "coral": "#FF6B5A",
+    "deep": "#123B3A"
+  },
+  "type": {
+    "display": { "size": 30, "lineHeight": 1.25, "weight": 800 },
+    "title": { "size": 20, "lineHeight": 1.3, "weight": 700 },
+    "body": { "size": 15, "lineHeight": 1.6, "weight": 400 },
+    "small": { "size": 12.5, "lineHeight": 1.5, "weight": 500 },
+    "mono": { "size": 12.5, "lineHeight": 1.5, "weight": 500, "family": "mono" }
+  },
+  "space": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24, "xxl": 32 },
+  "radius": { "chip": 10, "card": 18, "stage": 16, "button": 999 },
+  "contrast": [
+    { "foreground": "paper", "background": "ink", "ratio": 16.52, "need": 4.5, "use": "正文 / 页面" },
+    { "foreground": "paper", "background": "night", "ratio": 15.29, "need": 4.5, "use": "卡片正文" },
+    { "foreground": "paper", "background": "stone", "ratio": 10.97, "need": 4.5, "use": "高亮行 / 列表选中" },
+    { "foreground": "paper", "background": "wall", "ratio": 8.53, "need": 4.5, "use": "次级底上的正文" },
+    { "foreground": "mist", "background": "ink", "ratio": 8.41, "need": 4.5, "use": "辅助说明" },
+    { "foreground": "mist", "background": "stone", "ratio": 5.58, "need": 4.5, "use": "选中行辅助文字" },
+    { "foreground": "warm", "background": "ink", "ratio": 13.1, "need": 4.5, "use": "强调数字 / 状态" },
+    { "foreground": "warm", "background": "night", "ratio": 12.12, "need": 4.5, "use": "选中展品名" },
+    { "foreground": "crystalLight", "background": "night", "ratio": 9.68, "need": 4.5, "use": "晶洞厅标题" },
+    { "foreground": "ink", "background": "warm", "ratio": 13.1, "need": 4.5, "use": "暖色按钮文字" },
+    { "foreground": "ink", "background": "crystalLight", "ratio": 10.46, "need": 4.5, "use": "次按钮文字" },
+    { "foreground": "ink", "background": "azure", "ratio": 7.72, "need": 4.5, "use": "主按钮文字" },
+    { "foreground": "coral", "background": "ink", "ratio": 6.66, "need": 3.0, "use": "警示文字（大字）" },
+    { "foreground": "stoneLight", "background": "stone", "ratio": 7.73, "need": 4.5, "use": "3D 场景内标注底色" }
+  ]
+}

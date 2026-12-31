@@ -1,0 +1,1173 @@
+{
+ "title": "手算 / 纯函数样例（showcase/app.js 导出的函数可直接复算）",
+ "coordinate": "右手系，+X 向右，+Y 向上，-Z 为相机默认朝前方向（yaw = 0 时正前方为 -Z）",
+ "canvas": [
+  1440,
+  900
+ ],
+ "tolerance": 0.001,
+ "formulas": {
+  "forward": "forward = [sin(yaw)·cos(pitch), sin(pitch), -cos(yaw)·cos(pitch)]",
+  "ease": "easeValue(u) = smoothstep(u) = u²·(3 − 2u)",
+  "pick": "选可见锚点中屏幕距离 ≤ threshold（44px）的最近者，否则 null",
+  "clamp": "clampToWalkable：展厅四边内缩 margin=0.45，走廊仅在 z 两侧内缩"
+ },
+ "cameraStates": [
+  {
+   "t": 0,
+   "pos": [
+    -10.5,
+    1.65,
+    0
+   ],
+   "yaw": 90,
+   "pitch": -4,
+   "segment": 0,
+   "u": 0,
+   "eased": 0
+  },
+  {
+   "t": 2.5,
+   "pos": [
+    -7.7656,
+    1.65,
+    -0.8203
+   ],
+   "yaw": 77.6953,
+   "pitch": -5.3672,
+   "segment": 0,
+   "u": 0.625,
+   "eased": 0.6836
+  },
+  {
+   "t": 6,
+   "pos": [
+    -4.25,
+    1.65,
+    -0.6
+   ],
+   "yaw": 81,
+   "pitch": -4,
+   "segment": 1,
+   "u": 0.5,
+   "eased": 0.5
+  },
+  {
+   "t": 10,
+   "pos": [
+    1,
+    1.65,
+    0.3
+   ],
+   "yaw": 93,
+   "pitch": -1,
+   "segment": 2,
+   "u": 0.5,
+   "eased": 0.5
+  },
+  {
+   "t": 14,
+   "pos": [
+    5.75,
+    1.65,
+    -0.5
+   ],
+   "yaw": 112,
+   "pitch": -2,
+   "segment": 3,
+   "u": 0.5,
+   "eased": 0.5
+  },
+  {
+   "t": 16.8,
+   "pos": [
+    7.864,
+    1.65,
+    -1.4128
+   ],
+   "yaw": 124.048,
+   "pitch": -3.896,
+   "segment": 4,
+   "u": 0.2,
+   "eased": 0.104
+  },
+  {
+   "t": 18.5,
+   "pos": [
+    9.8926,
+    1.65,
+    -0.3695
+   ],
+   "yaw": 102.0234,
+   "pitch": -3.3164,
+   "segment": 4,
+   "u": 0.625,
+   "eased": 0.6836
+  },
+  {
+   "t": 22,
+   "pos": [
+    13,
+    1.65,
+    0.1
+   ],
+   "yaw": 90,
+   "pitch": -2.5,
+   "segment": 5,
+   "u": 0.5,
+   "eased": 0.5
+  },
+  {
+   "t": 26,
+   "pos": [
+    17.75,
+    1.65,
+    0.6
+   ],
+   "yaw": 104,
+   "pitch": -3.5,
+   "segment": 6,
+   "u": 0.5,
+   "eased": 0.5
+  },
+  {
+   "t": 28,
+   "pos": [
+    20.5,
+    1.65,
+    1.2
+   ],
+   "yaw": 118,
+   "pitch": -5,
+   "segment": 6,
+   "u": 1,
+   "eased": 1
+  }
+ ],
+ "projections": [
+  {
+   "t": 0,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": -2717.8294,
+     "sy": -137.8468,
+     "depth": 0.9522,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 4157.8294,
+     "sy": -137.8468,
+     "depth": 0.9522,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 26.1253,
+     "sy": 292.7429,
+     "depth": 4.9425,
+     "visible": true
+    },
+    {
+     "id": "e04",
+     "sx": 1413.8747,
+     "sy": 292.7429,
+     "depth": 4.9425,
+     "visible": true
+    },
+    {
+     "id": "e05",
+     "sx": 504.5232,
+     "sy": 363.5879,
+     "depth": 15.9157,
+     "visible": true
+    },
+    {
+     "id": "e06",
+     "sx": 935.4768,
+     "sy": 363.5879,
+     "depth": 15.9157,
+     "visible": true
+    },
+    {
+     "id": "e07",
+     "sx": 547.7167,
+     "sy": 369.9844,
+     "depth": 19.9059,
+     "visible": true
+    },
+    {
+     "id": "e08",
+     "sx": 892.2833,
+     "sy": 369.9844,
+     "depth": 19.9059,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": 617.3781,
+     "sy": 378.7807,
+     "depth": 30.3804,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 807.4416,
+     "sy": 380.5038,
+     "depth": 33.8718,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 2.5,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -1.0308,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -2.8131,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": -89.5159,
+     "sy": 201.4613,
+     "depth": 2.9026,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 4922.7843,
+     "sy": -114.6724,
+     "depth": 1.0354,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 681.5852,
+     "sy": 339.3647,
+     "depth": 13.6028,
+     "visible": true
+    },
+    {
+     "id": "e06",
+     "sx": 1246.5008,
+     "sy": 333.413,
+     "depth": 11.7356,
+     "visible": true
+    },
+    {
+     "id": "e07",
+     "sx": 728.1095,
+     "sy": 347.6851,
+     "depth": 17.4937,
+     "visible": true
+    },
+    {
+     "id": "e08",
+     "sx": 1157.9217,
+     "sy": 344.2096,
+     "depth": 15.6266,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": 799.3028,
+     "sy": 358.3513,
+     "depth": 27.6227,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 1016.5976,
+     "sy": 359.4487,
+     "depth": 29.3723,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 6,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -4.6563,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -5.9671,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -0.6839,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -2.0572,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 548.9826,
+     "sy": 345.4823,
+     "depth": 10.1542,
+     "visible": true
+    },
+    {
+     "id": "e06",
+     "sx": 1293.7387,
+     "sy": 337.6603,
+     "depth": 8.7809,
+     "visible": true
+    },
+    {
+     "id": "e07",
+     "sx": 631.4013,
+     "sy": 359.4668,
+     "depth": 14.0953,
+     "visible": true
+    },
+    {
+     "id": "e08",
+     "sx": 1154.3376,
+     "sy": 355.5775,
+     "depth": 12.722,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": 733.9204,
+     "sy": 374.6649,
+     "depth": 24.3783,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 974.4478,
+     "sy": 376.4118,
+     "depth": 26.6096,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 10,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -10.7308,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -10.2913,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -6.7474,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -6.2869,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": -186.9771,
+     "sy": 316.7732,
+     "depth": 4.2359,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 1360.4317,
+     "sy": 328.5024,
+     "depth": 4.6963,
+     "visible": true
+    },
+    {
+     "id": "e07",
+     "sx": 233.3526,
+     "sy": 374.8257,
+     "depth": 8.2298,
+     "visible": true
+    },
+    {
+     "id": "e08",
+     "sx": 1047.3232,
+     "sy": 378.0882,
+     "depth": 8.6903,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": 499.9822,
+     "sy": 409.349,
+     "depth": 18.7347,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 799.7977,
+     "sy": 414.0119,
+     "depth": 22.6375,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -15.5388,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -12.394,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -11.9072,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -8.6127,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -1.7144,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 3007.2197,
+     "sy": 101.9611,
+     "depth": 1.5801,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": -1244.4578,
+     "sy": 168.305,
+     "depth": 1.9921,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 1182.7106,
+     "sy": 326.8915,
+     "depth": 5.2866,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": 156.4557,
+     "sy": 380.0795,
+     "depth": 11.8713,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 604.9371,
+     "sy": 394.6731,
+     "depth": 18.0346,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 16.8,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -15.9551,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -11.2629,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -12.7602,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -7.8446,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -3.667,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 4552.6905,
+     "sy": -9.7696,
+     "depth": 1.2486,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": 0,
+     "sy": 0,
+     "depth": -0.3604,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 1387.3657,
+     "sy": 285.4432,
+     "depth": 4.5552,
+     "visible": true
+    },
+    {
+     "id": "e09",
+     "sx": -95.5112,
+     "sy": 337.4781,
+     "depth": 8.5429,
+     "visible": false
+    },
+    {
+     "id": "e10",
+     "sx": 501.1137,
+     "sy": 364.766,
+     "depth": 15.7932,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -19.7696,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -18.0227,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -15.9055,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -14.0754,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -5.1648,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 0,
+     "sy": 0,
+     "depth": -3.3348,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": 0,
+     "sy": 0,
+     "depth": -1.2591,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 7200.049,
+     "sy": -484.0223,
+     "depth": 0.5709,
+     "visible": false
+    },
+    {
+     "id": "e09",
+     "sx": 234.2754,
+     "sy": 348.9241,
+     "depth": 9.0765,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 788.6578,
+     "sy": 368.8848,
+     "depth": 14.1161,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 22,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -22.5069,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -22.5069,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -18.5107,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -18.5107,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -7.5212,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 0,
+     "sy": 0,
+     "depth": -7.5212,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": 0,
+     "sy": 0,
+     "depth": -3.525,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 0,
+     "sy": 0,
+     "depth": -3.525,
+     "visible": false
+    },
+    {
+     "id": "e09",
+     "sx": 261.1858,
+     "sy": 343.1615,
+     "depth": 6.965,
+     "visible": true
+    },
+    {
+     "id": "e10",
+     "sx": 995.6605,
+     "sy": 367.4967,
+     "depth": 10.4617,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -27.59,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -25.5616,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -23.7643,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -21.6394,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -13.111,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 0,
+     "sy": 0,
+     "depth": -10.986,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": 0,
+     "sy": 0,
+     "depth": -9.237,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 0,
+     "sy": 0,
+     "depth": -7.1121,
+     "visible": false
+    },
+    {
+     "id": "e09",
+     "sx": -3074.4045,
+     "sy": -91.1075,
+     "depth": 1.0286,
+     "visible": false
+    },
+    {
+     "id": "e10",
+     "sx": 931.9784,
+     "sy": 321.7848,
+     "depth": 6.3018,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "canvas": [
+    1440,
+    900
+   ],
+   "items": [
+    {
+     "id": "e01",
+     "sx": 0,
+     "sy": 0,
+     "depth": -28.9698,
+     "visible": false
+    },
+    {
+     "id": "e02",
+     "sx": 0,
+     "sy": 0,
+     "depth": -25.0412,
+     "visible": false
+    },
+    {
+     "id": "e03",
+     "sx": 0,
+     "sy": 0,
+     "depth": -25.545,
+     "visible": false
+    },
+    {
+     "id": "e04",
+     "sx": 0,
+     "sy": 0,
+     "depth": -21.4293,
+     "visible": false
+    },
+    {
+     "id": "e05",
+     "sx": 0,
+     "sy": 0,
+     "depth": -15.8695,
+     "visible": false
+    },
+    {
+     "id": "e06",
+     "sx": 0,
+     "sy": 0,
+     "depth": -11.7539,
+     "visible": false
+    },
+    {
+     "id": "e07",
+     "sx": 0,
+     "sy": 0,
+     "depth": -12.3512,
+     "visible": false
+    },
+    {
+     "id": "e08",
+     "sx": 0,
+     "sy": 0,
+     "depth": -8.2355,
+     "visible": false
+    },
+    {
+     "id": "e09",
+     "sx": 0,
+     "sy": 0,
+     "depth": -2.9284,
+     "visible": false
+    },
+    {
+     "id": "e10",
+     "sx": 902.076,
+     "sy": 247.9105,
+     "depth": 3.7981,
+     "visible": true
+    }
+   ]
+  }
+ ],
+ "pickSamples": [
+  {
+   "t": 0,
+   "point": [
+    26.1253,
+    292.7429
+   ],
+   "threshold": 44,
+   "expected": "e03",
+   "distance": 0,
+   "note": "正对 e03 锚点，距离 0"
+  },
+  {
+   "t": 0,
+   "point": [
+    56.1253,
+    304.7429
+   ],
+   "threshold": 44,
+   "expected": "e03",
+   "distance": 32.311,
+   "note": "偏离 e03 锚点约 32px，仍在 44px 阈值内"
+  },
+  {
+   "t": 14,
+   "point": [
+    156.4557,
+    400.0795
+   ],
+   "threshold": 44,
+   "expected": "e09",
+   "distance": 20,
+   "note": "t=14 点 e09 锚点下方 20px"
+  },
+  {
+   "t": 0,
+   "point": [
+    720,
+    363.5879
+   ],
+   "threshold": 44,
+   "expected": null,
+   "distance": null,
+   "note": "两个锚点中点，离最近锚点远大于 44px → 空白"
+  },
+  {
+   "t": 14,
+   "point": [
+    1400,
+    870
+   ],
+   "threshold": 44,
+   "expected": null,
+   "distance": null,
+   "note": "画布右下角空白处"
+  },
+  {
+   "t": 28,
+   "point": [
+    902.076,
+    247.9105
+   ],
+   "threshold": 44,
+   "expected": "e10",
+   "distance": 0,
+   "note": "t=28 正对 e10 锚点"
+  }
+ ],
+ "moves": [
+  {
+   "name": "撞墙被夹回",
+   "note": "朝 +X 直走 10 步（3.6 m），在序厅东墙 z=4.5 处被夹到 xMin+margin 的 -3.45",
+   "start": [
+    -4,
+    1.65,
+    4.5
+   ],
+   "keys": {
+    "forward": 1,
+    "strafe": 0
+   },
+   "yaw": 90,
+   "dt": 0.1,
+   "speed": 3.6,
+   "steps": 10,
+   "margin": 0.45,
+   "expected": [
+    -3.45,
+    1.65,
+    4.5
+   ]
+  },
+  {
+   "name": "穿门洞到晶洞厅",
+   "note": "沿 z=0 中线穿过走廊 c12 进入晶洞厅，40 步共 14.4 m（走廊 x 方向不内缩，门洞处全程在可行走区内，无弹跳）",
+   "start": [
+    -6,
+    1.65,
+    0
+   ],
+   "keys": {
+    "forward": 1,
+    "strafe": 0
+   },
+   "yaw": 90,
+   "dt": 0.1,
+   "speed": 3.6,
+   "steps": 40,
+   "margin": 0.45,
+   "expected": [
+    8.4,
+    1.65,
+    0
+   ]
+  },
+  {
+   "name": "斜向移动被墙夹取",
+   "note": "前 + 右斜走，先到东墙 x=-3.45，随后沿墙滑行到 z=4.365",
+   "start": [
+    -8,
+    1.65,
+    -2
+   ],
+   "keys": {
+    "forward": 1,
+    "strafe": 1
+   },
+   "yaw": 90,
+   "dt": 0.1,
+   "speed": 3.6,
+   "steps": 25,
+   "margin": 0.45,
+   "expected": [
+    -3.45,
+    1.65,
+    4.365
+   ]
+  },
+  {
+   "name": "走廊内横向被夹取",
+   "note": "在走廊 c12 内向右横移，被夹到 zMax-margin 的 1.05",
+   "start": [
+    0,
+    1.65,
+    0
+   ],
+   "keys": {
+    "forward": 0,
+    "strafe": 1
+   },
+   "yaw": 90,
+   "dt": 0.1,
+   "speed": 3.6,
+   "steps": 20,
+   "margin": 0.45,
+   "expected": [
+    0,
+    1.65,
+    1.05
+   ]
+  }
+ ],
+ "formatSamples": [
+  {
+   "t": 0,
+   "text": "00:00.0"
+  },
+  {
+   "t": 7.25,
+   "text": "00:07.2"
+  },
+  {
+   "t": 28,
+   "text": "00:28.0"
+  }
+ ],
+ "lightModes": {
+  "day": {
+   "label": "日光",
+   "ambient": [
+    0.62,
+    0.65,
+    0.72
+   ],
+   "ambientK": 0.55,
+   "dir": [
+    0.35,
+    0.9,
+    0.25
+   ],
+   "dirColor": [
+    1,
+    0.96,
+    0.86
+   ],
+   "dirK": 0.85,
+   "specK": 0.45,
+   "specPower": 24,
+   "lampK": 0,
+   "bg": [
+    0.07,
+    0.09,
+    0.14
+   ]
+  },
+  "night": {
+   "label": "夜展",
+   "ambient": [
+    0.3,
+    0.34,
+    0.54
+   ],
+   "ambientK": 0.5,
+   "dir": [
+    -0.25,
+    0.85,
+    0.35
+   ],
+   "dirColor": [
+    0.95,
+    0.72,
+    0.42
+   ],
+   "dirK": 0.55,
+   "specK": 0.85,
+   "specPower": 48,
+   "lampK": 0.95,
+   "bg": [
+    0.03,
+    0.04,
+    0.09
+   ]
+  }
+ }
+}

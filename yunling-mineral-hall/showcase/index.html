@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="云岭矿物馆 · 晶体与岩层可交互 3D 展厅：原生 WebGL 1.0 渲染三个相连展厅与 10 件虚构展品，可自由漫游、点击展品看资料卡、播放导览路线、切换日光与夜展灯光。">
+  <title>云岭矿物馆 · 晶体与岩层可交互 3D 展厅</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#stage-panel">跳到 3D 展厅</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="#0E1220"></rect>
+          <path d="M10 48 L20 30 L28 39 L38 18 L48 39 L54 32 L54 48 Z" fill="#2C3350"></path>
+          <path d="M33 44 L39 22 L43 30 L47 20 L52 34 L54 44 Z" fill="#8E7CE0" opacity="0.85"></path>
+          <circle cx="48" cy="14" r="2.6" fill="#FFD27A"></circle>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">云岭矿物馆 · 3D 数字展厅</span>
+          <span class="brand-en">YUNLING MINERAL HALL · 砾光科普事务所（虚构）</span>
+        </div>
+      </div>
+      <p class="header-meta">原生 WebGL 1.0 · 3 厅 · 10 件展品 · 28 秒导览</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">走进三个展厅，把石头看个仔细</h1>
+      <p class="lede">云岭矿物馆的网页 3D 展厅：序厅「石之问」、晶洞厅「晶体之美」、岩层厅「大地之书」三个相连展厅与 10 件虚构展品，全部由程序化几何与原生 WebGL 1.0 绘制。用 <span class="kbd">W</span><span class="kbd">A</span><span class="kbd">S</span><span class="kbd">D</span> 或方向键走动、拖动画面转头，点击展品或热点看资料卡，也可以直接播放 28 秒导览路线。</p>
+    </section>
+
+    <div class="layout">
+      <section class="stage-col" id="stage-panel" aria-labelledby="stage-title">
+        <h2 id="stage-title" class="sr-only">3D 展厅画面与控制</h2>
+
+        <div class="stage-card">
+          <div class="stage-wrap">
+            <canvas id="gl" width="1440" height="900" role="img" aria-label="3D 展厅画面：夜港矿物馆的三个相连展厅与展品"></canvas>
+            <div id="hotspots" class="hotspots" aria-label="展品热点标注"></div>
+            <p id="gl-fallback" class="gl-fallback" role="alert" hidden>当前浏览器或显卡环境暂时无法启用 WebGL，3D 画面无法显示。请换用支持 WebGL 的浏览器（或开启硬件加速）后刷新；右侧展品列表、小地图与资料卡仍可使用。</p>
+          </div>
+
+          <p class="status-line" id="status-line" aria-live="off">位置 — · 朝向 — · 视野内 — 件</p>
+
+          <div class="control-row" role="group" aria-label="移动与转头">
+            <div class="control-group">
+              <button type="button" class="btn" id="btn-fwd" aria-label="前进（W 或 ↑）">▲ 前进</button>
+              <button type="button" class="btn" id="btn-back" aria-label="后退（S 或 ↓）">▼ 后退</button>
+              <button type="button" class="btn" id="btn-left" aria-label="向左平移（A 或 ←）">◀ 左移</button>
+              <button type="button" class="btn" id="btn-right" aria-label="向右平移（D 或 →）">▶ 右移</button>
+              <button type="button" class="btn" id="btn-turn-left" aria-label="向左转头（Q）">↺ 左转</button>
+              <button type="button" class="btn" id="btn-turn-right" aria-label="向右转头（E）">↻ 右转</button>
+            </div>
+          </div>
+
+          <div class="tour-card">
+            <div class="tour-head">
+              <h3>导览路线</h3>
+              <span class="mono" id="tour-time">00:00.0 / 00:28.0</span>
+            </div>
+            <progress id="tour-progress" max="28" value="0" aria-label="导览进度"></progress>
+            <p class="tour-label" id="tour-label">路点 1 / 8 · 序厅入口</p>
+            <div class="control-row" role="group" aria-label="导览控制">
+              <button type="button" class="btn btn-primary" id="btn-tour-play" aria-label="播放或暂停导览">▶ 播放导览</button>
+              <button type="button" class="btn" id="btn-tour-replay" aria-label="从头重播导览">↻ 重播导览</button>
+              <button type="button" class="btn" id="btn-light" aria-label="切换日光与夜展灯光">切换到夜展灯光</button>
+              <button type="button" class="btn" id="btn-reset" aria-label="回到入口">回到入口</button>
+              <button type="button" class="btn" id="btn-help" aria-label="打开操作说明">操作说明</button>
+            </div>
+            <p class="tour-note" id="tour-note">导览按 <code>tour</code> 路点插值相机：位置线性插值、朝向用 smoothstep 缓动；随时可按「暂停导览」或直接用移动按钮接管。</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side-col" aria-label="展品资料、小地图与控制">
+        <section class="card" aria-labelledby="card-title">
+          <h2 id="card-title">展品资料卡</h2>
+          <p class="card-empty" id="card-empty">点击画面里的展品、热点标注、展品列表或小地图上的色点，这里会显示它的名称、化学式（虚构）、硬度、虚构产地与说明；点击画面空白处可关闭。</p>
+          <div class="card-body" id="card-body" hidden>
+            <div class="card-head">
+              <span class="card-swatch" id="card-swatch" aria-hidden="true"></span>
+              <div>
+                <p class="card-name" id="card-name">—</p>
+                <p class="card-hall" id="card-hall">—</p>
+              </div>
+              <button type="button" class="btn btn-small" id="card-close" aria-label="关闭资料卡">关闭</button>
+            </div>
+            <dl class="card-facts">
+              <dt>化学式</dt><dd class="mono" id="card-formula">—</dd>
+              <dt>硬度</dt><dd class="mono" id="card-hardness">—</dd>
+              <dt>产地</dt><dd id="card-origin">—</dd>
+            </dl>
+            <p class="card-desc" id="card-desc">—</p>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="mini-title">
+          <h2 id="mini-title">小地图 <span class="count">3 厅 · 10 件</span></h2>
+          <div class="minimap-wrap">
+            <svg id="minimap" viewBox="-14 -7 42 14" role="img" aria-label="俯视小地图：三个展厅、十件展品色点与访客位置朝向"></svg>
+          </div>
+          <p class="mini-note">色点为展品（可点击选中），暖黄箭头为访客位置与朝向（yaw）。</p>
+        </section>
+
+        <section class="card" aria-labelledby="light-title">
+          <h2 id="light-title">当前状态</h2>
+          <dl class="hud">
+            <dt>所在展厅</dt><dd id="hall-now">—</dd>
+            <dt>相机位置</dt><dd class="mono" id="cam-pos">—</dd>
+            <dt>朝向 yaw / pitch</dt><dd class="mono"><span id="cam-yaw">—</span> / <span id="cam-pitch">—</span></dd>
+            <dt>灯光模式</dt><dd id="light-now">日光</dd>
+          </dl>
+          <p class="sr-only" id="live" aria-live="polite"></p>
+        </section>
+
+        <section class="card" aria-labelledby="list-title">
+          <h2 id="list-title">展品列表 <span class="count">10 件</span></h2>
+          <ul class="exhibit-list" id="exhibit-list" aria-label="展品列表"></ul>
+        </section>
+      </aside>
+    </div>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">操作与规则</h2>
+      <ul>
+        <li><strong>移动</strong>：<span class="kbd">W</span>/<span class="kbd">↑</span> 前进，<span class="kbd">S</span>/<span class="kbd">↓</span> 后退，<span class="kbd">A</span>/<span class="kbd">←</span>、<span class="kbd">D</span>/<span class="kbd">→</span> 左右平移，<span class="kbd">Q</span>/<span class="kbd">E</span> 左右转头；也可以按住画布下方按钮。每步位移 3.6 m/s，撞墙会被夹回展厅边界，不能穿墙（只能从门洞走廊通过）。</li>
+        <li><strong>转头</strong>：在画面上按住拖动即可转动视角，俯仰夹取在 ±32°。</li>
+        <li><strong>看展品</strong>：点击展品、热点标注或列表行，右侧资料卡显示化学式（虚构）、硬度、虚构产地与说明；点击空白处或按 <span class="kbd">Esc</span> 关闭。</li>
+        <li><strong>导览</strong>：28 秒路线共 8 个路点，位置线性插值、朝向 smoothstep 缓动；播完停在末尾，可点「重播导览」。</li>
+        <li><strong>灯光</strong>：日光 / 夜展两套参数（环境光、方向光、高光与展品点光），切换后画面观感明显不同。</li>
+        <li><strong>规则</strong>：投影、拾取阈值 44px、导览插值、碰撞夹取与灯光参数的完整公式与手算样例见 <code>assets/rules.md</code>。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>云岭矿物馆 · 晶体与岩层可交互 3D 展厅 · 虚构场馆与虚构出品方「砾光科普事务所」· 全部内容原创虚构</span>
+      <span>纯静态页面，原生 WebGL 1.0，无外部库、无网络请求、无位图；画面由数据与相机状态决定。</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="modal-card">
+      <h2 id="help-title">操作说明</h2>
+      <ul>
+        <li><strong>走动</strong>：<span class="kbd">W</span> <span class="kbd">A</span> <span class="kbd">S</span> <span class="kbd">D</span> 或方向键；<span class="kbd">Q</span> / <span class="kbd">E</span> 左右转头；也可以按住画面下方的「前进 / 后退 / 左移 / 右移 / 左转 / 右转」按钮。</li>
+        <li><strong>转头</strong>：在 3D 画面上按住并拖动（鼠标或手指），俯仰角限制在 ±32°。</li>
+        <li><strong>选展品</strong>：点击画面里的展品、屏幕上的热点标注、右侧展品列表或小地图上的色点，都会打开资料卡；点击空白处或按 <span class="kbd">Esc</span> 关闭。</li>
+        <li><strong>导览</strong>：「播放导览」沿 28 秒路线自动参观，「重播导览」回到起点；手动移动会自动暂停导览。</li>
+        <li><strong>灯光</strong>：「切换到夜展灯光」在日光与夜展之间切换。</li>
+        <li><strong>无障碍</strong>：所有按钮都能用 Tab 聚焦；系统开启「减少动态效果」时自动导览停用，背景浮动也冻结。</li>
+      </ul>
+      <button type="button" class="btn btn-primary" id="help-close" aria-label="关闭操作说明">知道了</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
