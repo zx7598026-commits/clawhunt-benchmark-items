@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《墨岭 · 粒子山水台》：云溪市美术馆开馆展《墨岭》的网页粒子艺术装置，纯原生 WebGL 1.0 点精灵，四种水墨山水形态沿展演序列自动换形换色，可用指针当毛笔聚墨、飞白。">
+  <title>墨岭 · 粒子山水台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#stage-panel">跳到粒子舞台</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#B23A2E"></rect>
+          <rect x="6" y="6" width="52" height="52" rx="9" fill="none" stroke="#F3EFE6" stroke-width="2"></rect>
+          <path d="M12 44 L22 30 L29 37 L38 22 L48 37 L52 32 L52 44 Z" fill="#F3EFE6"></path>
+          <path d="M16 50 Q32 46 48 50" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">墨岭 · 粒子山水台</span>
+          <span class="brand-en">INK RIDGE · 云溪市美术馆开馆展《墨岭》· 砚溪数字艺术社（虚构）</span>
+        </div>
+      </div>
+      <p class="header-meta">原生 WebGL 1.0 点精灵 · 4 形态 · 3 色板 · 72 秒展演</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">用一万两千颗墨点，写一幅会走的水墨山水</h1>
+      <p class="lede">《墨岭》是虚构场馆云溪市美术馆的开馆展，这件网页装置用纯原生 WebGL 1.0 点云把宣纸上的山水立起来：远山叠嶂、飞瀑流泉、墨梅疏影、云气散锋四种形态沿 72 秒展演序列换形换色、转动镜头。把鼠标移到画面上就是一支毛笔——「聚墨」把粒子收拢，「飞白」把它们推开；按住拖动可环绕镜头，滚轮缩放。</p>
+    </section>
+
+    <div class="layout">
+      <section class="stage-col" id="stage-panel" aria-labelledby="stage-title">
+        <h2 id="stage-title" class="sr-only">粒子舞台</h2>
+        <div class="stage-card">
+          <div class="stage-wrap">
+            <canvas id="gl" width="1440" height="900" role="img" aria-label="粒子山水画面：宣纸底上由墨点组成的水墨山水形态"></canvas>
+            <p id="gl-fallback" class="gl-fallback" role="alert" hidden>当前浏览器或显卡环境暂时无法启用 WebGL，粒子舞台无法显示。请换用支持 WebGL 1.0 的浏览器（或开启硬件加速）后刷新；右侧的形态、色板、粒子数读数与控制仍可使用。</p>
+          </div>
+          <p class="status-line" id="status-line" aria-live="off">粒子 — · 形态 — · 色板 —</p>
+          <div class="hud-row">
+            <span class="hud-chip"><span class="hud-label">帧率</span> <span class="mono" id="fps">— fps</span></span>
+            <span class="hud-chip"><span class="hud-label">粒子数</span> <span class="mono" id="particle-count">12000</span></span>
+            <span class="hud-chip"><span class="hud-label">形态</span> <span id="cur-shape">远山叠嶂</span></span>
+            <span class="hud-chip"><span class="hud-label">色板</span> <span id="cur-palette">墨色</span></span>
+            <span class="hud-chip"><span class="hud-label">节拍</span> <span class="mono" id="cur-beat">1 / 9</span></span>
+          </div>
+          <p class="stage-tip">在画面上移动指针 = 毛笔（聚墨 / 飞白）；按住拖动 = 环绕相机；滚轮 = 缩放。空格播放 / 暂停，<span class="kbd">1</span>–<span class="kbd">4</span> 切形态，<span class="kbd">R</span> 复位相机，<span class="kbd">H</span> 帮助。</p>
+        </div>
+      </section>
+
+      <aside class="side-col" aria-label="展演、形态、色板与参数控制">
+        <section class="card" aria-labelledby="seq-title">
+          <h2 id="seq-title">展演序列</h2>
+          <div class="seq-head">
+            <span class="seq-beat" id="beat-label">起势 · 远山</span>
+            <span class="mono" id="seq-time">00:00.0 / 01:12.0</span>
+          </div>
+          <progress id="seq-progress" max="72" value="0" aria-label="展演进度"></progress>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-play" aria-label="播放或暂停展演">❚❚ 暂停展演</button>
+            <button type="button" class="btn" id="btn-replay" aria-label="从头重播展演">↻ 重播</button>
+          </div>
+          <p class="note" id="seq-note">9 个节拍 · 共 72 秒：节拍之间相机用 smoothstep 缓动插值，形态与色板在节拍起点切换；播完停在末尾。</p>
+        </section>
+
+        <section class="card" aria-labelledby="shape-title">
+          <h2 id="shape-title">形态</h2>
+          <div class="btn-row btn-grid">
+            <button type="button" class="btn" id="btn-shape-ridge" aria-label="切换到远山叠嶂" aria-pressed="true">远山叠嶂</button>
+            <button type="button" class="btn" id="btn-shape-fall" aria-label="切换到飞瀑流泉" aria-pressed="false">飞瀑流泉</button>
+            <button type="button" class="btn" id="btn-shape-plum" aria-label="切换到墨梅疏影" aria-pressed="false">墨梅疏影</button>
+            <button type="button" class="btn" id="btn-shape-drift" aria-label="切换到云气散锋" aria-pressed="false">云气散锋</button>
+          </div>
+          <p class="note">手动切形态会暂停展演：粒子不会瞬移，而是被弹簧拉向新形态的目标点。</p>
+        </section>
+
+        <section class="card" aria-labelledby="pal-title">
+          <h2 id="pal-title">墨色色板</h2>
+          <div class="btn-row btn-grid">
+            <button type="button" class="btn" id="btn-pal-mo" aria-label="切换到墨色色板" aria-pressed="true">墨色</button>
+            <button type="button" class="btn" id="btn-pal-dai" aria-label="切换到黛青色板" aria-pressed="false">黛青</button>
+            <button type="button" class="btn" id="btn-pal-zhe" aria-label="切换到赭石色板" aria-pressed="false">赭石</button>
+          </div>
+          <p class="note">每套色板含墨色五阶（焦 / 浓 / 重 / 淡 / 清）、朱砂点缀与宣纸底色；焦墨颗粒略大、清墨略小。</p>
+        </section>
+
+        <section class="card" aria-labelledby="tier-title">
+          <h2 id="tier-title">粒子数与笔触</h2>
+          <div class="btn-row btn-grid btn-grid-3">
+            <button type="button" class="btn" id="btn-tier-6000" aria-label="粒子数切换到 6000 颗" aria-pressed="false">6000</button>
+            <button type="button" class="btn" id="btn-tier-12000" aria-label="粒子数切换到 12000 颗" aria-pressed="true">12000</button>
+            <button type="button" class="btn" id="btn-tier-20000" aria-label="粒子数切换到 20000 颗" aria-pressed="false">20000</button>
+          </div>
+          <p class="note" id="tier-note">切换档位会按当前形态重新生成粒子（确定性 PRNG，同一档位每次结果相同）。</p>
+
+          <div class="slider-row">
+            <label for="range-flow">流场强度</label>
+            <input type="range" id="range-flow" min="0" max="2" step="0.05" value="0.6">
+            <span class="mono" id="flow-value">0.60</span>
+          </div>
+          <div class="slider-row">
+            <label for="range-pointer">笔触强度</label>
+            <input type="range" id="range-pointer" min="0" max="4" step="0.1" value="1.8">
+            <span class="mono" id="pointer-value">1.80</span>
+          </div>
+          <div class="slider-row">
+            <label for="range-radius">笔触半径</label>
+            <input type="range" id="range-radius" min="0.5" max="9" step="0.25" value="4">
+            <span class="mono" id="radius-value">4.0</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn" id="btn-mode" aria-label="切换聚墨与飞白笔触模式" aria-pressed="false">笔触模式：聚墨（吸引）</button>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn" id="btn-orbit" aria-label="开关相机自转" aria-pressed="false">自转：关</button>
+            <button type="button" class="btn" id="btn-camreset" aria-label="复位相机">相机复位</button>
+            <button type="button" class="btn" id="btn-help" aria-label="打开操作帮助">帮助</button>
+          </div>
+          <p class="sr-only" id="live" aria-live="polite"></p>
+        </section>
+      </aside>
+    </div>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">操作与规则</h2>
+      <ul>
+        <li><strong>毛笔力场</strong>：指针在画布上移动时，按屏幕位置反算到 z = 0 平面的世界坐标；半径 R 内的粒子受力 <code>strength × (1 − r/R)²</code>，聚墨朝向笔触中心、飞白背离，r ≥ R 为 0。</li>
+        <li><strong>镜头</strong>：按住画布拖动环绕（yaw 0–360°、pitch 夹取在 −12°…60°），滚轮缩放（dist 夹取 8–48）；「自转」开启时相机缓慢绕转。</li>
+        <li><strong>粒子物理</strong>：固定步长 dt = 1/60、每帧最多补 2 步；每个粒子受弹簧回归（stiffness 6.5）、阻尼（2.6）、流场与笔触力场作用，积分顺序与公式见 <code>assets/rules.md</code>。</li>
+        <li><strong>展演</strong>：9 个节拍 72 秒，节拍切换形态与色板，相机在节拍之间用 smoothstep 插值；暂停时粒子、相机与序列都冻结。</li>
+        <li><strong>墨色分档</strong>：每个形态给出 6 档墨色比例，按粒子编号的确定性双射置换（stride 7919）分档，各档数量与比例误差 ≤ 1 颗。</li>
+        <li><strong>无障碍</strong>：按钮均有可读名称、焦点可见；<code>aria-live</code> 播报切换结果；系统开启「减少动态效果」时不自动播放、流场为 0，仍可手动操作。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>墨岭 · 粒子山水台 · 云溪市美术馆开馆展《墨岭》· 砚溪数字艺术社（虚构）· 全部内容原创虚构</span>
+      <span>纯静态页面，原生 WebGL 1.0 点精灵，无外部库、无网络请求、无位图；随机数由 mulberry32 确定性生成。</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="modal-card">
+      <h2 id="help-title">操作帮助</h2>
+      <ul>
+        <li><strong>毛笔</strong>：把鼠标或手指移到画面上（不按下），半径内的粒子会被吸引（聚墨）或推开（飞白）；用侧栏滑杆调流场强度、笔触强度与笔触半径，「笔触模式」按钮切换聚墨 / 飞白。</li>
+        <li><strong>镜头</strong>：在画面上按住拖动环绕视角，滚轮缩放；「相机复位」回到默认视角，「自转」开关缓慢自动环绕。</li>
+        <li><strong>键盘</strong>：<span class="kbd">空格</span> 播放 / 暂停，<span class="kbd">1</span>–<span class="kbd">4</span> 切形态，<span class="kbd">R</span> 复位相机，<span class="kbd">H</span> 打开本帮助，<span class="kbd">Esc</span> 关闭。</li>
+        <li><strong>展演</strong>：72 秒 9 个节拍自动换形、换色、转镜头；「暂停」后可以手动切形态 / 色板仔细观察，再点「重播」从头开始。</li>
+        <li><strong>无障碍</strong>：系统开启「减少动态效果」时不自动播放、流场归零，所有功能仍可用按钮完成；切换结果由读屏播报。</li>
+      </ul>
+      <button type="button" class="btn btn-primary" id="help-close" aria-label="关闭操作帮助">知道了</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

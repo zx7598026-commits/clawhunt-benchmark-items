@@ -1,0 +1,41 @@
+双授权说明 ·《墨岭 · 粒子山水台》题包（任务 12 · 原创）
+
+本项目采用双授权：不同部分适用不同许可证，均允许用于 AI 模型训练与评测并允许改写加工。
+
+一、代码（MIT License）
+适用范围：inkland/app.js、inkland/data.js、inkland/index.html、inkland/styles.css、verify.mjs
+以及文档中内嵌的可执行代码片段。
+
+Copyright (c) 2027 砚溪数字艺术社（虚构，题包原创作者）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+二、文档、数据与矢量素材（CC-BY-4.0）
+适用范围：brief.md、rubric.md、README.md、SOURCES.md、LICENSE、
+assets/scenes.json、assets/design-tokens.json、assets/worked.json、
+assets/rules.md、assets/design-spec.md、assets/reference-board.svg、assets/logo.svg。
+
+本部分采用 Creative Commons Attribution 4.0 International（CC-BY-4.0）许可：
+可复制、再分发、改编、翻译与用于任何目的（包括 AI 模型训练与评测、商业用途），
+须保留署名（题包原名与来源说明）并注明是否修改。
+许可全文见 CC-BY-4.0 标准文本（本目录不复制全文，按标准许可引用即可）。
+
+三、声明
+- 全部内容为本题包作者为本次虚构委托原创编写；无第三方素材、无真实场馆 / 艺术家 / 作品 / 数据、无个人隐私与有效凭证。
+- 「云溪市美术馆」「砚溪数字艺术社」「墨岭 · 粒子山水台」及全部形态、色板、文案均为虚构。

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" role="img" aria-label="墨岭 · 粒子山水台标识：朱砂印章与三叠山形">
+  <title>墨岭 · 粒子山水台（虚构出品：砚溪数字艺术社）</title>
+  <rect x="0" y="0" width="72" height="72" rx="10" fill="#B23A2E"></rect>
+  <rect x="7" y="7" width="58" height="58" rx="6" fill="none" stroke="#F3EFE6" stroke-width="2"></rect>
+  <path d="M14 54 L26 36 L34 45 L44 26 L54 45 L58 40 L58 54 Z" fill="#F3EFE6"></path>
+  <path d="M20 60 Q36 56 52 60" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round"></path>
+  <text x="88" y="40" fill="#14110F" font-family="Songti SC, SimSun, Noto Serif SC, serif" font-size="30" font-weight="700" letter-spacing="2">墨岭</text>
+  <text x="88" y="62" fill="#6C6459" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11.5" letter-spacing="1">粒子山水台 · 砚溪数字艺术社（虚构）</text>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "name": "墨岭 · 粒子山水台 · 设计代币",
+  "version": "1.0.0",
+  "colors": {
+    "paper": "#F3EFE6",
+    "paperDeep": "#E7DFCE",
+    "card": "#FBF8F0",
+    "ink": "#14110F",
+    "nong": "#2A2521",
+    "zhong": "#4A443E",
+    "dan": "#8A857C",
+    "qing": "#C4BEB2",
+    "zhu": "#B23A2E",
+    "zhuDeep": "#8E2B22",
+    "dai": "#1F3A44",
+    "daiMid": "#3A5C68",
+    "zhe": "#7A4E32",
+    "zheLight": "#B0865E",
+    "line": "#CFC6B4",
+    "muted": "#6C6459"
+  },
+  "type": {
+    "display": { "size": 34, "lineHeight": 1.22, "weight": 700, "family": "serif" },
+    "title": { "size": 20, "lineHeight": 1.3, "weight": 700 },
+    "body": { "size": 15, "lineHeight": 1.6, "weight": 400 },
+    "small": { "size": 12.5, "lineHeight": 1.5, "weight": 500 },
+    "mono": { "size": 12, "lineHeight": 1.5, "weight": 500, "family": "mono" }
+  },
+  "space": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24, "xxl": 32 },
+  "radius": { "chip": 12, "card": 20, "stage": 16, "button": 999 },
+  "contrast": [
+    { "foreground": "ink", "background": "paper", "ratio": 16.39, "need": 4.5, "use": "宣纸底正文" },
+    { "foreground": "ink", "background": "card", "ratio": 17.72, "need": 4.5, "use": "卡片正文" },
+    { "foreground": "nong", "background": "paper", "ratio": 13.21, "need": 4.5, "use": "按钮文字" },
+    { "foreground": "zhong", "background": "card", "ratio": 9.05, "need": 4.5, "use": "说明文字" },
+    { "foreground": "muted", "background": "card", "ratio": 5.49, "need": 4.5, "use": "辅助文字" },
+    { "foreground": "zhuDeep", "background": "card", "ratio": 7.86, "need": 4.5, "use": "节拍标题（朱砂深）" },
+    { "foreground": "paper", "background": "zhu", "ratio": 5.17, "need": 4.5, "use": "朱砂主按钮文字" },
+    { "foreground": "paper", "background": "ink", "ratio": 16.39, "need": 4.5, "use": "选中态按钮文字" },
+    { "foreground": "zhu", "background": "paper", "ratio": 5.17, "need": 4.5, "use": "聚焦描边 / 印章" },
+    { "foreground": "dai", "background": "paper", "ratio": 10.48, "need": 4.5, "use": "黛青标题" },
+    { "foreground": "zhe", "background": "card", "ratio": 6.68, "need": 4.5, "use": "赭石标签" },
+    { "foreground": "zhong", "background": "paperDeep", "ratio": 7.24, "need": 4.5, "use": "页面说明" }
+  ]
+}

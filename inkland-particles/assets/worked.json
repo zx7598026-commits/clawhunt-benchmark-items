@@ -1,0 +1,1761 @@
+{
+  "title": "手算 / 纯函数样例（inkland/app.js 导出的函数可直接复算；数值保留 6 位小数，容差 1e-4）",
+  "tolerance": 0.0001,
+  "seed": 20260101,
+  "digestDef": "centroid = 平均位置；inertia = 相对质心的单位质量惯性张量（Ixx=Σ(y'²+z'²)，Ixy=−Σx'y' …）；speedSum = Σ|v|；checksum = Σ_j p[j]·(j+1)",
+  "digests": [
+    {
+      "shape": "ridge",
+      "count": 240,
+      "seed": 20260101,
+      "states": [
+        {
+          "step": 0,
+          "centroid": [
+            -0.116709,
+            0.317263,
+            0.738755
+          ],
+          "inertia": {
+            "Ixx": 3432.881311,
+            "Iyy": 14081.919932,
+            "Izz": 12593.932682,
+            "Ixy": -175.946244,
+            "Ixz": 331.543898,
+            "Iyz": -876.340844
+          },
+          "speedSum": 0,
+          "checksum": 94869.536873
+        },
+        {
+          "step": 60,
+          "centroid": [
+            -0.0731,
+            0.307488,
+            0.760616
+          ],
+          "inertia": {
+            "Ixx": 3411.766121,
+            "Iyy": 14112.387334,
+            "Izz": 12616.290133,
+            "Ixy": -237.570055,
+            "Ixz": 321.764614,
+            "Iyz": -881.952592
+          },
+          "speedSum": 54.936286,
+          "checksum": 99186.408699
+        },
+        {
+          "step": 120,
+          "centroid": [
+            -0.045916,
+            0.306265,
+            0.75872
+          ],
+          "inertia": {
+            "Ixx": 3413.265753,
+            "Iyy": 14111.739309,
+            "Izz": 12618.120219,
+            "Ixy": -217.154485,
+            "Ixz": 336.0614,
+            "Iyz": -881.720062
+          },
+          "speedSum": 21.278131,
+          "checksum": 101267.997042
+        }
+      ]
+    },
+    {
+      "shape": "fall",
+      "count": 240,
+      "seed": 20260101,
+      "states": [
+        {
+          "step": 0,
+          "centroid": [
+            0.04754,
+            0.031303,
+            -0.046376
+          ],
+          "inertia": {
+            "Ixx": 4996.589288,
+            "Iyy": 252.767703,
+            "Izz": 5124.504053,
+            "Ixy": 49.156554,
+            "Ixz": -1.780394,
+            "Iyz": -8.586841
+          },
+          "speedSum": 0,
+          "checksum": 936.270518
+        },
+        {
+          "step": 60,
+          "centroid": [
+            0.066232,
+            0.025111,
+            -0.021142
+          ],
+          "inertia": {
+            "Ixx": 4979.920046,
+            "Iyy": 230.733902,
+            "Izz": 5107.38792,
+            "Ixy": 9.572829,
+            "Ixz": -2.827577,
+            "Iyz": -13.337607
+          },
+          "speedSum": 53.654147,
+          "checksum": 3564.76572
+        },
+        {
+          "step": 120,
+          "centroid": [
+            0.077372,
+            0.024237,
+            -0.008781
+          ],
+          "inertia": {
+            "Ixx": 5000.781943,
+            "Iyy": 230.951134,
+            "Izz": 5130.695778,
+            "Ixy": 51.773622,
+            "Ixz": -1.814302,
+            "Iyz": -13.635089
+          },
+          "speedSum": 20.70273,
+          "checksum": 5495.179878
+        }
+      ]
+    },
+    {
+      "shape": "plum",
+      "count": 240,
+      "seed": 20260101,
+      "states": [
+        {
+          "step": 0,
+          "centroid": [
+            -0.194997,
+            0.768171,
+            0.174259
+          ],
+          "inertia": {
+            "Ixx": 1940.362109,
+            "Iyy": 3470.531521,
+            "Izz": 5325.599995,
+            "Ixy": -2411.763721,
+            "Ixz": 77.298584,
+            "Iyz": 67.159345
+          },
+          "speedSum": 0,
+          "checksum": 82196.521588
+        },
+        {
+          "step": 60,
+          "centroid": [
+            -0.142874,
+            0.741943,
+            0.200999
+          ],
+          "inertia": {
+            "Ixx": 1956.357469,
+            "Iyy": 3525.661557,
+            "Izz": 5418.93776,
+            "Ixy": -2463.77665,
+            "Ixz": 69.328662,
+            "Iyz": 59.504053
+          },
+          "speedSum": 54.733951,
+          "checksum": 86094.486659
+        },
+        {
+          "step": 120,
+          "centroid": [
+            -0.123474,
+            0.732372,
+            0.209209
+          ],
+          "inertia": {
+            "Ixx": 1969.90894,
+            "Iyy": 3455.098565,
+            "Izz": 5361.55213,
+            "Ixy": -2442.091306,
+            "Ixz": 83.819522,
+            "Iyz": 70.812521
+          },
+          "speedSum": 21.429572,
+          "checksum": 87467.477523
+        }
+      ]
+    },
+    {
+      "shape": "drift",
+      "count": 240,
+      "seed": 20260101,
+      "states": [
+        {
+          "step": 0,
+          "centroid": [
+            -0.194786,
+            1.136611,
+            -0.201367
+          ],
+          "inertia": {
+            "Ixx": 1691.010814,
+            "Iyy": 9876.879999,
+            "Izz": 10231.334669,
+            "Ixy": -69.775108,
+            "Ixz": -457.640923,
+            "Iyz": 0.389132
+          },
+          "speedSum": 0,
+          "checksum": 98445.908774
+        },
+        {
+          "step": 60,
+          "centroid": [
+            -0.127546,
+            1.127497,
+            -0.18637
+          ],
+          "inertia": {
+            "Ixx": 1672.709238,
+            "Iyy": 9849.276637,
+            "Izz": 10198.421629,
+            "Ixy": -129.035397,
+            "Ixz": -432.078063,
+            "Iyz": -10.647971
+          },
+          "speedSum": 54.856508,
+          "checksum": 104049.552838
+        },
+        {
+          "step": 120,
+          "centroid": [
+            -0.114578,
+            1.124557,
+            -0.185161
+          ],
+          "inertia": {
+            "Ixx": 1674.308747,
+            "Iyy": 9851.784245,
+            "Izz": 10208.00311,
+            "Ixy": -100.789991,
+            "Ixz": -419.366192,
+            "Iyz": -10.839965
+          },
+          "speedSum": 21.168169,
+          "checksum": 105080.466908
+        }
+      ]
+    }
+  ],
+  "projections": [
+    {
+      "t": 0,
+      "cam": {
+        "yaw": 18,
+        "pitch": 14,
+        "dist": 26
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 26,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 369.543354,
+          "sy": 493.961518,
+          "depth": 29.482222,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1093.177429,
+          "sy": 193.788762,
+          "depth": 22.149766,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 757.703711,
+          "sy": 86.496117,
+          "depth": 26.712082,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1243.363205,
+          "sy": 595.637758,
+          "depth": 24.973324,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 420.514788,
+          "sy": 285.683951,
+          "depth": 24.062921,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -29.852209,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -3.404626,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1400.871724,
+          "depth": 33.257657,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 4,
+      "cam": {
+        "yaw": 30,
+        "pitch": 16,
+        "dist": 26
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 26,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 419.962028,
+          "sy": 468.858762,
+          "depth": 31.357583,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1087.139415,
+          "sy": 202.79115,
+          "depth": 20.501129,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 782.306422,
+          "sy": 80.861383,
+          "depth": 26.154514,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1264.639751,
+          "sy": 644.108376,
+          "depth": 22.724296,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 432.279315,
+          "sy": 280.025556,
+          "depth": 25.283805,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -24.499897,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -20.01315,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1364.214584,
+          "depth": 34.269121,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 12,
+      "cam": {
+        "yaw": 11,
+        "pitch": 14,
+        "dist": 26.5
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 26.5,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 350.162484,
+          "sy": 505.722105,
+          "depth": 28.835255,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1082.004688,
+          "sy": 198.653801,
+          "depth": 23.567339,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 742.778685,
+          "sy": 93.455376,
+          "depth": 27.30107,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1210.981263,
+          "sy": 570.709611,
+          "depth": 26.909009,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 424.844413,
+          "sy": 292.619516,
+          "depth": 23.785753,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -31.131962,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 13658.558335,
+          "sy": -362.588644,
+          "depth": 7.418078,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1386.787931,
+          "depth": 33.757657,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 20,
+      "cam": {
+        "yaw": -29,
+        "pitch": 12,
+        "dist": 26
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 26,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 281.595477,
+          "sy": 598.584562,
+          "depth": 21.67367,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 986.286015,
+          "sy": 195.956718,
+          "depth": 28.546253,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 661.039975,
+          "sy": 90.839608,
+          "depth": 26.799272,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1024.150178,
+          "sy": 493.46131,
+          "depth": 34.025334,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 511.410072,
+          "sy": 298.104787,
+          "depth": 19.75654,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -25.746255,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 2004.026622,
+          "sy": 142.462065,
+          "depth": 66.600265,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1438.904908,
+          "depth": 32.237351,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 28,
+      "cam": {
+        "yaw": -7,
+        "pitch": 11,
+        "dist": 24
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 24,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 254.921903,
+          "sy": 552.888402,
+          "depth": 23.185315,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1082.267669,
+          "sy": 172.800844,
+          "depth": 23.812188,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 704.301242,
+          "sy": 67.330054,
+          "depth": 25.301054,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1173.373344,
+          "sy": 538.875449,
+          "depth": 27.956611,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 410.111334,
+          "sy": 271.549759,
+          "depth": 19.596052,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -34.840235,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 3673.46551,
+          "sy": 56.252273,
+          "depth": 32.858634,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1526.328544,
+          "depth": 29.72427,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 36,
+      "cam": {
+        "yaw": -2,
+        "pitch": 9,
+        "dist": 22.5
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 22.5,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 236.767803,
+          "sy": 548.154554,
+          "depth": 22.468171,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1117.756761,
+          "sy": 153.00274,
+          "depth": 21.837152,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 715.286505,
+          "sy": 50.928699,
+          "depth": 24.131567,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1230.822428,
+          "sy": 560.745881,
+          "depth": 25.357115,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 377.831746,
+          "sy": 249.694172,
+          "depth": 18.706183,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -37.038068,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 4785.077669,
+          "sy": -18.593112,
+          "depth": 24.03794,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1633.782031,
+          "depth": 27.193034,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 44,
+      "cam": {
+        "yaw": 3,
+        "pitch": 13,
+        "dist": 23.5
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 23.5,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 276.453827,
+          "sy": 531.325203,
+          "depth": 24.459848,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1119.186969,
+          "sy": 162.588846,
+          "depth": 21.742337,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 726.960158,
+          "sy": 52.977256,
+          "depth": 24.50702,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1234.82253,
+          "sy": 561.373913,
+          "depth": 25.508988,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 385.78295,
+          "sy": 270.944362,
+          "depth": 19.987059,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -35.331986,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 6580.499765,
+          "sy": -116.257553,
+          "depth": 16.660976,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1499.854513,
+          "depth": 30.248532,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 52,
+      "cam": {
+        "yaw": 10,
+        "pitch": 14,
+        "dist": 24.5
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 24.5,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 318.822027,
+          "sy": 511.940061,
+          "depth": 26.668745,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1114.42001,
+          "sy": 175.368998,
+          "depth": 21.700548,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 742.36052,
+          "sy": 65.312876,
+          "depth": 25.310328,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1246.219387,
+          "sy": 577.110567,
+          "depth": 25.114994,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 397.749114,
+          "sy": 278.670268,
+          "depth": 21.676589,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -33.317131,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 14641.463079,
+          "sy": -480.182503,
+          "depth": 6.916674,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1445.783967,
+          "depth": 31.757657,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 60,
+      "cam": {
+        "yaw": 3,
+        "pitch": 14,
+        "dist": 25.5
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 25.5,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 310.472131,
+          "sy": 524.389461,
+          "depth": 26.491657,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1087.108436,
+          "sy": 187.134965,
+          "depth": 23.642218,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 726.473211,
+          "sy": 80.085479,
+          "depth": 26.350562,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1196.607693,
+          "sy": 551.708622,
+          "depth": 27.554321,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 415.395137,
+          "sy": 289.871055,
+          "depth": 21.930103,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -33.121801,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 5994.944685,
+          "sy": -52.596762,
+          "depth": 18.510459,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1415.385457,
+          "depth": 32.757657,
+          "visible": false
+        }
+      ]
+    },
+    {
+      "t": 68,
+      "cam": {
+        "yaw": 20,
+        "pitch": 16,
+        "dist": 27
+      },
+      "points": [
+        {
+          "world": [
+            0,
+            0,
+            0
+          ],
+          "sx": 720,
+          "sy": 450,
+          "depth": 27,
+          "visible": true
+        },
+        {
+          "world": [
+            -10,
+            -2,
+            0
+          ],
+          "sx": 388.964976,
+          "sy": 484.515988,
+          "depth": 30.838983,
+          "visible": true
+        },
+        {
+          "world": [
+            8,
+            6,
+            0
+          ],
+          "sx": 1079.527369,
+          "sy": 210.234343,
+          "depth": 22.716009,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            8.5,
+            -3
+          ],
+          "sx": 760.731903,
+          "sy": 94.797144,
+          "depth": 27.366954,
+          "visible": true
+        },
+        {
+          "world": [
+            12,
+            -3,
+            -2
+          ],
+          "sx": 1225.822034,
+          "sy": 597.895261,
+          "depth": 25.688243,
+          "visible": true
+        },
+        {
+          "world": [
+            -6,
+            4,
+            3
+          ],
+          "sx": 432.244852,
+          "sy": 293.10232,
+          "depth": 25.160204,
+          "visible": true
+        },
+        {
+          "world": [
+            0,
+            2,
+            60
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -27.748705,
+          "visible": false
+        },
+        {
+          "world": [
+            90,
+            10,
+            0
+          ],
+          "sx": 0,
+          "sy": 0,
+          "depth": -5.345752,
+          "visible": false
+        },
+        {
+          "world": [
+            0,
+            -30,
+            0
+          ],
+          "sx": 720,
+          "sy": 1338.293479,
+          "depth": 35.269121,
+          "visible": false
+        }
+      ]
+    }
+  ],
+  "pointerForces": [
+    {
+      "note": "吸引，粒子在笔触正中心（r = 0）→ 零向量",
+      "particle": [
+        0,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 2,
+        "mode": "attract"
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "note": "吸引，r = R/2 → 强度 × (1/2)² = 0.25×2 = 0.5，朝向笔触中心",
+      "particle": [
+        2,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 2,
+        "mode": "attract"
+      },
+      "expected": [
+        -0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "note": "排斥（飞白），r = R/2 → 背离笔触中心，大小同 0.5",
+      "particle": [
+        2,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 2,
+        "mode": "repel"
+      },
+      "expected": [
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "note": "边界 r = R → 权重 (1 − 1)² = 0 → 零向量",
+      "particle": [
+        4,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 2,
+        "mode": "attract"
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "note": "r > R → 零向量",
+      "particle": [
+        6,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 2,
+        "mode": "attract"
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "note": "斜向吸引，r = 0.3R（半径 4、强度 1.8）→ (1 − 0.3)² × 1.8 = 0.882",
+      "particle": [
+        1.2,
+        0,
+        0.684
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 1.8,
+        "mode": "attract"
+      },
+      "expected": [
+        -0.670268,
+        0,
+        -0.382053
+      ]
+    },
+    {
+      "note": "吸引默认参数（强度 1.8、半径 4），r = 0.75R → (0.25)² × 1.8 = 0.1125",
+      "particle": [
+        3,
+        0,
+        0
+      ],
+      "pointer": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": 4,
+        "strength": 1.8,
+        "mode": "attract"
+      },
+      "expected": [
+        -0.1125,
+        0,
+        0
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "t": 0,
+      "beatIndex": 0,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 18,
+        "pitch": 14,
+        "dist": 26
+      },
+      "flow": 0.6,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 3.5,
+      "beatIndex": 0,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 27.76171875,
+        "pitch": 15.626953125,
+        "dist": 26
+      },
+      "flow": 0.68134765625,
+      "progress": 0.4375,
+      "eased": 0.40673828125,
+      "done": false
+    },
+    {
+      "t": 8,
+      "beatIndex": 1,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 42,
+        "pitch": 18,
+        "dist": 26
+      },
+      "flow": 0.8,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 12,
+      "beatIndex": 1,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 11,
+        "pitch": 14,
+        "dist": 26.5
+      },
+      "flow": 0.9,
+      "progress": 0.5,
+      "eased": 0.5,
+      "done": false
+    },
+    {
+      "t": 20,
+      "beatIndex": 2,
+      "shape": "fall",
+      "palette": "dai",
+      "camera": {
+        "yaw": -29,
+        "pitch": 12,
+        "dist": 26
+      },
+      "flow": 1.1,
+      "progress": 0.5,
+      "eased": 0.5,
+      "done": false
+    },
+    {
+      "t": 28,
+      "beatIndex": 3,
+      "shape": "fall",
+      "palette": "mo",
+      "camera": {
+        "yaw": -7,
+        "pitch": 11,
+        "dist": 24
+      },
+      "flow": 0.95,
+      "progress": 0.5,
+      "eased": 0.5,
+      "done": false
+    },
+    {
+      "t": 32,
+      "beatIndex": 4,
+      "shape": "plum",
+      "palette": "zhe",
+      "camera": {
+        "yaw": 24,
+        "pitch": 8,
+        "dist": 23
+      },
+      "flow": 0.7,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 40,
+      "beatIndex": 5,
+      "shape": "plum",
+      "palette": "mo",
+      "camera": {
+        "yaw": -28,
+        "pitch": 10,
+        "dist": 22
+      },
+      "flow": 0.9,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 48,
+      "beatIndex": 6,
+      "shape": "drift",
+      "palette": "dai",
+      "camera": {
+        "yaw": 34,
+        "pitch": 16,
+        "dist": 25
+      },
+      "flow": 1.4,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 56,
+      "beatIndex": 7,
+      "shape": "drift",
+      "palette": "zhe",
+      "camera": {
+        "yaw": -14,
+        "pitch": 12,
+        "dist": 24
+      },
+      "flow": 1.1,
+      "progress": 0,
+      "eased": 0,
+      "done": false
+    },
+    {
+      "t": 64,
+      "beatIndex": 8,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 20,
+        "pitch": 16,
+        "dist": 27
+      },
+      "flow": 0.6,
+      "progress": 1,
+      "eased": 1,
+      "done": true
+    },
+    {
+      "t": 72,
+      "beatIndex": 8,
+      "shape": "ridge",
+      "palette": "mo",
+      "camera": {
+        "yaw": 20,
+        "pitch": 16,
+        "dist": 27
+      },
+      "flow": 0.6,
+      "progress": 1,
+      "eased": 1,
+      "done": true
+    }
+  ],
+  "toneCounts": [
+    {
+      "shape": "ridge",
+      "count": 600,
+      "counts": {
+        "jiao": 132,
+        "nong": 156,
+        "zhong": 120,
+        "dan": 108,
+        "qing": 60,
+        "zhu": 24
+      },
+      "expected": {
+        "jiao": 132,
+        "nong": 156,
+        "zhong": 120,
+        "dan": 108,
+        "qing": 60,
+        "zhu": 24
+      },
+      "maxAbsError": 0
+    },
+    {
+      "shape": "fall",
+      "count": 600,
+      "counts": {
+        "jiao": 84,
+        "nong": 132,
+        "zhong": 132,
+        "dan": 120,
+        "qing": 108,
+        "zhu": 24
+      },
+      "expected": {
+        "jiao": 84,
+        "nong": 132,
+        "zhong": 132,
+        "dan": 120,
+        "qing": 108,
+        "zhu": 24
+      },
+      "maxAbsError": 1.4210854715202004e-14
+    },
+    {
+      "shape": "plum",
+      "count": 600,
+      "counts": {
+        "jiao": 156,
+        "nong": 168,
+        "zhong": 108,
+        "dan": 84,
+        "qing": 48,
+        "zhu": 36
+      },
+      "expected": {
+        "jiao": 156,
+        "nong": 168,
+        "zhong": 108,
+        "dan": 84,
+        "qing": 48,
+        "zhu": 36
+      },
+      "maxAbsError": 2.842170943040401e-14
+    },
+    {
+      "shape": "drift",
+      "count": 600,
+      "counts": {
+        "jiao": 48,
+        "nong": 84,
+        "zhong": 108,
+        "dan": 144,
+        "qing": 204,
+        "zhu": 12
+      },
+      "expected": {
+        "jiao": 48,
+        "nong": 84,
+        "zhong": 108,
+        "dan": 144,
+        "qing": 204,
+        "zhu": 12
+      },
+      "maxAbsError": 2.842170943040401e-14
+    }
+  ]
+}
