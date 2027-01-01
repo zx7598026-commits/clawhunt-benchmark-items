@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《雾港夜话》第 7 期老年大字字幕预览：44 px 大字、按语义换行不溢出安全区、4.5 字/秒慢读停留、高对比底衬亮暗可读、1.6 倍行距。">
+  <title>雾港夜话 · 老年大字字幕预览</title>
+  <link rel="stylesheet" href="elder.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="#0B1026"></rect>
+          <rect x="8" y="16" width="48" height="32" rx="7" fill="#131A38" stroke="#FFD27A" stroke-width="1.6"></rect>
+          <path d="M15 28 H49 M15 36 H40" stroke="#FFF7E6" stroke-width="4" stroke-linecap="round"></path>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">雾港夜话 · 老年大字字幕预览</span>
+          <span class="brand-en">WUGANG NIGHT TALKS · EP.07 · ELDER SUBTITLE PREVIEW</span>
+        </div>
+      </div>
+      <p class="header-meta">960 × 540 · 44 px 大字 · 行高 1.6 倍 · 4.5 字/秒</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">老年大字字幕预览：让每一句都看得清、读得完</h1>
+      <p class="lede">针对 65 岁以上观众的适老化字幕方案。请逐项点检：① 大字号下长句按语义换行、不溢出安全区；② 停留时长足够慢读、快语速不闪过；③ 高对比底衬在亮暗画面都可读；④ 行距宽松不挤。点击「背景」可在暗场夜港与亮场白雾之间切换，检查底衬对比度。</p>
+    </section>
+
+    <div class="layout">
+      <section class="stage-card" aria-labelledby="stage-title">
+        <h2 id="stage-title" class="sr-only">大字字幕舞台与控制</h2>
+        <div class="stage-wrap">
+          <canvas id="stage" width="960" height="540" role="img" aria-label="960 × 540 画面中的老年大字字幕预览：当前台词按语义换行，置于高对比底衬上"></canvas>
+        </div>
+        <div class="controls" role="group" aria-label="预览控制">
+          <button type="button" class="btn" id="btn-prev" aria-label="上一条样例">◀ 上一条</button>
+          <button type="button" class="btn btn-primary" id="btn-play" aria-pressed="false" aria-label="播放或暂停">▶ 播放</button>
+          <button type="button" class="btn" id="btn-next" aria-label="下一条样例">下一条 ▶</button>
+          <button type="button" class="btn" id="btn-bg" aria-label="切换背景：暗场夜港或亮场白雾">背景：暗场夜港</button>
+          <button type="button" class="btn" id="btn-safe" aria-pressed="false" aria-label="显示或隐藏安全区辅助线">安全区辅助线：关</button>
+        </div>
+        <div class="progress-row">
+          <label for="prog">本条进度</label>
+          <progress id="prog" max="100" value="0"></progress>
+          <span class="mono" id="prog-text">0.0 / 0.0 秒</span>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="读数与点检">
+        <section class="card" aria-labelledby="readout-title">
+          <h2 id="readout-title">当前读数</h2>
+          <p class="status-now" id="cur-title" role="status" aria-live="polite">e01 · 老秦</p>
+          <dl class="readout" id="readout"></dl>
+        </section>
+        <section class="card" aria-labelledby="checks-title">
+          <h2 id="checks-title">四条点检（逐条是 / 否）</h2>
+          <ul class="checks" id="checks"></ul>
+        </section>
+      </aside>
+    </div>
+
+    <section class="card table-card" aria-labelledby="table-title">
+      <h2 id="table-title">全部样例点检表（7 条）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>编号</th><th>说话人</th><th>台词</th><th>语义分行结果（「 / 」为换行处）</th><th>行数</th><th>最大行宽</th><th>字数</th><th>停留（原 → 大字）</th><th>安全区</th></tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">规则摘要（完整规格见 assets/elder-spec.md）</h2>
+      <ul>
+        <li><strong>大字号</strong>：44 px、字重 700（常规对话条 24–26 px）；底衬宽 800 px，水平居中，底边不越过 y = 480。</li>
+        <li><strong>语义换行</strong>：优先在 <code>，。；：！？、</code> 等标点之后断开；相邻分句放得下就合并，放不下才换行；单个分句超宽才按字硬拆。每行估算宽度 ≤ 736 px，最多 3 行。</li>
+        <li><strong>慢读停留</strong>：4.5 字/秒、最少 2.4 秒、条间 0.4 秒；原时长不足时自动延长，后续条目顺延。例：e02 原 1.0 秒 → 3.4 秒。</li>
+        <li><strong>高对比底衬</strong>：纯白字 + 94% 不透明 <code>#0B1026</code> 底衬；在纯白亮场最不利情况下合成底色仍与白字保持 ≥ 7:1（WCAG AAA）。</li>
+        <li><strong>行距</strong>：行高 70 px = 44 px × 1.6；两行底衬高 196 px、三行 266 px，上下内边距各 28 px。</li>
+        <li><strong>地址参数</strong>：<code>?i=0..6</code> 选样例，<code>?bg=light</code> 亮场，<code>?safe=1</code> 显示安全区。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>《雾港夜话》第 7 期〈末班渡轮〉· 虚构栏目与虚构出品方「萤火放映社」· 老年大字字幕预览版</span>
+      <span>纯静态页面，无外部依赖、无网络请求、无位图；画面由固定规则与虚拟时间决定。</span>
+    </div>
+  </footer>
+
+  <script src="elder.js"></script>
+</body>
+</html>
