@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《云岭矿物馆》展品对比台预览：任选两件展品，8 项参数并排逐项对齐，差异高亮标注且不误报，换展品即时更新，附帧率自检。">
+  <title>云岭矿物馆 · 展品对比台预览</title>
+  <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="#0E1220"></rect>
+          <rect x="7" y="15" width="22" height="34" rx="5" fill="#FFD27A"></rect>
+          <rect x="35" y="15" width="22" height="34" rx="5" fill="#3FB8B0"></rect>
+          <path d="M12 25 H24 M12 32 H20 M40 25 H52 M44 32 H52" stroke="#0E1220" stroke-width="3" stroke-linecap="round"></path>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">云岭矿物馆 · 展品对比台预览</span>
+          <span class="brand-en">YUNLING MINERAL HALL · COMPARE DESK · PREVIEW</span>
+        </div>
+      </div>
+      <p class="header-meta">10 件展品 · 8 项参数 · 纯静态零网络 · 无 WebGL</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">展品对比台：任选两件展品，8 项参数逐项对齐</h1>
+      <p class="lede">请逐项点检：① 任选两件展品并排，参数逐项对齐；② 差异项高亮标注、相同项不误报；③ 换展品或交换 A/B 后对比即时更新；④ 帧率稳定、干净环境独立打开即可用。左右两栏为 A / B 两件展品，带「≠ 差异」徽标的行即为不同项；右侧面板显示最近一次更新耗时与帧率自检结果。</p>
+    </section>
+
+    <section class="pick-card" aria-labelledby="pick-title">
+      <h2 id="pick-title" class="sr-only">选择要对比的两件展品</h2>
+      <div class="pickers">
+        <div class="pick pick-a">
+          <label for="sel-a">展品 A（左侧 · 暖黄标识）</label>
+          <select id="sel-a" aria-label="选择展品 A"></select>
+        </div>
+        <div class="pick-mid">
+          <button type="button" class="btn" id="btn-swap" aria-label="交换 A 与 B 的位置">⇄ 交换 A / B</button>
+        </div>
+        <div class="pick pick-b">
+          <label for="sel-b">展品 B（右侧 · 青绿标识）</label>
+          <select id="sel-b" aria-label="选择展品 B"></select>
+        </div>
+      </div>
+      <div class="actions" role="group" aria-label="对比操作">
+        <button type="button" class="btn btn-primary" id="btn-next" aria-label="把展品 B 换成馆内下一件展品">B 换下一件 ▶</button>
+        <button type="button" class="btn" id="btn-reset" aria-label="恢复默认对比对：渡口层岩对靛青萤石">恢复默认对比对</button>
+        <button type="button" class="btn" id="btn-fps" aria-label="重新测量帧率">重测帧率</button>
+      </div>
+    </section>
+
+    <div class="layout">
+      <section class="cmp-card" aria-labelledby="cmp-title">
+        <h2 id="cmp-title" class="sr-only">参数逐项对比表</h2>
+        <p class="pair-line" id="pair-line">A 渡口层岩（e02） 对比 B 靛青萤石（e03）</p>
+        <p class="summary" id="summary" role="status" aria-live="polite">差异 6 项 · 相同 2 项 · 共 8 项</p>
+        <ul class="chips" id="diff-chips" aria-label="差异项清单"></ul>
+        <div class="cmp" id="cmp" role="table" aria-label="两件展品的 8 项参数逐项对比">
+          <div class="cmp-head" role="row">
+            <span class="h-label" role="columnheader">参数项（8 项）</span>
+            <span class="h-a" role="columnheader">A · 渡口层岩</span>
+            <span class="h-b" role="columnheader">B · 靛青萤石</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side" aria-label="性能读数与判定规则">
+        <section class="side-card" aria-labelledby="perf-title">
+          <h2 id="perf-title">更新耗时与帧率自检</h2>
+          <div class="perf-time-row">
+            <span>最近一次更新耗时</span>
+            <span class="perf-time" id="perf-time" role="status" aria-live="polite">— ms</span>
+          </div>
+          <div class="fps-grid">
+            <div class="fps-stat"><span>平均帧率</span><strong id="fps-avg">— fps</strong></div>
+            <div class="fps-stat"><span>最慢一帧</span><strong id="fps-slow">— ms</strong></div>
+            <div class="fps-stat wide"><span>掉帧数（单帧 &gt; 33.4 ms）</span><strong id="fps-drop">— / 90 帧</strong></div>
+          </div>
+          <p class="fps-state" id="fps-state" role="status" aria-live="polite">打开页面后自动采集 90 帧，完成后显示平均帧率、最慢帧与掉帧数。</p>
+          <canvas class="spark" id="spark" width="300" height="56" role="img" aria-label="最近一次帧率自检的逐帧耗时柱状图：青绿为正常帧，橙红为超过 33.4 毫秒的掉帧，横线为 33.4 毫秒阈值"></canvas>
+          <p class="legend"><span><i class="lg-diff"></i>掉帧（&gt; 33.4 ms）</span><span><i class="lg-same"></i>正常帧</span><span>横线：33.4 ms ≈ 30 fps</span></p>
+        </section>
+
+        <section class="side-card" aria-labelledby="rules-title">
+          <h2 id="rules-title">判定规则</h2>
+          <ul class="rules">
+            <li class="r-diff"><strong>差异行</strong>：左侧橙红竖条 + 「≠ 差异」徽标，并在上方差异项清单里列出；8 项里只要有 1 项不同即高亮。</li>
+            <li class="r-same"><strong>相同行</strong>：左侧青绿竖条 + 「= 相同」徽标，不会被标成差异。</li>
+            <li><strong>文本（名称 / 产地 / 说明）</strong>：全角转半角（NFKC）、合并空白、忽略首尾空格与大小写后再比较。</li>
+            <li><strong>化学式</strong>：先去空白、全角转半角、统一大小写；下标数字（₂）与普通数字视为同一字符。</li>
+            <li><strong>莫氏硬度</strong>：按数值比较（带 1e-9 容差），显示统一保留一位小数，如 4 与 4.0 判为相同。</li>
+            <li><strong>主色</strong>：统一为大写十六进制后比较，并附色块。</li>
+            <li><strong>晶形</strong>：按几何编码比较（cluster 晶簇 / layered 层状 / octa 八面体 / sphere 球状 / prism 棱柱 / sheet 片状）。</li>
+            <li><strong>所在展厅</strong>：按展厅编码比较，显示为 序厅「石之问」/ 晶洞厅「晶体之美」/ 岩层厅「大地之书」。</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>《云岭矿物馆》· 虚构场馆与虚构出品方「砾光科普事务所」· 展品对比台预览版（10 件展品，馆内编号 e01–e10）</span>
+      <span>纯静态页面，无外部依赖、无网络请求、无位图；数据来自同目录 data.js，地址参数 ?a=e02&amp;b=e03 可直达指定对比对。</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="compare.js"></script>
+</body>
+</html>
