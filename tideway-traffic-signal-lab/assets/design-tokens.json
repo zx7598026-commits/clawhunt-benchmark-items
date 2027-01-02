@@ -1,0 +1,85 @@
+{
+  "name": "tidal-avenue-signal-lab",
+  "version": "1.0.0",
+  "meta": {
+    "project": "潮汐大道 · 信号交叉口车流仿真台",
+    "org": "云栖市市政交通研究所（虚构）",
+    "note": "全部色值、字阶、间距为本项目原创；contrast 记录可用 site/app.js 导出的 contrastRatio(fg,bg) 复算。"
+  },
+  "color": [
+    { "token": "bg-deep", "value": "#0B1016", "role": "页面底色 / Canvas 外背景" },
+    { "token": "bg-panel", "value": "#131A23", "role": "卡片、画布容器、顶栏底色" },
+    { "token": "bg-panel-2", "value": "#1A2330", "role": "读数格、次按钮底色" },
+    { "token": "line-soft", "value": "#26303D", "role": "分隔线、卡片描边" },
+    { "token": "road", "value": "#2B323C", "role": "路面填充" },
+    { "token": "lane-line", "value": "#C8D1DC", "role": "车道分隔虚线" },
+    { "token": "center-line", "value": "#E4C15A", "role": "中心双黄线" },
+    { "token": "stop-line", "value": "#F2F5F8", "role": "停止线" },
+    { "token": "crosswalk", "value": "#DCE4EC", "role": "斑马线" },
+    { "token": "veh-n", "value": "#4C8DFF", "role": "北进口道 N 车辆" },
+    { "token": "veh-s", "value": "#2FB6A8", "role": "南进口道 S 车辆" },
+    { "token": "veh-e", "value": "#F0A93B", "role": "东进口道 E 车辆" },
+    { "token": "veh-w", "value": "#D05C7A", "role": "西进口道 W 车辆" },
+    { "token": "brake", "value": "#FF4D42", "role": "刹车灯（a < −0.5 时车尾）" },
+    { "token": "sig-red", "value": "#FF5A4E", "role": "信号红灯 / 光晕" },
+    { "token": "sig-yellow", "value": "#FFC53D", "role": "信号黄灯 / 焦点环" },
+    { "token": "sig-green", "value": "#3DDC84", "role": "信号绿灯 / LOS A 徽标" },
+    { "token": "chart-queue", "value": "#4C8DFF", "role": "时序图排队总数折线" },
+    { "token": "chart-delay", "value": "#F0A93B", "role": "时序图平均延误折线" },
+    { "token": "text", "value": "#E7EDF4", "role": "正文 / 读数主文字" },
+    { "token": "text-2", "value": "#9FB0C2", "role": "次要文字 / 轴标签" },
+    { "token": "accent", "value": "#57C7D4", "role": "强调色 / 主按钮底 / 状态条" },
+    { "token": "accent-strong", "value": "#1E6FD9", "role": "已选按钮底" },
+    { "token": "focus", "value": "#FFC53D", "role": "键盘焦点描边" }
+  ],
+  "type": {
+    "family": {
+      "sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "mono": "\"Cascadia Mono\", \"JetBrains Mono\", Consolas, \"Courier New\", monospace"
+    },
+    "scale": [
+      { "token": "display", "size": "22px", "weight": 700, "lineHeight": 1.2, "usage": "读数大数字" },
+      { "token": "title", "size": "18px", "weight": 700, "lineHeight": 1.3, "usage": "页面标题 / 弹窗标题" },
+      { "token": "reading", "size": "16px", "weight": 700, "lineHeight": 1.3, "usage": "相位名 / 时间读数" },
+      { "token": "body", "size": "14px", "weight": 400, "lineHeight": 1.5, "usage": "正文与按钮" },
+      { "token": "label", "size": "12px", "weight": 600, "lineHeight": 1.4, "usage": "读数标签 / 说明" },
+      { "token": "micro", "size": "11px", "weight": 500, "lineHeight": 1.35, "usage": "单位 / 表头 / Canvas 辅助标签" }
+    ]
+  },
+  "space": [
+    { "token": "s1", "value": "4px" },
+    { "token": "s2", "value": "8px" },
+    { "token": "s3", "value": "12px" },
+    { "token": "s4", "value": "16px" },
+    { "token": "s5", "value": "24px" },
+    { "token": "s6", "value": "32px" }
+  ],
+  "radius": [
+    { "token": "r-sm", "value": "6px", "usage": "徽标 / 状态条" },
+    { "token": "r-md", "value": "10px", "usage": "按钮 / 读数格 / 画布" },
+    { "token": "r-lg", "value": "16px", "usage": "卡片 / 弹窗" }
+  ],
+  "layout": {
+    "breakpoints": { "twoColumnMin": 1081, "singleColumnMax": 1080, "compactMax": 520 },
+    "desktop": { "maxWidth": 1440, "sideWidth": 360, "gap": 24, "canvasLogical": [960, 640], "chartLogical": [960, 200] },
+    "mobile390": { "columns": 1, "minButtonHeight": 44, "overflowX": "hidden" },
+    "hitTargetMin": 44,
+    "canvasScalePxPerMeter": 2.6,
+    "canvasCenter": [480, 320]
+  },
+  "contrast": [
+    { "pair": "正文 text on 页面底色 bg-deep", "fg": "#E7EDF4", "bg": "#0B1016", "ratio": 16.2, "threshold": 4.5 },
+    { "pair": "正文 text on 卡片底 bg-panel", "fg": "#E7EDF4", "bg": "#131A23", "ratio": 14.85, "threshold": 4.5 },
+    { "pair": "次要文字 text-2 on 卡片底 bg-panel", "fg": "#9FB0C2", "bg": "#131A23", "ratio": 7.89, "threshold": 4.5 },
+    { "pair": "次要文字 text-2 on 页面底色 bg-deep", "fg": "#9FB0C2", "bg": "#0B1016", "ratio": 8.6, "threshold": 4.5 },
+    { "pair": "读数文字 text on 读数格 bg-panel-2", "fg": "#E7EDF4", "bg": "#1A2330", "ratio": 13.43, "threshold": 4.5 },
+    { "pair": "已选按钮文字 #FFFFFF on accent-strong", "fg": "#FFFFFF", "bg": "#1E6FD9", "ratio": 4.85, "threshold": 4.5 },
+    { "pair": "主按钮文字 #06121A on accent", "fg": "#06121A", "bg": "#57C7D4", "ratio": 9.49, "threshold": 4.5 },
+    { "pair": "强调文字 accent on 卡片底 bg-panel", "fg": "#57C7D4", "bg": "#131A23", "ratio": 8.77, "threshold": 4.5 },
+    { "pair": "LOS A 徽标文字 #06121A on sig-green", "fg": "#06121A", "bg": "#3DDC84", "ratio": 10.61, "threshold": 4.5 },
+    { "pair": "LOS C 徽标文字 #06121A on sig-yellow", "fg": "#06121A", "bg": "#FFC53D", "ratio": 12.0, "threshold": 4.5 },
+    { "pair": "LOS D 徽标文字 #06121A on chart-delay", "fg": "#06121A", "bg": "#F0A93B", "ratio": 9.42, "threshold": 4.5 },
+    { "pair": "Canvas 进口道标签 text on 路面 road", "fg": "#E7EDF4", "bg": "#2B323C", "ratio": 10.97, "threshold": 4.5 }
+  ],
+  "contrastMethod": "WCAG 2.x 相对亮度：L = 0.2126R + 0.7152G + 0.0722B（sRGB 线性化），对比度 = (L1 + 0.05) / (L2 + 0.05)；由 site/app.js 的 contrastRatio(hex1, hex2) 复算。"
+}

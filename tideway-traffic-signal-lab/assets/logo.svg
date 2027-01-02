@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="潮汐大道标识：潮汐波与三灯信号">
+  <title>潮汐大道 · 标识</title>
+  <desc>原创矢量标识：深色圆角底，下部两道潮汐波，上部竖排三灯信号（红黄绿）。</desc>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#101822"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="#26303D" stroke-width="2"/>
+  <!-- 潮汐波：两道相位错开的正弦波 -->
+  <path d="M8 84 C20 70, 32 70, 44 84 S68 98, 80 84 S104 70, 120 84 L120 112 C120 118, 116 124, 110 124 L18 124 C12 124, 8 118, 8 112 Z" fill="#1E6FD9" opacity="0.92"/>
+  <path d="M8 76 C20 62, 32 62, 44 76 S68 90, 80 76 S104 62, 120 76" fill="none" stroke="#57C7D4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M8 96 C20 84, 32 84, 44 96 S68 108, 80 96 S104 84, 120 96" fill="none" stroke="#7FE3EC" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <!-- 信号灯：竖向三灯灯箱 -->
+  <rect x="48" y="16" width="32" height="72" rx="16" fill="#1B2430" stroke="#3C4B5C" stroke-width="3"/>
+  <circle cx="64" cy="32" r="8.5" fill="#FF5A4E"/>
+  <circle cx="64" cy="52" r="8.5" fill="#FFC53D"/>
+  <circle cx="64" cy="72" r="8.5" fill="#3DDC84"/>
+  <!-- 灯箱支杆 -->
+  <rect x="60" y="88" width="8" height="14" rx="4" fill="#3C4B5C"/>
+</svg>

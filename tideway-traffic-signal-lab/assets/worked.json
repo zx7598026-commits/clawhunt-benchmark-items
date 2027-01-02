@@ -1,0 +1,818 @@
+{
+  "title": "纯函数样例（site/app.js 导出的函数可直接复算；小数位与容差见 tolerance）",
+  "tolerance": {
+    "general": 0.0001,
+    "idm": 0.001,
+    "position": 0.001
+  },
+  "idmParams": {
+    "v0": 13.9,
+    "A": 1.5,
+    "B": 2,
+    "T": 1.2,
+    "s0": 2,
+    "delta": 4
+  },
+  "idmSamples": [
+    {
+      "v": 10,
+      "vLead": 0,
+      "gap": 0,
+      "hasLead": false,
+      "signalRed": false,
+      "p": 120,
+      "note": "自由流，v = 10 m/s",
+      "expectedAccel": 1.0982
+    },
+    {
+      "v": 13.9,
+      "vLead": 0,
+      "gap": 0,
+      "hasLead": false,
+      "signalRed": false,
+      "p": 120,
+      "note": "自由流，v = v0",
+      "expectedAccel": 0
+    },
+    {
+      "v": 12,
+      "vLead": 8,
+      "gap": 20,
+      "hasLead": true,
+      "signalRed": false,
+      "p": 150,
+      "note": "跟驰较慢前车（净距 20 m）",
+      "expectedAccel": -2.7662
+    },
+    {
+      "v": 12,
+      "vLead": 8,
+      "gap": 7,
+      "hasLead": true,
+      "signalRed": false,
+      "p": 150,
+      "note": "跟驰较近（净距 7 m）",
+      "expectedAccel": -6
+    },
+    {
+      "v": 12,
+      "vLead": 14,
+      "gap": 16,
+      "hasLead": true,
+      "signalRed": false,
+      "p": 150,
+      "note": "前车更快（dv < 0），s* 只剩 s0 + vT",
+      "expectedAccel": 0.1411
+    },
+    {
+      "v": 10,
+      "vLead": 0,
+      "gap": 0,
+      "hasLead": false,
+      "signalRed": true,
+      "p": 30,
+      "note": "自由流 + 红灯，距停止线 30 m",
+      "expectedAccel": -1.9645
+    },
+    {
+      "v": 10,
+      "vLead": 0,
+      "gap": 0,
+      "hasLead": false,
+      "signalRed": true,
+      "p": 6,
+      "note": "红灯近停止线（6 m），强力减速",
+      "expectedAccel": -6
+    },
+    {
+      "v": 10,
+      "vLead": 12,
+      "gap": 18,
+      "hasLead": true,
+      "signalRed": true,
+      "p": 25,
+      "note": "跟驰 + 红灯同时约束",
+      "expectedAccel": -3.6254
+    },
+    {
+      "v": 6,
+      "vLead": 0,
+      "gap": 0,
+      "hasLead": false,
+      "signalRed": true,
+      "p": -3,
+      "note": "已越过停止线（p ≤ 0），红灯不再约束",
+      "expectedAccel": 1.4479
+    }
+  ],
+  "signalSamples": [
+    {
+      "plan": "balance",
+      "t": 0,
+      "tau": 0,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 36
+    },
+    {
+      "plan": "balance",
+      "t": 20,
+      "tau": 20,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 16
+    },
+    {
+      "plan": "balance",
+      "t": 45,
+      "tau": 45,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 31
+    },
+    {
+      "plan": "balance",
+      "t": 70,
+      "tau": 70,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 6
+    },
+    {
+      "plan": "mainNS",
+      "t": 0,
+      "tau": 86,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 6
+    },
+    {
+      "plan": "mainNS",
+      "t": 20,
+      "tau": 10,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 46
+    },
+    {
+      "plan": "mainNS",
+      "t": 45,
+      "tau": 35,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 21
+    },
+    {
+      "plan": "mainNS",
+      "t": 70,
+      "tau": 60,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 32
+    },
+    {
+      "plan": "shortCycle",
+      "t": 0,
+      "tau": 55,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 1
+    },
+    {
+      "plan": "shortCycle",
+      "t": 20,
+      "tau": 15,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 12
+    },
+    {
+      "plan": "shortCycle",
+      "t": 45,
+      "tau": 40,
+      "phase": "EW",
+      "light": "green",
+      "remaining": 16
+    },
+    {
+      "plan": "shortCycle",
+      "t": 70,
+      "tau": 5,
+      "phase": "NS",
+      "light": "green",
+      "remaining": 22
+    }
+  ],
+  "arrivalSamples": {
+    "scenario": "morning",
+    "approach": "N",
+    "first12": [
+      {
+        "t": 1.157,
+        "lane": 1,
+        "id": "N1"
+      },
+      {
+        "t": 7.56,
+        "lane": 1,
+        "id": "N2"
+      },
+      {
+        "t": 12.674,
+        "lane": 0,
+        "id": "N3"
+      },
+      {
+        "t": 14.539,
+        "lane": 0,
+        "id": "N4"
+      },
+      {
+        "t": 14.877,
+        "lane": 0,
+        "id": "N5"
+      },
+      {
+        "t": 15.767,
+        "lane": 1,
+        "id": "N6"
+      },
+      {
+        "t": 15.808,
+        "lane": 0,
+        "id": "N7"
+      },
+      {
+        "t": 22.102,
+        "lane": 0,
+        "id": "N8"
+      },
+      {
+        "t": 23.747,
+        "lane": 0,
+        "id": "N9"
+      },
+      {
+        "t": 31.355,
+        "lane": 0,
+        "id": "N10"
+      },
+      {
+        "t": 41.121,
+        "lane": 0,
+        "id": "N11"
+      },
+      {
+        "t": 46.739,
+        "lane": 1,
+        "id": "N12"
+      }
+    ],
+    "totals": {
+      "N": 158,
+      "S": 135,
+      "E": 65,
+      "W": 64
+    }
+  },
+  "miniTrace": {
+    "plan": "balance",
+    "count": 6,
+    "steps": 30,
+    "sampleEvery": 5,
+    "rows": [
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T1",
+        "p": 60,
+        "v": 12
+      },
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T2",
+        "p": 50,
+        "v": 12
+      },
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T3",
+        "p": 40,
+        "v": 12
+      },
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T4",
+        "p": 30,
+        "v": 12
+      },
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T5",
+        "p": 20,
+        "v": 12
+      },
+      {
+        "step": 0,
+        "t": 0,
+        "id": "T6",
+        "p": 10,
+        "v": 12
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T1",
+        "p": 51.3598,
+        "v": 6.9263
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T2",
+        "p": 41.2485,
+        "v": 7.264
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T3",
+        "p": 30.9944,
+        "v": 7.8584
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T4",
+        "p": 20.4955,
+        "v": 8.8448
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T5",
+        "p": 9.4911,
+        "v": 10.3539
+      },
+      {
+        "step": 5,
+        "t": 1,
+        "id": "T6",
+        "p": -2.3705,
+        "v": 12.5935
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T1",
+        "p": 45.2042,
+        "v": 5.8744
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T2",
+        "p": 34.5354,
+        "v": 6.5481
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T3",
+        "p": 23.4294,
+        "v": 7.5279
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T4",
+        "p": 11.6857,
+        "v": 8.8882
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T5",
+        "p": -1.0315,
+        "v": 10.675
+      },
+      {
+        "step": 10,
+        "t": 2,
+        "id": "T6",
+        "p": -15.2331,
+        "v": 13.0221
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T1",
+        "p": 39.3957,
+        "v": 5.8381
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T2",
+        "p": 27.9267,
+        "v": 6.7111
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T3",
+        "p": 15.723,
+        "v": 7.8696
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T4",
+        "p": 2.5422,
+        "v": 9.3354
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T5",
+        "p": -11.969,
+        "v": 11.1122
+      },
+      {
+        "step": 15,
+        "t": 3,
+        "id": "T6",
+        "p": -28.443,
+        "v": 13.3201
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T1",
+        "p": 33.3694,
+        "v": 6.1855
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T2",
+        "p": 20.9479,
+        "v": 7.1821
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T3",
+        "p": 7.5371,
+        "v": 8.4093
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T4",
+        "p": -7.1039,
+        "v": 9.8535
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T5",
+        "p": -23.3248,
+        "v": 11.5094
+      },
+      {
+        "step": 20,
+        "t": 4,
+        "id": "T6",
+        "p": -41.8904,
+        "v": 13.5216
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T1",
+        "p": 26.8766,
+        "v": 6.7135
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T2",
+        "p": 13.4178,
+        "v": 7.7701
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T3",
+        "p": -1.22,
+        "v": 8.9881
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T4",
+        "p": -17.2539,
+        "v": 10.3402
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T5",
+        "p": -35.0361,
+        "v": 11.8364
+      },
+      {
+        "step": 25,
+        "t": 5,
+        "id": "T6",
+        "p": -55.4967,
+        "v": 13.6552
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T1",
+        "p": 19.8031,
+        "v": 7.3191
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T2",
+        "p": 5.281,
+        "v": 8.3798
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T3",
+        "p": -10.5401,
+        "v": 9.534
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T4",
+        "p": -27.8519,
+        "v": 10.7602
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T5",
+        "p": -47.0329,
+        "v": 12.0953
+      },
+      {
+        "step": 30,
+        "t": 6,
+        "id": "T6",
+        "p": -69.2073,
+        "v": 13.7425
+      }
+    ]
+  },
+  "metricsTable": [
+    {
+      "scenario": "morning",
+      "plan": "balance",
+      "passed": 407,
+      "throughputVph": 2442,
+      "avgDelay": 14.494,
+      "avgQueue": 5.528,
+      "maxQueue": 23,
+      "spawned": 422,
+      "los": "B"
+    },
+    {
+      "scenario": "morning",
+      "plan": "mainNS",
+      "passed": 409,
+      "throughputVph": 2454,
+      "avgDelay": 15.005,
+      "avgQueue": 6.031,
+      "maxQueue": 20,
+      "spawned": 422,
+      "los": "B"
+    },
+    {
+      "scenario": "morning",
+      "plan": "shortCycle",
+      "passed": 407,
+      "throughputVph": 2442,
+      "avgDelay": 12.394,
+      "avgQueue": 4.199,
+      "maxQueue": 18,
+      "spawned": 422,
+      "los": "B"
+    },
+    {
+      "scenario": "noon",
+      "plan": "balance",
+      "passed": 370,
+      "throughputVph": 2220,
+      "avgDelay": 14.102,
+      "avgQueue": 5.4,
+      "maxQueue": 17,
+      "spawned": 392,
+      "los": "B"
+    },
+    {
+      "scenario": "noon",
+      "plan": "mainNS",
+      "passed": 378,
+      "throughputVph": 2268,
+      "avgDelay": 18.384,
+      "avgQueue": 7.339,
+      "maxQueue": 29,
+      "spawned": 392,
+      "los": "B"
+    },
+    {
+      "scenario": "noon",
+      "plan": "shortCycle",
+      "passed": 377,
+      "throughputVph": 2262,
+      "avgDelay": 10.499,
+      "avgQueue": 3.103,
+      "maxQueue": 13,
+      "spawned": 392,
+      "los": "B"
+    },
+    {
+      "scenario": "evening",
+      "plan": "balance",
+      "passed": 371,
+      "throughputVph": 2226,
+      "avgDelay": 14.86,
+      "avgQueue": 5.488,
+      "maxQueue": 29,
+      "spawned": 398,
+      "los": "B"
+    },
+    {
+      "scenario": "evening",
+      "plan": "mainNS",
+      "passed": 382,
+      "throughputVph": 2292,
+      "avgDelay": 23.152,
+      "avgQueue": 9.332,
+      "maxQueue": 34,
+      "spawned": 398,
+      "los": "C"
+    },
+    {
+      "scenario": "evening",
+      "plan": "shortCycle",
+      "passed": 383,
+      "throughputVph": 2298,
+      "avgDelay": 13.394,
+      "avgQueue": 4.373,
+      "maxQueue": 18,
+      "spawned": 398,
+      "los": "B"
+    }
+  ],
+  "digests": [
+    {
+      "scenario": "morning",
+      "plan": "balance",
+      "t": 600,
+      "step": 3000,
+      "spawned": 422,
+      "passed": 407,
+      "active": 15,
+      "sumP": 1245.229,
+      "sumV": 103.581,
+      "delaySum": 5899.193,
+      "queueSum": 16585,
+      "maxQueue": 23,
+      "checksum": 415180.2331
+    },
+    {
+      "scenario": "morning",
+      "plan": "mainNS",
+      "t": 600,
+      "step": 3000,
+      "spawned": 422,
+      "passed": 409,
+      "active": 18,
+      "sumP": 1187.795,
+      "sumV": 175.651,
+      "delaySum": 6137.156,
+      "queueSum": 18092,
+      "maxQueue": 20,
+      "checksum": 418081.4633
+    },
+    {
+      "scenario": "morning",
+      "plan": "shortCycle",
+      "t": 600,
+      "step": 3000,
+      "spawned": 422,
+      "passed": 407,
+      "active": 16,
+      "sumP": 1231.345,
+      "sumV": 123.072,
+      "delaySum": 5044.228,
+      "queueSum": 12596,
+      "maxQueue": 18,
+      "checksum": 414506.2929
+    },
+    {
+      "scenario": "noon",
+      "plan": "balance",
+      "t": 600,
+      "step": 3000,
+      "spawned": 392,
+      "passed": 370,
+      "active": 22,
+      "sumP": 924.661,
+      "sumV": 75.073,
+      "delaySum": 5217.858,
+      "queueSum": 16199,
+      "maxQueue": 17,
+      "checksum": 376893.2506
+    },
+    {
+      "scenario": "noon",
+      "plan": "mainNS",
+      "t": 600,
+      "step": 3000,
+      "spawned": 392,
+      "passed": 378,
+      "active": 17,
+      "sumP": 719.656,
+      "sumV": 124.644,
+      "delaySum": 6949.249,
+      "queueSum": 22016,
+      "maxQueue": 29,
+      "checksum": 386915.3441
+    },
+    {
+      "scenario": "noon",
+      "plan": "shortCycle",
+      "t": 600,
+      "step": 3000,
+      "spawned": 392,
+      "passed": 377,
+      "active": 15,
+      "sumP": 796.111,
+      "sumV": 86.217,
+      "delaySum": 3958.083,
+      "queueSum": 9308,
+      "maxQueue": 13,
+      "checksum": 382616.3632
+    },
+    {
+      "scenario": "evening",
+      "plan": "balance",
+      "t": 600,
+      "step": 3000,
+      "spawned": 398,
+      "passed": 371,
+      "active": 27,
+      "sumP": 1487.092,
+      "sumV": 136.407,
+      "delaySum": 5513.15,
+      "queueSum": 16465,
+      "maxQueue": 29,
+      "checksum": 379364.3119
+    },
+    {
+      "scenario": "evening",
+      "plan": "mainNS",
+      "t": 600,
+      "step": 3000,
+      "spawned": 398,
+      "passed": 382,
+      "active": 16,
+      "sumP": 1260.038,
+      "sumV": 150.661,
+      "delaySum": 8844,
+      "queueSum": 27995,
+      "maxQueue": 34,
+      "checksum": 393610.6445
+    },
+    {
+      "scenario": "evening",
+      "plan": "shortCycle",
+      "t": 600,
+      "step": 3000,
+      "spawned": 398,
+      "passed": 383,
+      "active": 16,
+      "sumP": 1253.618,
+      "sumV": 148.096,
+      "delaySum": 5129.772,
+      "queueSum": 13120,
+      "maxQueue": 18,
+      "checksum": 390864.3487
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮汐大道 · 信号交叉口车流仿真台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="潮汐大道标识：潮汐波与三灯信号">
+      <rect x="2" y="2" width="60" height="60" rx="14" fill="#101822"/>
+      <path d="M6 40c6-8 12-8 18 0s12 8 18 0 12-8 16-2v14c-4-6-10-6-16 0s-12 8-18 0-12-8-18 0z" fill="#1E6FD9" opacity="0.9"/>
+      <path d="M6 34c6-8 12-8 18 0s12 8 18 0 12-8 16-2" fill="none" stroke="#57C7D4" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="26" y="10" width="12" height="26" rx="6" fill="#1B2430" stroke="#3C4B5C" stroke-width="1.6"/>
+      <circle cx="32" cy="16" r="3.2" fill="#FF5A4E"/>
+      <circle cx="32" cy="23" r="3.2" fill="#FFC53D"/>
+      <circle cx="32" cy="30" r="3.2" fill="#3DDC84"/>
+    </svg>
+    <div class="brand-text">
+      <h1>潮汐大道 · 信号交叉口车流仿真台</h1>
+      <p class="sub">云栖市市政交通研究所 · 潮汐大道 × 月湾路 · IDM 跟驰 + 两相位信号 · 确定性虚拟时钟</p>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button type="button" id="btn-help" class="btn btn-ghost" aria-haspopup="dialog">帮助 H</button>
+  </div>
+</header>
+
+<main id="main" class="layout">
+  <section class="stage" aria-label="仿真视图">
+    <div class="canvas-wrap">
+      <canvas id="topview" width="960" height="640" role="img" aria-label="交叉口俯视图：四进口道车辆、信号灯头、排队条与停止线。读数区同步给出当前相位、车辆数与排队数。"></canvas>
+    </div>
+    <div class="chart-wrap">
+      <h2 class="panel-title">时序图 · 排队总数与平均延误随仿真时间</h2>
+      <canvas id="chart" width="960" height="200" role="img" aria-label="时序图：蓝线为各进口道排队总车辆数，橙线为已通过车辆的平均延误，白线为当前仿真时刻。"></canvas>
+    </div>
+    <div class="timeline">
+      <button type="button" id="btn-play" class="btn btn-primary" aria-pressed="false">▶ 播放</button>
+      <button type="button" id="btn-reset" class="btn">重置</button>
+      <div class="scrub-wrap">
+        <label for="scrub" class="sr-only">仿真时间轴（0 到 600 秒）</label>
+        <input type="range" id="scrub" min="0" max="600" step="0.2" value="0" aria-label="仿真时间轴">
+      </div>
+      <div class="time-box"><span id="time-now" class="mono">00:00</span><span class="sep">/</span><span id="time-total" class="mono">10:00</span></div>
+    </div>
+    <p id="status-line" class="status-line" role="status"></p>
+    <div class="speed-row">
+      <span class="speed-label">速度档（每现实秒推进的仿真秒数）</span>
+      <div class="seg" role="group" aria-label="仿真速度档">
+        <button type="button" id="btn-speed-1" class="btn btn-seg" aria-pressed="false">1×</button>
+        <button type="button" id="btn-speed-4" class="btn btn-seg is-on" aria-pressed="true">4×</button>
+        <button type="button" id="btn-speed-16" class="btn btn-seg" aria-pressed="false">16×</button>
+        <button type="button" id="btn-speed-32" class="btn btn-seg" aria-pressed="false">32×</button>
+      </div>
+    </div>
+    <p id="motion-note" class="motion-note" hidden></p>
+  </section>
+
+  <aside class="side" aria-label="读数与控制">
+    <section class="card">
+      <h2 class="panel-title">相位与读数</h2>
+      <div class="phase-box">
+        <div class="phase-row">
+          <span id="phase-now" class="phase-name">南北放行 NS</span>
+          <span id="phase-light" class="phase-light is-green">green</span>
+        </div>
+        <p class="hint">绿 → 黄 → 全红，两相位循环；时间轴滑杆与 <span class="mono">← / →</span> 步进都可到达任意时刻。</p>
+      </div>
+      <dl class="reads">
+        <div class="read"><dt>累计通过量</dt><dd><span id="read-passed" class="mono big">0</span> <span class="unit">辆</span></dd></div>
+        <div class="read"><dt>平均延误（已通过车）</dt><dd><span id="read-delay" class="mono big">0.0 s</span></dd></div>
+        <div class="read"><dt>当前排队总数</dt><dd><span id="read-queue" class="mono big">0</span> <span class="unit">辆</span></dd></div>
+        <div class="read"><dt>各进口道排队</dt><dd><span id="read-queues" class="mono small">N 0 · S 0 · E 0 · W 0</span></dd></div>
+        <div class="read"><dt>服务水平</dt><dd><span id="read-los" class="los-badge los-A">A</span></dd></div>
+        <div class="read"><dt>通过量（折合小时）</dt><dd><span id="read-throughput" class="mono">0 辆/时</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2 class="panel-title">场景</h2>
+      <div class="btn-col" role="group" aria-label="需求场景">
+        <button type="button" id="btn-sc-morning" class="btn is-on" aria-pressed="true">1 · 早高峰 morning</button>
+        <button type="button" id="btn-sc-noon" class="btn" aria-pressed="false">2 · 平峰 noon</button>
+        <button type="button" id="btn-sc-evening" class="btn" aria-pressed="false">3 · 晚潮汐 evening</button>
+      </div>
+      <p id="scenario-note" class="note"></p>
+    </section>
+
+    <section class="card">
+      <h2 class="panel-title">配时方案</h2>
+      <div class="btn-col" role="group" aria-label="配时方案">
+        <button type="button" id="btn-plan-balance" class="btn is-on" aria-pressed="true">Q · 对称配时 balance</button>
+        <button type="button" id="btn-plan-mainNS" class="btn" aria-pressed="false">W · 南北主路优先 mainNS</button>
+        <button type="button" id="btn-plan-shortCycle" class="btn" aria-pressed="false">E · 短周期 shortCycle</button>
+      </div>
+      <p id="plan-note" class="note"></p>
+    </section>
+
+    <section class="card">
+      <h2 class="panel-title">当前场景三方案对照</h2>
+      <table class="compare">
+        <thead>
+          <tr><th scope="col">方案</th><th scope="col">通过</th><th scope="col">平均延误</th><th scope="col">平均排队</th><th scope="col">LOS</th></tr>
+        </thead>
+        <tbody id="compare-body"></tbody>
+      </table>
+      <p class="hint">对照表为整段 600 s 仿真结束时的指标（与「通过量 / 平均延误」读数同口径）。</p>
+    </section>
+
+    <section class="card" id="inspector" tabindex="0" aria-label="车辆检视（按 Tab 聚焦，左右方向键切换目标车）">
+      <h2 class="panel-title">车辆检视 <span class="kbd-hint">Tab 聚焦 · ← → 切换</span></h2>
+      <p id="veh-empty" class="note">悬停或点击俯视图中的车辆查看其状态；移出画布取消高亮。</p>
+      <dl id="veh-body" class="veh" hidden>
+        <div class="veh-row"><dt>id</dt><dd id="veh-id" class="mono">—</dd></div>
+        <div class="veh-row"><dt>approach</dt><dd id="veh-approach">—</dd></div>
+        <div class="veh-row"><dt>lane</dt><dd id="veh-lane">—</dd></div>
+        <div class="veh-row"><dt>speed</dt><dd id="veh-speed" class="mono">—</dd></div>
+        <div class="veh-row"><dt>accel</dt><dd id="veh-accel" class="mono">—</dd></div>
+        <div class="veh-row"><dt>distToStop</dt><dd id="veh-dist" class="mono">—</dd></div>
+        <div class="veh-row"><dt>delay</dt><dd id="veh-delay" class="mono">—</dd></div>
+      </dl>
+    </section>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p>键盘：Space 播放 / 暂停 · 1 / 2 / 3 切场景 · Q / W / E 切方案 · R 重置 · ← / → 步进 ±1 s · H 或 ? 帮助 · Esc 关闭弹窗。全部数据为虚构评审演示素材。</p>
+</footer>
+
+<div id="help-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+  <div class="modal-card">
+    <h2 id="help-title">操作说明</h2>
+    <ul class="help-list">
+      <li><b>Space</b>：播放 / 暂停；播到 10:00 自动停在末尾。</li>
+      <li><b>1 / 2 / 3</b>：早高峰 morning / 平峰 noon / 晚潮汐 evening，切换后从 0 s 重新仿真。</li>
+      <li><b>Q / W / E</b>：对称配时 balance / 南北主路优先 mainNS / 短周期 shortCycle，切换后从 0 s 重新仿真。</li>
+      <li><b>R</b>：重置到 0 s 并暂停。</li>
+      <li><b>← / →</b>：暂停并步进 ±1 s；时间轴滑杆拖到任意 t 与从头播放到 t 完全一致。</li>
+      <li><b>Tab</b> 聚焦「车辆检视」卡片后用 <b>← / →</b> 切换目标车；画布上悬停或点击车辆也可检视。</li>
+      <li><b>H</b> 或 <b>?</b>：打开本弹窗；<b>Esc</b> 或点击遮罩关闭并归还焦点。</li>
+      <li>速度档 1× / 4× / 16× / 32× 表示每现实秒推进的仿真秒数。</li>
+    </ul>
+    <button type="button" id="help-close" class="btn btn-primary">关闭 Esc</button>
+  </div>
+</div>
+
+<p id="live" class="sr-only" aria-live="polite"></p>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

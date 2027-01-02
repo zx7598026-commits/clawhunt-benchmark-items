@@ -1,0 +1,37 @@
+{
+  "plans": [
+    {
+      "id": "balance",
+      "name": "对称配时",
+      "cycle": 80,
+      "gNS": 36,
+      "gEW": 36,
+      "yellow": 3,
+      "allRed": 1,
+      "offset": 0,
+      "note": "南北 / 东西各 36 s 绿，适合平峰与四向均衡流量。"
+    },
+    {
+      "id": "mainNS",
+      "name": "南北主路优先",
+      "cycle": 96,
+      "gNS": 56,
+      "gEW": 32,
+      "yellow": 3,
+      "allRed": 1,
+      "offset": 10,
+      "note": "南北 56 s 绿、东西 32 s 绿，长周期更适合早高峰主路。"
+    },
+    {
+      "id": "shortCycle",
+      "name": "短周期",
+      "cycle": 60,
+      "gNS": 27,
+      "gEW": 25,
+      "yellow": 3,
+      "allRed": 1,
+      "offset": 5,
+      "note": "60 s 周期、绿信比相近，黄灯与全红损失时间占比更高，延误对饱和度更敏感。"
+    }
+  ]
+}

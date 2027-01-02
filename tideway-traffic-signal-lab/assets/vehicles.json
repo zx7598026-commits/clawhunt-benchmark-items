@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "潮汐大道 · 信号交叉口车流仿真台",
+    "institute": "云栖市市政交通研究所（虚构）",
+    "version": "1.0.0",
+    "coordinate": "世界坐标单位米，路口中心为原点，x 轴向东、y 轴向南（屏幕坐标同向）；车辆位置用弧长坐标 p = 车头到所属进口道停止线的剩余距离（m），通过停止线时 p ≤ 0",
+    "approaches": ["N", "S", "E", "W"],
+    "approachNames": { "N": "北进口", "S": "南进口", "E": "东进口", "W": "西进口" }
+  },
+  "lane": { "width": 3.5, "count": 2 },
+  "road": {
+    "halfWidth": 7.0,
+    "L_in": 220.0,
+    "stopLineDist": 7.0,
+    "exitDist": 25.0,
+    "crosswalkWidth": 3.0
+  },
+  "vehicle": { "length": 4.6, "width": 1.9 },
+  "idm": { "v0": 13.9, "A": 1.5, "B": 2.0, "T": 1.2, "s0": 2.0, "delta": 4 },
+  "queue": { "vQ": 0.5, "Q_len": 60.0 },
+  "sim": {
+    "dt": 0.2,
+    "tEnd": 600.0,
+    "sampleEvery": 5.0,
+    "aMin": -6.0,
+    "freeFlowTravel": 15.827,
+    "note": "tEnd = 600 s 即 3000 步；追踪采样每 5 s（25 步）一次"
+  },
+  "arrival": {
+    "method": "inverse-cdf",
+    "formula": "gap = −ln(1 − u) / λ，λ = rate / 3600（辆/秒），u 由 mulberry32(seed + 101 × 进口道序号) 依次抽取；每条到达后再抽一个 u 决定车道（u < 0.5 取车道 0）",
+    "approachOffset": 101
+  },
+  "colorByApproach": { "N": "#4C8DFF", "S": "#2FB6A8", "E": "#F0A93B", "W": "#D05C7A" }
+}

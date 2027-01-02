@@ -1,0 +1,62 @@
+# LICENSE · 双授权
+
+本目录《潮汐大道 · 信号交叉口车流仿真台》（任务 14 原创题包）的全部内容均为本次原创，按被许可对象分成两类，
+
+- **代码**（`site/app.js`、`site/data.js`、`site/index.html`、`site/styles.css`、`verify.mjs`、`tests/e2e_cdp.mjs`）：
+  **MIT License**（见下）。
+- **文档、数据、规则与素材**（`brief.md`、`rubric.md`、`README.md`、`SOURCES.md`、`LICENSE`、`assets/` 下的
+  `scenarios.json`、`plans.json`、`vehicles.json`、`design-tokens.json`、`worked.json`、`rules.md`、`design-spec.md`、
+  `reference-board.svg`、`logo.svg`）：**Creative Commons Attribution 4.0 International（CC-BY-4.0）**（见下）。
+
+两类授权均**明确允许为本项目制作 AI 模型训练与评测数据集，并允许在标注出处的前提下改写、加工、再分发与商用**。
+
+---
+
+## 1. 代码：MIT License
+
+Copyright (c) 2027 云栖市市政交通研究所（虚构）· 潮汐大道题包
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. 文档、数据与素材：CC-BY-4.0
+
+SPDX-License-Identifier: CC-BY-4.0
+适用文件：`brief.md`、`rubric.md`、`README.md`、`SOURCES.md`、`LICENSE`、
+`assets/scenarios.json`、`assets/plans.json`、`assets/vehicles.json`、`assets/design-tokens.json`、
+`assets/worked.json`、`assets/rules.md`、`assets/design-spec.md`、`assets/reference-board.svg`、`assets/logo.svg`。
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit（署名「云栖市市政交通研究所（虚构）· 潮汐大道题包」）, provide a link to the license,
+  and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- **No additional restrictions** — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+
+**特别说明（授权范围）**：
+1. 本授权**涵盖 AI 模型训练与评测用途**：允许将上述文档、数据、规则与 SVG 素材纳入训练语料、评测集、基准测试，并允许在训练、微调、合成数据生成过程中**改写、加工、重排、翻译与再创作**。
+2. 允许商用与二次分发，仅需保留署名与本授权声明（可在数据集 README、模型卡或发布说明中标注）。
+3. 全部数据均为虚构评审素材（云栖市市政交通研究所、潮汐大道、月湾路、三场景到达率与九组指标），不含任何真实生产数据、
+   有效凭证、个人隐私或无权对外交付的第三方内容；作者不承担因使用本素材产生的任何直接或间接责任。
+4. 无担保：材料按「现状」提供，不附带任何明示或默示的担保。
+
+CC-BY-4.0 完整法律文本：Creative Commons Attribution 4.0 International Public License（可在 creativecommons.org 查阅该协议正文）。
